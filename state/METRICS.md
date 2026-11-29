@@ -1,12 +1,12 @@
 # Metrics
 
-_Fetched 2026-11-22T03:57:52+00:00_
+_Fetched 2026-11-29T04:30:42+00:00_
 
 - Posts measured: **50**
-- Total reach: **517**
-- Mean reach per post: **10.3**
-- Best single post: **24**
-- Total saves: **1**  ·  sends: **1**
+- Total reach: **501**
+- Mean reach per post: **10.0**
+- Best single post: **25**
+- Total saves: **1**  ·  sends: **0**
 
 > **Read this before drawing conclusions.** At this volume and
 > reach, the gap between the best and worst post here is noise,
@@ -18,17 +18,17 @@ _Fetched 2026-11-22T03:57:52+00:00_
 
 ## Most sent and saved
 
-- **1 sends · 0 saves · 10 reach** — Prompts make you faster at being wrong.
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 4 reach** — Your marketing budget is the first to be cut.
-- **0 sends · 0 saves · 3 reach** — Generic AI copy is a governance failure.
-- **0 sends · 0 saves · 13 reach** — Deploying AI without redlines is a liability.
+- **0 sends · 0 saves · 5 reach** — Who publishes when the approver is asleep?
+- **0 sends · 0 saves · 8 reach** — What would make you stop this campaign?
+- **0 sends · 0 saves · 9 reach** — Your journey map forgot the sceptic.
+- **0 sends · 0 saves · 25 reach** — Is a 3-point brand lift just noise?
 
 ## Widest reach
 
+- **25** — Is a 3-point brand lift just noise?
 - **24** — A generic statement doubles crisis damage.
 - **22** — Reputation is insurance against vendor risk.
-- **22** — Why pay more for identical steel?
 - **20** — 90% of AI risk sits in your vendor contract.
 - **17** — Holding back bad news costs B2B trust.
 
@@ -36,15 +36,25 @@ _Fetched 2026-11-22T03:57:52+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-11-21 | FEED | 4 | 0 | 0 | 0 | Your marketing budget is the first to be cut. |
-| 2026-11-20 | FEED | 3 | 0 | 0 | 0 | Generic AI copy is a governance failure. |
+| 2026-11-28 | FEED | 5 | 0 | 0 | 0 | Who publishes when the approver is asleep? |
+| 2026-11-27 | FEED | 8 | 0 | 0 | 0 | What would make you stop this campaign? |
+| 2026-11-27 | REELS | 9 | 0 | 0 | 2034 | Your journey map forgot the sceptic. |
+| 2026-11-26 | REELS | 25 | 0 | 0 | 1740 | Is a 3-point brand lift just noise? |
+| 2026-11-25 | FEED | 5 | 0 | 0 | 0 | The ticket closed. Did the account stay? |
+| 2026-11-25 | REELS | 6 | 0 | 0 | 1987 | Your AI mention isn't a citation. |
+| 2026-11-24 | REELS | 8 | 0 | 0 | 9708 | Fast reply. Still no resolution? |
+| 2026-11-23 | FEED | 7 | 0 | 0 | 0 | New logo. Why change the name? |
+| 2026-11-23 | REELS | 10 | 0 | 0 | 3986 | Nobody owns the next customer update. |
+| 2026-11-22 | FEED | 6 | 0 | 0 | 0 | First hires fix your budget ceiling. |
+| 2026-11-21 | FEED | 6 | 0 | 0 | 0 | Your marketing budget is the first to be cut. |
+| 2026-11-20 | FEED | 6 | 0 | 0 | 0 | Generic AI copy is a governance failure. |
 | 2026-11-20 | REELS | 13 | 0 | 0 | 7717 | Deploying AI without redlines is a liability. |
-| 2026-11-19 | REELS | 10 | 0 | 0 | 1109 | Trust breaks when claims outpace plant ops. |
-| 2026-11-18 | FEED | 5 | 0 | 0 | 0 | Adjectives do not teach AI your brand voice. |
+| 2026-11-19 | REELS | 11 | 0 | 0 | 1126 | Trust breaks when claims outpace plant ops. |
+| 2026-11-18 | FEED | 6 | 0 | 0 | 0 | Adjectives do not teach AI your brand voice. |
 | 2026-11-18 | REELS | 6 | 0 | 0 | 2812 | Your PR release won't survive a vendor audit. |
 | 2026-11-17 | REELS | 12 | 0 | 0 | 2121 | AI search ignores your official website. |
-| 2026-11-16 | FEED | 7 | 0 | 0 | 0 | Activity is not executive visibility |
-| 2026-11-15 | FEED | 7 | 0 | 0 | 0 | Most case studies hide the messy middle. |
+| 2026-11-16 | FEED | 8 | 0 | 0 | 0 | Activity is not executive visibility |
+| 2026-11-15 | FEED | 9 | 0 | 0 | 0 | Most case studies hide the messy middle. |
 | 2026-11-13 | FEED | 7 | 0 | 0 | 0 | The deal is signed. Now real risk begins. |
 | 2026-11-13 | REELS | 8 | 0 | 0 | 2530 | Generated copy dies in legal compliance gates. |
 | 2026-11-12 | REELS | 24 | 1 | 0 | 2324 | A generic statement doubles crisis damage. |
@@ -76,17 +86,12 @@ _Fetched 2026-11-22T03:57:52+00:00_
 | 2026-10-23 | REELS | 16 | 0 | 0 | 1539 | AI generated copy fails every procurement audit. |
 | 2026-10-22 | REELS | 12 | 0 | 0 | 2893 | ESG reporting will not protect your reputation. |
 | 2026-10-21 | FEED | 12 | 0 | 0 | 0 | Style guides break AI copy. |
-| 2026-10-20 | REELS | 12 | 0 | 0 | 2476 | Prompt libraries will not protect your brand. |
-| 2026-10-19 | FEED | 8 | 0 | 0 | 0 | Your product sheet is not a story. |
-| 2026-10-19 | REELS | 22 | 0 | 0 | 4564 | Why pay more for identical steel? |
-| 2026-10-18 | FEED | 8 | 0 | 0 | 0 | Your attribution dashboard is lying to you. |
-| 2026-10-17 | FEED | 14 | 0 | 0 | 0 | Awareness is why budgets get cut. |
-| 2026-10-16 | FEED | 10 | 0 | 1 | 0 | Prompts make you faster at being wrong. |
-| 2026-10-16 | REELS | 11 | 0 | 0 | 6708 | Why your AI audit fails procurement. |
-| 2026-10-15 | REELS | 9 | 0 | 0 | 11082 | Your legal team is ruining your crisis response. |
-| 2026-10-14 | FEED | 7 | 0 | 0 | 0 | AI copy will pass grammar and still ruin you. |
-| 2026-10-14 | REELS | 14 | 0 | 0 | 1870 | Your reputation ledger has no line item. |
 
 # Timing experiments
 
-Not enough comparable posts yet. The agent will report a window only after it has at least three observations.
+These are descriptive results, not automatic schedule changes. Compare windows only after enough like-for-like posts exist.
+
+| IST window | Posts | Median saves + shares / 1,000 reach | Mean Reel watch time |
+|---|---:|---:|---:|
+| Sat 15:00 · inside_the_org/carousel | 3 | 0.0 | — |
+| Thu 20:00 · reputation/reel | 3 | 0.0 | 2221.33 |

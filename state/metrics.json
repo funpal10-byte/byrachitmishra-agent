@@ -1,15 +1,320 @@
 {
-  "fetched_at": "2026-11-22T03:57:52+00:00",
+  "fetched_at": "2026-11-29T04:30:42+00:00",
   "count": 50,
   "posts": [
+    {
+      "id": "17911683051329744",
+      "posted": "2026-11-28T10:13:34+0000",
+      "type": "FEED",
+      "permalink": "https://www.instagram.com/p/DgSA5F_FRh9/",
+      "hook": "Who publishes when the approver is asleep?",
+      "reach": 5,
+      "views": 11,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "avg_watch_time": 0,
+      "total_watch_time": 0,
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "pillar": "inside_the_org",
+        "hook_words": 7,
+        "hook_characters": 42,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "10:30"
+        }
+      }
+    },
+    {
+      "id": "18137346433665102",
+      "posted": "2026-11-27T18:52:30+0000",
+      "type": "FEED",
+      "permalink": "https://www.instagram.com/p/DgQXe6ODx5g/",
+      "hook": "What would make you stop this campaign?",
+      "reach": 8,
+      "views": 22,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "avg_watch_time": 0,
+      "total_watch_time": 0,
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "pillar": "ai_in_practice",
+        "hook_words": 7,
+        "hook_characters": 39,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "19:00"
+        }
+      }
+    },
+    {
+      "id": "18120623618018212",
+      "posted": "2026-11-27T08:11:12+0000",
+      "type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DgPOBWEs5bH/",
+      "hook": "Your journey map forgot the sceptic.",
+      "reach": 9,
+      "views": 9,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "avg_watch_time": 2034,
+      "total_watch_time": 16279,
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "reel",
+        "pillar": "ai_marketing",
+        "hook_words": 6,
+        "hook_characters": 36,
+        "visual_treatment": "visual_explainer",
+        "cover_visual": "comparison",
+        "schedule": {
+          "active": false,
+          "selected_time": "08:30"
+        }
+      }
+    },
+    {
+      "id": "18112515883908884",
+      "posted": "2026-11-26T15:00:53+0000",
+      "type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DgNYHHPsucv/",
+      "hook": "Is a 3-point brand lift just noise?",
+      "reach": 25,
+      "views": 27,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "avg_watch_time": 1740,
+      "total_watch_time": 45246,
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "reel",
+        "pillar": "reputation",
+        "hook_words": 7,
+        "hook_characters": 35,
+        "visual_treatment": "visual_explainer",
+        "cover_visual": "comparison",
+        "schedule": {
+          "active": true,
+          "selected_time": "13:00",
+          "candidates": [
+            "13:00",
+            "17:00"
+          ],
+          "week_index": 0
+        }
+      }
+    },
+    {
+      "id": "18134830981895772",
+      "posted": "2026-11-25T22:25:47+0000",
+      "type": "FEED",
+      "permalink": "https://www.instagram.com/p/DgLmTZpm4H7/",
+      "hook": "The ticket closed. Did the account stay?",
+      "reach": 5,
+      "views": 11,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "avg_watch_time": 0,
+      "total_watch_time": 0,
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "pillar": "ai_in_practice",
+        "hook_words": 7,
+        "hook_characters": 40,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "20:00"
+        }
+      }
+    },
+    {
+      "id": "17908463385602635",
+      "posted": "2026-11-25T12:39:49+0000",
+      "type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DgKjLc0RXXi/",
+      "hook": "Your AI mention isn't a citation.",
+      "reach": 6,
+      "views": 7,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "avg_watch_time": 1987,
+      "total_watch_time": 11925,
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "reel",
+        "pillar": "reputation",
+        "hook_words": 6,
+        "hook_characters": 33,
+        "visual_treatment": "visual_explainer",
+        "cover_visual": "comparison",
+        "schedule": {
+          "active": false,
+          "selected_time": "08:30"
+        }
+      }
+    },
+    {
+      "id": "18476465746140558",
+      "posted": "2026-11-24T17:31:54+0000",
+      "type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DgIfzi7gRKQ/",
+      "hook": "Fast reply. Still no resolution?",
+      "reach": 8,
+      "views": 11,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "avg_watch_time": 9708,
+      "total_watch_time": 97086,
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "reel",
+        "pillar": "ai_marketing",
+        "hook_words": 5,
+        "hook_characters": 32,
+        "visual_treatment": "visual_explainer",
+        "cover_visual": "comparison",
+        "schedule": {
+          "active": false,
+          "selected_time": "19:00"
+        }
+      }
+    },
+    {
+      "id": "18033037406688803",
+      "posted": "2026-11-23T21:14:27+0000",
+      "type": "FEED",
+      "permalink": "https://www.instagram.com/p/DgGUjJ5D7h2/",
+      "hook": "New logo. Why change the name?",
+      "reach": 7,
+      "views": 11,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "avg_watch_time": 0,
+      "total_watch_time": 0,
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "pillar": "b2b_brand",
+        "hook_words": 6,
+        "hook_characters": 30,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "19:00"
+        }
+      }
+    },
+    {
+      "id": "18134851642789001",
+      "posted": "2026-11-23T08:56:38+0000",
+      "type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DgFAFZrE9kQ/",
+      "hook": "Nobody owns the next customer update.",
+      "reach": 10,
+      "views": 14,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "avg_watch_time": 3986,
+      "total_watch_time": 39868,
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "reel",
+        "pillar": "b2b_brand",
+        "hook_words": 6,
+        "hook_characters": 37,
+        "visual_treatment": "visual_explainer",
+        "cover_visual": "bottleneck",
+        "schedule": {
+          "active": false,
+          "selected_time": "08:30"
+        }
+      }
+    },
+    {
+      "id": "17917227456513330",
+      "posted": "2026-11-22T11:11:16+0000",
+      "type": "FEED",
+      "permalink": "https://www.instagram.com/p/DgCqud4lq9b/",
+      "hook": "First hires fix your budget ceiling.",
+      "reach": 6,
+      "views": 15,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "avg_watch_time": 0,
+      "total_watch_time": 0,
+      "experiment": {
+        "hook_type": "cost",
+        "evidence_type": "source",
+        "format": "carousel",
+        "pillar": "inside_the_org",
+        "hook_words": 6,
+        "hook_characters": 36,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "10:30"
+        }
+      }
+    },
     {
       "id": "18102135425086672",
       "posted": "2026-11-21T09:38:30+0000",
       "type": "FEED",
       "permalink": "https://www.instagram.com/p/Df_7UvZlYmt/",
       "hook": "Your marketing budget is the first to be cut.",
-      "reach": 4,
-      "views": 15,
+      "reach": 6,
+      "views": 16,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -38,8 +343,8 @@
       "type": "FEED",
       "permalink": "https://www.instagram.com/p/Df-dsW8Gkzv/",
       "hook": "Generic AI copy is a governance failure.",
-      "reach": 3,
-      "views": 10,
+      "reach": 6,
+      "views": 16,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -98,15 +403,15 @@
       "type": "REELS",
       "permalink": "https://www.instagram.com/reel/Df7H3UOlwHC/",
       "hook": "Trust breaks when claims outpace plant ops.",
-      "reach": 10,
-      "views": 10,
+      "reach": 11,
+      "views": 11,
       "likes": 0,
       "comments": 0,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "avg_watch_time": 1109,
-      "total_watch_time": 11093,
+      "avg_watch_time": 1126,
+      "total_watch_time": 12393,
       "experiment": {
         "hook_type": "framework",
         "evidence_type": "framework",
@@ -133,8 +438,8 @@
       "type": "FEED",
       "permalink": "https://www.instagram.com/p/Df5gstbjy7f/",
       "hook": "Adjectives do not teach AI your brand voice.",
-      "reach": 5,
-      "views": 19,
+      "reach": 6,
+      "views": 22,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -223,8 +528,8 @@
       "type": "FEED",
       "permalink": "https://www.instagram.com/p/Df0MzzXASe_/",
       "hook": "Activity is not executive visibility",
-      "reach": 7,
-      "views": 15,
+      "reach": 8,
+      "views": 16,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -253,8 +558,8 @@
       "type": "FEED",
       "permalink": "https://www.instagram.com/p/DfwbsgEETbL/",
       "hook": "Most case studies hide the messy middle.",
-      "reach": 7,
-      "views": 21,
+      "reach": 9,
+      "views": 23,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -1226,312 +1531,20 @@
           "selected_time": "20:00"
         }
       }
-    },
-    {
-      "id": "18119677216748763",
-      "posted": "2026-10-20T16:51:33+0000",
-      "type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DeuTXTEiYNf/",
-      "hook": "Prompt libraries will not protect your brand.",
-      "reach": 12,
-      "views": 15,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0,
-      "avg_watch_time": 2476,
-      "total_watch_time": 29720,
-      "experiment": {
-        "hook_type": "distinction",
-        "evidence_type": "practitioner_observation",
-        "format": "reel",
-        "pillar": "ai_marketing",
-        "hook_words": 7,
-        "hook_characters": 45,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "comparison",
-        "schedule": {
-          "active": false,
-          "selected_time": "19:00"
-        }
-      }
-    },
-    {
-      "id": "17970257126961152",
-      "posted": "2026-10-19T15:31:55+0000",
-      "type": "FEED",
-      "permalink": "https://www.instagram.com/p/DerlhxPGruN/",
-      "hook": "Your product sheet is not a story.",
-      "reach": 8,
-      "views": 14,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0,
-      "avg_watch_time": 0,
-      "total_watch_time": 0,
-      "experiment": {
-        "hook_type": "distinction",
-        "evidence_type": "source",
-        "format": "carousel",
-        "pillar": "b2b_brand",
-        "hook_words": 7,
-        "hook_characters": 34,
-        "visual_treatment": "carousel",
-        "cover_visual": "",
-        "schedule": {
-          "active": false,
-          "selected_time": "19:00"
-        }
-      }
-    },
-    {
-      "id": "17879099064631986",
-      "posted": "2026-10-19T07:40:44+0000",
-      "type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Deqvkz0Dewx/",
-      "hook": "Why pay more for identical steel?",
-      "reach": 22,
-      "views": 33,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0,
-      "avg_watch_time": 4564,
-      "total_watch_time": 104983,
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "reel",
-        "pillar": "b2b_brand",
-        "hook_words": 6,
-        "hook_characters": 33,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "comparison",
-        "schedule": {
-          "active": false,
-          "selected_time": "08:30"
-        }
-      }
-    },
-    {
-      "id": "18220665598355219",
-      "posted": "2026-10-18T05:46:57+0000",
-      "type": "FEED",
-      "permalink": "https://www.instagram.com/p/Den9yZCG4ko/",
-      "hook": "Your attribution dashboard is lying to you.",
-      "reach": 8,
-      "views": 26,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0,
-      "avg_watch_time": 0,
-      "total_watch_time": 0,
-      "experiment": {
-        "hook_type": "claim",
-        "evidence_type": "source",
-        "format": "carousel",
-        "pillar": "inside_the_org",
-        "hook_words": 7,
-        "hook_characters": 43,
-        "visual_treatment": "carousel",
-        "cover_visual": "",
-        "schedule": {
-          "active": false,
-          "selected_time": "10:30"
-        }
-      }
-    },
-    {
-      "id": "18109476848353587",
-      "posted": "2026-10-17T09:13:15+0000",
-      "type": "FEED",
-      "permalink": "https://www.instagram.com/p/Delwmo0lpvo/",
-      "hook": "Awareness is why budgets get cut.",
-      "reach": 14,
-      "views": 44,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0,
-      "avg_watch_time": 0,
-      "total_watch_time": 0,
-      "experiment": {
-        "hook_type": "cost",
-        "evidence_type": "practitioner_observation",
-        "format": "carousel",
-        "pillar": "inside_the_org",
-        "hook_words": 6,
-        "hook_characters": 33,
-        "visual_treatment": "carousel",
-        "cover_visual": "",
-        "schedule": {
-          "active": false,
-          "selected_time": "10:30"
-        }
-      }
-    },
-    {
-      "id": "18232041556325181",
-      "posted": "2026-10-16T17:21:10+0000",
-      "type": "FEED",
-      "permalink": "https://www.instagram.com/p/DekDpUSnMfL/",
-      "hook": "Prompts make you faster at being wrong.",
-      "reach": 10,
-      "views": 18,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 1,
-      "avg_watch_time": 0,
-      "total_watch_time": 0,
-      "experiment": {
-        "hook_type": "correction",
-        "evidence_type": "source",
-        "format": "carousel",
-        "pillar": "ai_in_practice",
-        "hook_words": 7,
-        "hook_characters": 39,
-        "visual_treatment": "carousel",
-        "cover_visual": "",
-        "schedule": {
-          "active": false,
-          "selected_time": "19:00"
-        }
-      }
-    },
-    {
-      "id": "18108041858361673",
-      "posted": "2026-10-16T07:04:05+0000",
-      "type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Dei8_wCgD6J/",
-      "hook": "Why your AI audit fails procurement.",
-      "reach": 11,
-      "views": 14,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0,
-      "avg_watch_time": 6708,
-      "total_watch_time": 73788,
-      "experiment": {
-        "hook_type": "correction",
-        "evidence_type": "practitioner_observation",
-        "format": "reel",
-        "pillar": "ai_marketing",
-        "hook_words": 6,
-        "hook_characters": 36,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "checklist",
-        "schedule": {
-          "active": false,
-          "selected_time": "08:30"
-        }
-      }
-    },
-    {
-      "id": "17960910396213579",
-      "posted": "2026-10-15T13:21:06+0000",
-      "type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DehDTbYDGL6/",
-      "hook": "Your legal team is ruining your crisis response.",
-      "reach": 9,
-      "views": 17,
-      "likes": 1,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 1,
-      "avg_watch_time": 11082,
-      "total_watch_time": 110822,
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "reel",
-        "pillar": "reputation",
-        "hook_words": 8,
-        "hook_characters": 48,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "comparison",
-        "schedule": {
-          "active": true,
-          "selected_time": "13:00",
-          "candidates": [
-            "13:00",
-            "17:00"
-          ],
-          "week_index": 0
-        }
-      }
-    },
-    {
-      "id": "18112382294605031",
-      "posted": "2026-10-14T18:31:14+0000",
-      "type": "FEED",
-      "permalink": "https://www.instagram.com/p/DefCEv5icx1/",
-      "hook": "AI copy will pass grammar and still ruin you.",
-      "reach": 7,
-      "views": 15,
-      "likes": 1,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 1,
-      "avg_watch_time": 0,
-      "total_watch_time": 0,
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "carousel",
-        "pillar": "ai_in_practice",
-        "hook_words": 9,
-        "hook_characters": 45,
-        "visual_treatment": "carousel",
-        "cover_visual": "",
-        "schedule": {
-          "active": false,
-          "selected_time": "20:00"
-        }
-      }
-    },
-    {
-      "id": "18153109528523028",
-      "posted": "2026-10-14T07:29:34+0000",
-      "type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Ded2UL7Ckvg/",
-      "hook": "Your reputation ledger has no line item.",
-      "reach": 14,
-      "views": 18,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0,
-      "avg_watch_time": 1870,
-      "total_watch_time": 29921,
-      "experiment": {
-        "hook_type": "claim",
-        "evidence_type": "practitioner_observation",
-        "format": "reel",
-        "pillar": "reputation",
-        "hook_words": 7,
-        "hook_characters": 40,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "comparison",
-        "schedule": {
-          "active": false,
-          "selected_time": "08:30"
-        }
-      }
     }
   ],
-  "timing": []
+  "timing": [
+    {
+      "window": "Sat 15:00 \u00b7 inside_the_org/carousel",
+      "posts": 3,
+      "median_save_share_per_1000_reach": 0.0,
+      "mean_avg_watch_time": null
+    },
+    {
+      "window": "Thu 20:00 \u00b7 reputation/reel",
+      "posts": 3,
+      "median_save_share_per_1000_reach": 0.0,
+      "mean_avg_watch_time": 2221.33
+    }
+  ]
 }
