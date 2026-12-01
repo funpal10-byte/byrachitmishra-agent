@@ -1,0 +1,269 @@
+{
+  "title": "Map the customer your satisfaction survey misses",
+  "pillar": "b2b_brand",
+  "format": "carousel",
+  "primary_keyword": "B2B customer experience",
+  "hook": "Happy users. An unhappy renewal sponsor.",
+  "claim": "Three-role account experience map with different questions and deliverables for users, sponsors and finance.",
+  "hook_candidates": [
+    "Happy users. An unhappy renewal sponsor.",
+    "Map the customer your satisfaction survey misses",
+    "Three-role account experience map with different questions and deliverables for users, sponsors and finance."
+  ],
+  "hook_reason": "Names the reader’s concrete situation and delivers the associated tool on the next panel.",
+  "content_version": 4,
+  "status": "draft",
+  "scheduled_for": "2026-12-07T19:00:00+05:30",
+  "caption": "Happy users. An unhappy renewal sponsor.\n\nB2B customer experience needs more than one respondent.\n\nThe source describes a programme that helped operational users while missing the executive sponsor’s concerns. Treat that as a case to learn from, not a prediction for every account.\n\nBuild a role map: user → service route; sponsor → progress against the business case; finance, where relevant → cost and usage context. Assign an owner and next conversation to any empty row.\n\nThis does not guarantee renewal. It makes missing perspectives visible. Save it before reviewing your next account score.\n\nRead the source: https://www.rachitmishra.in/2017/04/19/the-art-of-customer-experience-good-to-extraordinary/",
+  "alt_text": "Map the customer your satisfaction survey misses",
+  "hashtags": [
+    "#B2BMarketing",
+    "#BrandStrategy",
+    "#MarketingLeadership"
+  ],
+  "failure_mode": "The proposed tool needs local evidence and context; it does not guarantee a commercial outcome.",
+  "source": "blog",
+  "source_url": "https://www.rachitmishra.in/2017/04/19/the-art-of-customer-experience-good-to-extraordinary/",
+  "source_title": "The B2B CX Programme That Worked for Half the Account",
+  "sources": [
+    {
+      "title": "The B2B CX Programme That Worked for Half the Account",
+      "url": "https://www.rachitmishra.in/2017/04/19/the-art-of-customer-experience-good-to-extraordinary/"
+    }
+  ],
+  "evidence": {
+    "type": "source",
+    "source_url": "https://www.rachitmishra.in/2017/04/19/the-art-of-customer-experience-good-to-extraordinary/",
+    "detail": "Proposed working method adapted from the assigned blog."
+  },
+  "reader_decision": {
+    "cluster": "customer_experience",
+    "key": "multi_stakeholder_cx_mapping",
+    "question": "Why are our customer satisfaction scores high while key accounts continue to churn at renewal time?",
+    "tool": "Three-role account experience map with different questions and deliverables for users, sponsors and finance.",
+    "novelty": "Maps parallel, role-specific experience tracks across the full buying committee, contrasting with single-respondent NPS surveys."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct source and copy review",
+    "method": "Interactive review of all ten posts against the saved full blog sources; not a successful hosted Gemini review."
+  },
+  "recovery_provenance": "Source-authored and directly reviewed in Codex after the hosted provider exhausted quota.",
+  "slides": [
+    {
+      "headline": "Happy users. An unhappy renewal sponsor."
+    },
+    {
+      "headline": "Map the account before reading its score.",
+      "body": "List who uses, sponsors and pays for the service. Check what each person needs from the relationship.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Users",
+            "detail": "Can they get the work done?"
+          },
+          {
+            "label": "Sponsor",
+            "detail": "Is the business case progressing?"
+          },
+          {
+            "label": "Finance",
+            "detail": "Can they explain cost and usage?"
+          }
+        ],
+        "note": "Stakeholder mapping template"
+      }
+    },
+    {
+      "headline": "Give the user a working service route.",
+      "body": "Keep a named contact, issue follow-up and check-ins suited to the account.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Ask",
+            "detail": "Which task still creates friction?"
+          },
+          {
+            "label": "Record",
+            "detail": "Owner and next update"
+          }
+        ],
+        "note": "User experience track"
+      }
+    },
+    {
+      "headline": "Give the sponsor an outcome conversation.",
+      "body": "Review progress against the case used to justify the purchase, including gaps and uncertainty.",
+      "visual": {
+        "kind": "comparison",
+        "items": [
+          {
+            "label": "Service report",
+            "detail": "Tickets and response times"
+          },
+          {
+            "label": "Sponsor review",
+            "detail": "Business case and progress"
+          }
+        ],
+        "note": "Different questions"
+      }
+    },
+    {
+      "headline": "Give finance usable cost context.",
+      "body": "Where relevant, provide a cost-and-usage summary they can use in an internal review.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Include",
+            "detail": "Agreed cost and usage definitions"
+          },
+          {
+            "label": "Check",
+            "detail": "Can finance use it without chasing?"
+          }
+        ],
+        "note": "Finance experience track"
+      }
+    },
+    {
+      "headline": "Do not turn one response into an account view.",
+      "body": "Mark which roles supplied feedback and which are missing. Ask the missing role directly.",
+      "visual": {
+        "kind": "comparison",
+        "items": [
+          {
+            "label": "What you know",
+            "detail": "One contact’s reported experience"
+          },
+          {
+            "label": "What is missing",
+            "detail": "The other roles’ perspectives"
+          }
+        ],
+        "note": "Coverage check"
+      }
+    },
+    {
+      "headline": "One account. Different questions.",
+      "body": "Save the role map for your next renewal review. Full source in the caption."
+    }
+  ],
+  "useful_takeaway": {
+    "kind": "template",
+    "visible_steps": [
+      "Users Can they get the work done?",
+      "Sponsor Is the business case progressing?",
+      "Finance Can they explain cost and usage?",
+      "Ask Which task still creates friction?"
+    ]
+  },
+  "claim_support": [
+    {
+      "claim": "Happy users. An unhappy renewal sponsor.",
+      "source_excerpt": "The fix: a stakeholder-mapped CX programme We rebuilt the programme around three distinct experience tracks running in parallel rather than one generic journey. The operational contact kept the responsiveness and check-in cadence that was already working. The executive sponsor got a quarterly outcome review — a short, structured conversation tied explicitly to the business case they’d made internally to justify the purchase, not to service tickets or response times. Finance, where relevant to the account size, got a simplified cost-and-usage summary they could use in their own internal reviews without having to request it from anyone. Stakeholder What they actually care about What the original programme gave them Operational / day-to-day contact Responsiveness, ease of use, fast issue resolution Everything — this was the only persona designed for Executive sponsor Whether the outcome they promised internally is being delivered Nothing structured — occasional informal updates at best Finance / procurement Cost, usage, easy internal reporting Nothing — had to request information manually when needed ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/the-art-of-customer-experience-good-to-extraordinary/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Map the account before reading its score.\nList who uses, sponsors and pays for the service. Check what each person needs from the relationship.\nUsers\nCan they get the work done?\nSponsor\nIs the business case progressing?\nFinance\nCan they explain cost and usage?\nStakeholder mapping template",
+      "source_excerpt": "The fix: a stakeholder-mapped CX programme We rebuilt the programme around three distinct experience tracks running in parallel rather than one generic journey. The operational contact kept the responsiveness and check-in cadence that was already working. The executive sponsor got a quarterly outcome review — a short, structured conversation tied explicitly to the business case they’d made internally to justify the purchase, not to service tickets or response times. Finance, where relevant to the account size, got a simplified cost-and-usage summary they could use in their own internal reviews without having to request it from anyone. Stakeholder What they actually care about What the original programme gave them Operational / day-to-day contact Responsiveness, ease of use, fast issue resolution Everything — this was the only persona designed for Executive sponsor Whether the outcome they promised internally is being delivered Nothing structured — occasional informal updates at best Finance / procurement Cost, usage, easy internal reporting Nothing — had to request information manually when needed ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/the-art-of-customer-experience-good-to-extraordinary/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Give the user a working service route.\nKeep a named contact, issue follow-up and check-ins suited to the account.\nAsk\nWhich task still creates friction?\nRecord\nOwner and next update\nUser experience track",
+      "source_excerpt": "The fix: a stakeholder-mapped CX programme We rebuilt the programme around three distinct experience tracks running in parallel rather than one generic journey. The operational contact kept the responsiveness and check-in cadence that was already working. The executive sponsor got a quarterly outcome review — a short, structured conversation tied explicitly to the business case they’d made internally to justify the purchase, not to service tickets or response times. Finance, where relevant to the account size, got a simplified cost-and-usage summary they could use in their own internal reviews without having to request it from anyone. Stakeholder What they actually care about What the original programme gave them Operational / day-to-day contact Responsiveness, ease of use, fast issue resolution Everything — this was the only persona designed for Executive sponsor Whether the outcome they promised internally is being delivered Nothing structured — occasional informal updates at best Finance / procurement Cost, usage, easy internal reporting Nothing — had to request information manually when needed ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/the-art-of-customer-experience-good-to-extraordinary/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Give the sponsor an outcome conversation.\nReview progress against the case used to justify the purchase, including gaps and uncertainty.\nService report\nTickets and response times\nSponsor review\nBusiness case and progress\nDifferent questions",
+      "source_excerpt": "The fix: a stakeholder-mapped CX programme We rebuilt the programme around three distinct experience tracks running in parallel rather than one generic journey. The operational contact kept the responsiveness and check-in cadence that was already working. The executive sponsor got a quarterly outcome review — a short, structured conversation tied explicitly to the business case they’d made internally to justify the purchase, not to service tickets or response times. Finance, where relevant to the account size, got a simplified cost-and-usage summary they could use in their own internal reviews without having to request it from anyone. Stakeholder What they actually care about What the original programme gave them Operational / day-to-day contact Responsiveness, ease of use, fast issue resolution Everything — this was the only persona designed for Executive sponsor Whether the outcome they promised internally is being delivered Nothing structured — occasional informal updates at best Finance / procurement Cost, usage, easy internal reporting Nothing — had to request information manually when needed ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/the-art-of-customer-experience-good-to-extraordinary/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Give finance usable cost context.\nWhere relevant, provide a cost-and-usage summary they can use in an internal review.\nInclude\nAgreed cost and usage definitions\nCheck\nCan finance use it without chasing?\nFinance experience track",
+      "source_excerpt": "The fix: a stakeholder-mapped CX programme We rebuilt the programme around three distinct experience tracks running in parallel rather than one generic journey. The operational contact kept the responsiveness and check-in cadence that was already working. The executive sponsor got a quarterly outcome review — a short, structured conversation tied explicitly to the business case they’d made internally to justify the purchase, not to service tickets or response times. Finance, where relevant to the account size, got a simplified cost-and-usage summary they could use in their own internal reviews without having to request it from anyone. Stakeholder What they actually care about What the original programme gave them Operational / day-to-day contact Responsiveness, ease of use, fast issue resolution Everything — this was the only persona designed for Executive sponsor Whether the outcome they promised internally is being delivered Nothing structured — occasional informal updates at best Finance / procurement Cost, usage, easy internal reporting Nothing — had to request information manually when needed ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/the-art-of-customer-experience-good-to-extraordinary/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Do not turn one response into an account view.\nMark which roles supplied feedback and which are missing. Ask the missing role directly.\nWhat you know\nOne contact’s reported experience\nWhat is missing\nThe other roles’ perspectives\nCoverage check",
+      "source_excerpt": "The fix: a stakeholder-mapped CX programme We rebuilt the programme around three distinct experience tracks running in parallel rather than one generic journey. The operational contact kept the responsiveness and check-in cadence that was already working. The executive sponsor got a quarterly outcome review — a short, structured conversation tied explicitly to the business case they’d made internally to justify the purchase, not to service tickets or response times. Finance, where relevant to the account size, got a simplified cost-and-usage summary they could use in their own internal reviews without having to request it from anyone. Stakeholder What they actually care about What the original programme gave them Operational / day-to-day contact Responsiveness, ease of use, fast issue resolution Everything — this was the only persona designed for Executive sponsor Whether the outcome they promised internally is being delivered Nothing structured — occasional informal updates at best Finance / procurement Cost, usage, easy internal reporting Nothing — had to request information manually when needed ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/the-art-of-customer-experience-good-to-extraordinary/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "One account. Different questions.\nSave the role map for your next renewal review. Full source in the caption.",
+      "source_excerpt": "The fix: a stakeholder-mapped CX programme We rebuilt the programme around three distinct experience tracks running in parallel rather than one generic journey. The operational contact kept the responsiveness and check-in cadence that was already working. The executive sponsor got a quarterly outcome review — a short, structured conversation tied explicitly to the business case they’d made internally to justify the purchase, not to service tickets or response times. Finance, where relevant to the account size, got a simplified cost-and-usage summary they could use in their own internal reviews without having to request it from anyone. Stakeholder What they actually care about What the original programme gave them Operational / day-to-day contact Responsiveness, ease of use, fast issue resolution Everything — this was the only persona designed for Executive sponsor Whether the outcome they promised internally is being delivered Nothing structured — occasional informal updates at best Finance / procurement Cost, usage, easy internal reporting Nothing — had to request information manually when needed ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/the-art-of-customer-experience-good-to-extraordinary/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    }
+  ],
+  "rendered_visuals": [
+    "checklist",
+    "checklist",
+    "comparison",
+    "checklist",
+    "comparison"
+  ],
+  "images": [
+    "content/queue/2026-12-07/mon-1900-map-the-customer-your-satisfaction-survey-misses/slide-01.jpg",
+    "content/queue/2026-12-07/mon-1900-map-the-customer-your-satisfaction-survey-misses/slide-02.jpg",
+    "content/queue/2026-12-07/mon-1900-map-the-customer-your-satisfaction-survey-misses/slide-03.jpg",
+    "content/queue/2026-12-07/mon-1900-map-the-customer-your-satisfaction-survey-misses/slide-04.jpg",
+    "content/queue/2026-12-07/mon-1900-map-the-customer-your-satisfaction-survey-misses/slide-05.jpg",
+    "content/queue/2026-12-07/mon-1900-map-the-customer-your-satisfaction-survey-misses/slide-06.jpg",
+    "content/queue/2026-12-07/mon-1900-map-the-customer-your-satisfaction-survey-misses/slide-07.jpg"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct visual review",
+    "method": "Inspected every rendered carousel slide, cover, grid crop and one decoded frame from every video beat; audio decoded and volume checked.",
+    "reviewed_images": 7,
+    "video_sample_seconds": [],
+    "grid_crop_reviewed": true,
+    "fingerprint": "09e5aebaa421b28e87743e76e3e61ecc021c458707dc567f0a94ac20edefd41c"
+  },
+  "schedule_experiment": {
+    "active": false,
+    "selected_time": "19:00"
+  },
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "cluster": "customer_experience",
+      "key": "multi_stakeholder_cx_mapping",
+      "question": "Why are our customer satisfaction scores high while key accounts continue to churn at renewal time?",
+      "tool": "Three-role account experience map with different questions and deliverables for users, sponsors and finance.",
+      "novelty": "Maps parallel, role-specific experience tracks across the full buying committee, contrasting with single-respondent NPS surveys."
+    },
+    "pillar": "b2b_brand",
+    "hook_words": 6,
+    "hook_characters": 40,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "19:00"
+    }
+  },
+  "warnings": []
+}

@@ -1,0 +1,263 @@
+{
+  "title": "Rewrite a case study around the customer problem",
+  "pillar": "reputation",
+  "format": "reel",
+  "primary_keyword": "B2B storytelling",
+  "hook": "Your case study opens with the wrong hero.",
+  "claim": "Before/after opening and protagonist–obstacle–stakes–resolution writing template.",
+  "hook_candidates": [
+    "Your case study opens with the wrong hero.",
+    "Rewrite a case study around the customer problem",
+    "Before/after opening and protagonist–obstacle–stakes–resolution writing template."
+  ],
+  "hook_reason": "Names the reader’s concrete situation and delivers the associated tool on the next panel.",
+  "content_version": 4,
+  "status": "draft",
+  "scheduled_for": "2026-12-10T13:00:00+05:30",
+  "caption": "Your case study opens with the wrong hero.\n\nB2B storytelling needs a protagonist, obstacle and honest resolution.\n\nTry this opening template: “[Customer or role] needed [outcome], but [specific obstacle] put [stake] at risk.” Then explain the action, evidence and limits.\n\nThe shipment example is hypothetical. Use a named customer only with permission, and keep any outcome within what the evidence supports. Technical detail belongs when it explains the problem or fix.\n\nSave the template for your next case-study brief.\n\nRead the source: https://www.rachitmishra.in/2017/04/19/brand-storytelling-strategies/",
+  "alt_text": "Rewrite a case study around the customer problem",
+  "hashtags": [
+    "#B2BMarketing",
+    "#BrandStrategy",
+    "#MarketingLeadership"
+  ],
+  "failure_mode": "The proposed tool needs local evidence and context; it does not guarantee a commercial outcome.",
+  "source": "blog",
+  "source_url": "https://www.rachitmishra.in/2017/04/19/brand-storytelling-strategies/",
+  "source_title": "Brand Storytelling Strategies That Actually Work",
+  "sources": [
+    {
+      "title": "Brand Storytelling Strategies That Actually Work",
+      "url": "https://www.rachitmishra.in/2017/04/19/brand-storytelling-strategies/"
+    }
+  ],
+  "evidence": {
+    "type": "source",
+    "source_url": "https://www.rachitmishra.in/2017/04/19/brand-storytelling-strategies/",
+    "detail": "Proposed working method adapted from the assigned blog."
+  },
+  "reader_decision": {
+    "cluster": "positioning",
+    "key": "b2b_story_structure_audit",
+    "question": "How do we audit technical B2B case studies to ensure they tell a real story with structural tension rather than copy disguised as a story?",
+    "tool": "Before/after opening and protagonist–obstacle–stakes–resolution writing template.",
+    "novelty": "Focuses on narrative tension, technical precision, and moving brand claims out of opening sentences, differing from previous positioning posts on category entry points."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct source and copy review",
+    "method": "Interactive review of all ten posts against the saved full blog sources; not a successful hosted Gemini review."
+  },
+  "recovery_provenance": "Source-authored and directly reviewed in Codex after the hosted provider exhausted quota.",
+  "reel_script": [
+    {
+      "onscreen": "Your case study opens with the wrong hero.",
+      "voiceover": "Your case study opens with the wrong hero.",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "timecode": "0:00-0:05"
+    },
+    {
+      "onscreen": "Move inside the customer’s problem.",
+      "voiceover": "Move inside the customer’s problem.",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "visual": {
+        "kind": "comparison",
+        "items": [
+          {
+            "label": "Vendor opening",
+            "detail": "We improved delivery"
+          },
+          {
+            "label": "Customer opening",
+            "detail": "A launch faced a shipment delay"
+          }
+        ],
+        "note": "Hypothetical opening"
+      },
+      "timecode": "0:05-0:14"
+    },
+    {
+      "onscreen": "Fill these story fields.",
+      "voiceover": "Fill these story fields.",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Protagonist",
+            "detail": "Who needed what?"
+          },
+          {
+            "label": "Obstacle",
+            "detail": "What blocked them?"
+          },
+          {
+            "label": "Stakes",
+            "detail": "Why did it matter?"
+          }
+        ],
+        "note": "Writing template"
+      },
+      "timecode": "0:14-0:23"
+    },
+    {
+      "onscreen": "Show the resolution without a magic fix.",
+      "voiceover": "Show the resolution without a magic fix.",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Action",
+            "detail": "What actually changed?"
+          },
+          {
+            "label": "Evidence",
+            "detail": "What supports the outcome?"
+          },
+          {
+            "label": "Limits",
+            "detail": "What remained difficult?"
+          }
+        ],
+        "note": "Writing template"
+      },
+      "timecode": "0:23-0:33"
+    },
+    {
+      "onscreen": "Keep technical detail that explains the fix.",
+      "voiceover": "Keep technical detail that explains the fix.",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "timecode": "0:33-0:37"
+    },
+    {
+      "onscreen": "Rewrite one opening before adding adjectives.",
+      "voiceover": "Rewrite one opening before adding adjectives.",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "timecode": "0:37-0:41"
+    }
+  ],
+  "reel_cover": {
+    "headline": "Who is the case-study hero?",
+    "signal": "Start with their problem",
+    "layout": "signal"
+  },
+  "reel_variant": "standard_explainer",
+  "useful_takeaway": {
+    "kind": "template",
+    "visible_steps": [
+      "Vendor opening We improved delivery",
+      "Customer opening A launch faced a shipment delay",
+      "Protagonist Who needed what?",
+      "Obstacle What blocked them?"
+    ]
+  },
+  "claim_support": [
+    {
+      "claim": "Your case study opens with the wrong hero.",
+      "source_excerpt": "The structure that actually works Every reliably effective brand story follows a recognisable shape: a specific protagonist (a named customer, a named problem, not “customers” in the abstract), a real obstacle with real stakes, and a resolution that’s honest about what it took — not an instant, effortless fix. Harvard Business Review’s research on narrative and persuasion has found that stories with concrete, specific detail are remembered and believed at higher rates than abstract claims making the identical underlying point — specificity isn’t decoration, it’s the mechanism that makes a story more persuasive than a message. Marketing copy A story States a claim (“we reduce delivery times”) Creates tension and resolves it, with a specific protagonist Abstract customers (“clients see faster results”) A named, specific customer and situation Instant, effortless resolution Honest about what it actually took to fix Optimised for the brand’s voice Told from the protagonist’s point of view ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/brand-storytelling-strategies/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Move inside the customer’s problem.\nVendor opening\nWe improved delivery\nCustomer opening\nA launch faced a shipment delay\nHypothetical opening",
+      "source_excerpt": "The structure that actually works Every reliably effective brand story follows a recognisable shape: a specific protagonist (a named customer, a named problem, not “customers” in the abstract), a real obstacle with real stakes, and a resolution that’s honest about what it took — not an instant, effortless fix. Harvard Business Review’s research on narrative and persuasion has found that stories with concrete, specific detail are remembered and believed at higher rates than abstract claims making the identical underlying point — specificity isn’t decoration, it’s the mechanism that makes a story more persuasive than a message. Marketing copy A story States a claim (“we reduce delivery times”) Creates tension and resolves it, with a specific protagonist Abstract customers (“clients see faster results”) A named, specific customer and situation Instant, effortless resolution Honest about what it actually took to fix Optimised for the brand’s voice Told from the protagonist’s point of view ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/brand-storytelling-strategies/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Fill these story fields.\nProtagonist\nWho needed what?\nObstacle\nWhat blocked them?\nStakes\nWhy did it matter?\nWriting template",
+      "source_excerpt": "The structure that actually works Every reliably effective brand story follows a recognisable shape: a specific protagonist (a named customer, a named problem, not “customers” in the abstract), a real obstacle with real stakes, and a resolution that’s honest about what it took — not an instant, effortless fix. Harvard Business Review’s research on narrative and persuasion has found that stories with concrete, specific detail are remembered and believed at higher rates than abstract claims making the identical underlying point — specificity isn’t decoration, it’s the mechanism that makes a story more persuasive than a message. Marketing copy A story States a claim (“we reduce delivery times”) Creates tension and resolves it, with a specific protagonist Abstract customers (“clients see faster results”) A named, specific customer and situation Instant, effortless resolution Honest about what it actually took to fix Optimised for the brand’s voice Told from the protagonist’s point of view ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/brand-storytelling-strategies/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Show the resolution without a magic fix.\nAction\nWhat actually changed?\nEvidence\nWhat supports the outcome?\nLimits\nWhat remained difficult?\nWriting template",
+      "source_excerpt": "The structure that actually works Every reliably effective brand story follows a recognisable shape: a specific protagonist (a named customer, a named problem, not “customers” in the abstract), a real obstacle with real stakes, and a resolution that’s honest about what it took — not an instant, effortless fix. Harvard Business Review’s research on narrative and persuasion has found that stories with concrete, specific detail are remembered and believed at higher rates than abstract claims making the identical underlying point — specificity isn’t decoration, it’s the mechanism that makes a story more persuasive than a message. Marketing copy A story States a claim (“we reduce delivery times”) Creates tension and resolves it, with a specific protagonist Abstract customers (“clients see faster results”) A named, specific customer and situation Instant, effortless resolution Honest about what it actually took to fix Optimised for the brand’s voice Told from the protagonist’s point of view ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/brand-storytelling-strategies/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Keep technical detail that explains the fix.",
+      "source_excerpt": "The structure that actually works Every reliably effective brand story follows a recognisable shape: a specific protagonist (a named customer, a named problem, not “customers” in the abstract), a real obstacle with real stakes, and a resolution that’s honest about what it took — not an instant, effortless fix. Harvard Business Review’s research on narrative and persuasion has found that stories with concrete, specific detail are remembered and believed at higher rates than abstract claims making the identical underlying point — specificity isn’t decoration, it’s the mechanism that makes a story more persuasive than a message. Marketing copy A story States a claim (“we reduce delivery times”) Creates tension and resolves it, with a specific protagonist Abstract customers (“clients see faster results”) A named, specific customer and situation Instant, effortless resolution Honest about what it actually took to fix Optimised for the brand’s voice Told from the protagonist’s point of view ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/brand-storytelling-strategies/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Rewrite one opening before adding adjectives.",
+      "source_excerpt": "The structure that actually works Every reliably effective brand story follows a recognisable shape: a specific protagonist (a named customer, a named problem, not “customers” in the abstract), a real obstacle with real stakes, and a resolution that’s honest about what it took — not an instant, effortless fix. Harvard Business Review’s research on narrative and persuasion has found that stories with concrete, specific detail are remembered and believed at higher rates than abstract claims making the identical underlying point — specificity isn’t decoration, it’s the mechanism that makes a story more persuasive than a message. Marketing copy A story States a claim (“we reduce delivery times”) Creates tension and resolves it, with a specific protagonist Abstract customers (“clients see faster results”) A named, specific customer and situation Instant, effortless resolution Honest about what it actually took to fix Optimised for the brand’s voice Told from the protagonist’s point of view ",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/brand-storytelling-strategies/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    }
+  ],
+  "rendered_visuals": [
+    "comparison",
+    "checklist",
+    "checklist"
+  ],
+  "duration_seconds": 41,
+  "reel_assets": {
+    "background": {
+      "source": "designed_gradient"
+    },
+    "music": {
+      "source": "music_folder",
+      "file": "bed-something (11).mp3"
+    }
+  },
+  "video": "reel.mp4",
+  "images": [
+    "content/queue/2026-12-07/thu-1300-rewrite-a-case-study-around-the-customer-problem/reel-cover.jpg"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct visual review",
+    "method": "Inspected every rendered carousel slide, cover, grid crop and one decoded frame from every video beat; audio decoded and volume checked.",
+    "reviewed_images": 1,
+    "video_sample_seconds": [
+      2.5,
+      9.5,
+      18.5,
+      28.0,
+      35.0,
+      39.0
+    ],
+    "grid_crop_reviewed": true,
+    "fingerprint": "bb993dcacadbceca3b19282720d1ece10795f951295098e1cff0e9239a4c7ae8"
+  },
+  "schedule_experiment": {
+    "active": false,
+    "selected_time": "13:00"
+  },
+  "experiment": {
+    "hook_type": "correction",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "standard_explainer",
+    "reader_decision": {
+      "cluster": "positioning",
+      "key": "b2b_story_structure_audit",
+      "question": "How do we audit technical B2B case studies to ensure they tell a real story with structural tension rather than copy disguised as a story?",
+      "tool": "Before/after opening and protagonist–obstacle–stakes–resolution writing template.",
+      "novelty": "Focuses on narrative tension, technical precision, and moving brand claims out of opening sentences, differing from previous positioning posts on category entry points."
+    },
+    "pillar": "reputation",
+    "hook_words": 8,
+    "hook_characters": 42,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "13:00"
+    }
+  },
+  "warnings": []
+}

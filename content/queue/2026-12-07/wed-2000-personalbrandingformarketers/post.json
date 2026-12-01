@@ -1,0 +1,251 @@
+{
+  "title": "personalbrandingformarketers",
+  "pillar": "ai_in_practice",
+  "format": "carousel",
+  "primary_keyword": "personal branding for marketers",
+  "claim": "Personal branding for marketers only transfers into executive career opportunities when built on checkable track-record specificity rather than generic posting volume.",
+  "hook": "Follower count won't get you a board seat.",
+  "hook_candidates": [
+    "Follower count won't get you a board seat.",
+    "Most personal branding advice fails marketers.",
+    "High reach won't build executive credibility."
+  ],
+  "hook_reason": "It addresses senior marketers aiming for board seats and advisory roles, directly contrasting vanity reach with verifiable career outcomes from the source.",
+  "claim_support": [
+    {
+      "claim": "Follower count won't get you a board seat.",
+      "source_excerpt": "Follower count, on its own, doesn’t transfer — I’ve seen candidates with large but disengaged followings lose out to candidates with a few hundred followers and three genuinely substantive posts a recruiter could point to in an interview. The gap between “has a personal brand” and “has a personal brand that helps their career” is almost entirely about specificity: a generic marketing-thought-leader persona is interchangeable with a few thousand others; a specific point of view, defended consistently, is not.",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/personal-branding-authentic-voice/",
+      "scope": "Practitioner observation across hiring searches and senior career evaluations.",
+      "basis": "source"
+    },
+    {
+      "claim": "Credibility requires named context and real numbers, matching how you actually work inside an organisation.",
+      "source_excerpt": "Second, writing that’s checkable: named companies, real numbers, specific campaigns, rather than vague claims about “driving results.” LinkedIn’s own research on content performance has found that specific, opinionated posts consistently outperform generic industry commentary — the platform’s own data backs the same instinct.",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/personal-branding-authentic-voice/",
+      "scope": "LinkedIn content performance research and B2B marketer evaluation.",
+      "basis": "source"
+    },
+    {
+      "claim": "Contribute to an existing discussion with a substantive comment, guest piece or panel contribution.",
+      "source_excerpt": "Third, and least discussed: showing up in other people’s spaces, not just your own feed. A substantive comment on someone else’s post, a guest contribution, a conference panel — these compound differently than solo posting because they borrow an existing audience’s attention rather than only building your own from zero.",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/personal-branding-authentic-voice/",
+      "scope": "Proposed audience-building practice; no guaranteed speed or career outcome.",
+      "basis": "proposed_advice"
+    }
+  ],
+  "evidence": {
+    "type": "source",
+    "detail": "The author’s published discussion of checkable work, specificity and participation in other professional spaces.",
+    "source_url": "https://www.rachitmishra.in/2017/04/19/personal-branding-authentic-voice/"
+  },
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "1. Audit posts Audit posts for named companies and real numbers",
+      "2. Test consistency Test consistency of claims and daily work",
+      "3. Execute tactics Execute borrowed-space tactics via peer comments"
+    ]
+  },
+  "slides": [
+    {
+      "headline": "Follower count won't get you a board seat."
+    },
+    {
+      "kicker": "The Transfer Gap",
+      "headline": "Name one decision a recruiter can verify.",
+      "body": "Pick work you can discuss publicly. State your decision, supporting evidence and the limits of your claim.",
+      "visual": {
+        "kind": "comparison",
+        "items": [
+          {
+            "label": "Broad claim",
+            "detail": "I drove growth"
+          },
+          {
+            "label": "Checkable account",
+            "detail": "Decision + evidence + limits"
+          }
+        ],
+        "note": "Suggested writing test"
+      }
+    },
+    {
+      "kicker": "Specificity Filter",
+      "headline": "Narrow your territory to stay memorable",
+      "body": "Generic thought leadership makes you interchangeable. A narrow point of view makes your experience defensible.",
+      "visual": {
+        "kind": "comparison",
+        "items": [
+          {
+            "label": "Broad Persona",
+            "detail": "Generic marketing commentary"
+          },
+          {
+            "label": "Specific Territory",
+            "detail": "Defended niche point of view"
+          }
+        ],
+        "note": "Specificity test from the source"
+      }
+    },
+    {
+      "kicker": "Proof Test",
+      "headline": "Audit every post for 5-minute checkability",
+      "body": "Credibility requires named context and real numbers, matching how you actually work inside an organisation.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Check 1: Verification",
+            "detail": "Can a reader check claims in five minutes?"
+          },
+          {
+            "label": "Check 2: Consistent Work",
+            "detail": "Does posting reflect operational reality?"
+          }
+        ],
+        "note": "Suggested five-minute review"
+      }
+    },
+    {
+      "kicker": "Audience Borrowing",
+      "headline": "Build authority in established spaces",
+      "body": "Contribute to an existing discussion with a substantive comment, guest piece or panel contribution.",
+      "visual": {
+        "kind": "bottleneck",
+        "items": [
+          {
+            "label": "Solo Feed Posting",
+            "detail": "Building audience from zero"
+          },
+          {
+            "label": "Borrowed Spaces",
+            "detail": "Engaging in established forums"
+          }
+        ],
+        "note": "Audience-building approaches"
+      }
+    },
+    {
+      "kicker": "Executive Audit",
+      "headline": "Run the personal brand checkability audit",
+      "body": "Audit your public track record before optimizing posting frequency.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "1. Audit posts",
+            "detail": "Audit posts for named companies and real numbers"
+          },
+          {
+            "label": "2. Test consistency",
+            "detail": "Test consistency of claims and daily work"
+          },
+          {
+            "label": "3. Execute tactics",
+            "detail": "Execute borrowed-space tactics via peer comments"
+          }
+        ],
+        "note": "Usable career checkability audit"
+      }
+    },
+    {
+      "headline": "Visibility must match operational proof.",
+      "body": "Use the checkability audit on your next post. Full article: rachitmishra.in; the exact source is in the caption."
+    }
+  ],
+  "caption": "Follower count won't get you a board seat.\n\nPersonal branding for marketers starts with a claim someone can check.\n\nTry this on one public example of your work: What was the situation? Which decision did you make? What evidence can you share, and what cannot you claim from it?\n\nKeep confidential details out. Specificity should make your judgment understandable, not expose a client’s private information.\n\nThen contribute that perspective to a relevant discussion beyond your own feed. A substantive comment or guest contribution gives people another way to evaluate your thinking.\n\nUse a five-minute review as a proposed editing exercise, not a claim about how every recruiter hires. Save this for your next portfolio or profile update.\n\nRead the source: https://www.rachitmishra.in/2017/04/19/personal-branding-authentic-voice/",
+  "alt_text": "Carousel: checkable professional claims and useful contributions to industry discussions.",
+  "hashtags": [
+    "#personalbranding",
+    "#marketingleadership",
+    "#b2bmarketing"
+  ],
+  "cta": "Send this to the senior marketer refining their executive positioning deck.",
+  "failure_mode": "The post could land poorly if senior marketers interpret it as dismissing social media entirely rather than shifting focus from generic volume to checkable track-record specificity.",
+  "sources": [
+    {
+      "title": "Personal Branding for Marketers: What Actually Transfers to a Career",
+      "url": "https://www.rachitmishra.in/2017/04/19/personal-branding-authentic-voice/"
+    }
+  ],
+  "content_version": 4,
+  "reader_decision": {
+    "cluster": "leadership",
+    "key": "marketer_personal_brand_transfer",
+    "question": "How can a senior marketer build an online personal brand that actually transfers into checkable career opportunities like board seats?",
+    "tool": "Personal brand checkability audit comparing generic thought-leadership posting tactics against checkable track-record metrics and external contributions.",
+    "novelty": "Evaluates individual professional posting checkability and audience borrowing, whereas executive positioning posts focused on corporate governance guardrails."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct source and copy review",
+    "method": "Interactive review of all ten posts against the saved full blog sources; not a successful hosted Gemini review."
+  },
+  "scheduled_for": "2026-12-09T20:00:00+05:30",
+  "status": "draft",
+  "source": "blog",
+  "source_url": "https://www.rachitmishra.in/2017/04/19/personal-branding-authentic-voice/",
+  "source_title": "Personal Branding for Marketers: What Actually Transfers to a Career",
+  "schedule_experiment": {
+    "active": false,
+    "selected_time": "20:00"
+  },
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "cluster": "leadership",
+      "key": "marketer_personal_brand_transfer",
+      "question": "How can a senior marketer build an online personal brand that actually transfers into checkable career opportunities like board seats?",
+      "tool": "Personal brand checkability audit comparing generic thought-leadership posting tactics against checkable track-record metrics and external contributions.",
+      "novelty": "Evaluates individual professional posting checkability and audience borrowing, whereas executive positioning posts focused on corporate governance guardrails."
+    },
+    "pillar": "ai_in_practice",
+    "hook_words": 8,
+    "hook_characters": 42,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "20:00"
+    }
+  },
+  "source_preflight": {
+    "status": "reachable",
+    "url": "https://www.rachitmishra.in/2017/04/19/personal-branding-authentic-voice/",
+    "final_url": "https://www.rachitmishra.in/2017/04/19/personal-branding-authentic-voice/",
+    "http_status": 200
+  },
+  "images": [
+    "content/queue/2026-12-07/wed-2000-personalbrandingformarketers/slide-01.jpg",
+    "content/queue/2026-12-07/wed-2000-personalbrandingformarketers/slide-02.jpg",
+    "content/queue/2026-12-07/wed-2000-personalbrandingformarketers/slide-03.jpg",
+    "content/queue/2026-12-07/wed-2000-personalbrandingformarketers/slide-04.jpg",
+    "content/queue/2026-12-07/wed-2000-personalbrandingformarketers/slide-05.jpg",
+    "content/queue/2026-12-07/wed-2000-personalbrandingformarketers/slide-06.jpg",
+    "content/queue/2026-12-07/wed-2000-personalbrandingformarketers/slide-07.jpg"
+  ],
+  "rendered_visuals": [
+    "comparison",
+    "comparison",
+    "checklist",
+    "bottleneck",
+    "checklist"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct visual review",
+    "method": "Inspected every rendered carousel slide, cover, grid crop and one decoded frame from every video beat; audio decoded and volume checked.",
+    "reviewed_images": 7,
+    "video_sample_seconds": [],
+    "grid_crop_reviewed": true,
+    "fingerprint": "6e120b3b380d51e7e5772fd4af6a9e2ab86919172f52b6f586832c2c3d73a8f4"
+  },
+  "warnings": []
+}

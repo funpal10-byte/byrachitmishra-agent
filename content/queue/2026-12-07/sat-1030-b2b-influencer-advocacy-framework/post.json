@@ -1,0 +1,252 @@
+{
+  "hook_candidates": [
+    "A big audience can still miss your buyers.",
+    "Choose influence by buyer relevance.",
+    "Which voices do your buyers consult?"
+  ],
+  "hook_reason": "Connects audience size to the buyer-relevance shortlist delivered on slide two.",
+  "claim_support": [
+    {
+      "claim": "A big audience can still miss your buyers.",
+      "source_excerpt": "Most B2B marketing teams either skip influence entirely, assuming it’s a consumer-only tactic, or try to import the consumer playbook wholesale — a paid-post calendar with a B2B veneer — and wonder why it underperforms.",
+      "source_url": "https://www.rachitmishra.in/2017/04/19/influencer-marketing-elevate-brand-reach/",
+      "scope": "B2B marketing category analysis",
+      "basis": "source"
+    }
+  ],
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "Name the voice Record who buyers cite",
+      "Test relevance Match a real buyer question"
+    ]
+  },
+  "title": "b2b_influencer_advocacy_framework",
+  "pillar": "inside_the_org",
+  "format": "carousel",
+  "primary_keyword": "b2b influencer marketing",
+  "claim": "B2B influencer marketing fails when it copies consumer reach models instead of building trust through independent analysts, practitioners, and employee subject-matter experts.",
+  "hook": "A big audience can still miss your buyers.",
+  "evidence": {
+    "type": "source",
+    "detail": "Source discussion of buyer credibility, expert voices and independent B2B influence.",
+    "source_url": "https://www.rachitmishra.in/2017/04/19/influencer-marketing-elevate-brand-reach/"
+  },
+  "slides": [
+    {
+      "headline": "A big audience can still miss your buyers."
+    },
+    {
+      "kicker": "The Mechanism Split",
+      "headline": "Ask sales which voices buyers already cite.",
+      "body": "List an analyst, a practitioner and an employee expert. Match each to a question your buyers ask.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Name the voice",
+            "detail": "Record who buyers cite"
+          },
+          {
+            "label": "Test relevance",
+            "detail": "Match a real buyer question"
+          }
+        ],
+        "note": "Suggested check"
+      }
+    },
+    {
+      "kicker": "Who Counts",
+      "headline": "Three sources of genuine B2B influence.",
+      "body": "Effective voices are analysts, practitioners, and your own technical employees.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Industry Analysts",
+            "detail": "Independent niche experts"
+          },
+          {
+            "label": "Practitioners",
+            "detail": "Peers with track records"
+          }
+        ],
+        "note": "Engagement patterns"
+      }
+    },
+    {
+      "kicker": "The Fatal Error",
+      "headline": "Keep the expert’s judgment independent.",
+      "body": "Agree the subject and disclosure requirements. Let the expert explain their own view, including limitations.",
+      "visual": {
+        "kind": "comparison",
+        "items": [
+          {
+            "label": "Scripted endorsement",
+            "detail": "Repeats the brand’s preferred claim"
+          },
+          {
+            "label": "Independent view",
+            "detail": "Explains evidence and limitations"
+          }
+        ],
+        "note": "Suggested check"
+      }
+    },
+    {
+      "kicker": "Program Structure",
+      "headline": "What a working B2B program looks like.",
+      "body": "Replace paid campaigns with co-created research and employee advocacy.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Joint Research",
+            "detail": "Co-create studies"
+          },
+          {
+            "label": "Expert Support",
+            "detail": "Give engineers time"
+          }
+        ],
+        "note": "Structural framework"
+      }
+    },
+    {
+      "kicker": "The Budget Reality",
+      "headline": "Budget for expertise and editorial time.",
+      "body": "Compare the work each approach needs. Employee advocacy still requires time, support and clear boundaries.",
+      "visual": {
+        "kind": "comparison",
+        "items": [
+          {
+            "label": "Paid collaboration",
+            "detail": "Budget fees and disclosure"
+          },
+          {
+            "label": "Employee advocacy",
+            "detail": "Budget expert and editorial time"
+          }
+        ],
+        "note": "Planning considerations"
+      }
+    },
+    {
+      "kicker": "Audit Your Approach",
+      "headline": "Run the B2B influencer identification test.",
+      "body": "Identify who your specific buyer listens to before allocating budget.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Map trust",
+            "detail": "List who buyers cite"
+          },
+          {
+            "label": "Protect independence",
+            "detail": "Agree topic, not the verdict"
+          }
+        ],
+        "note": "Suggested check"
+      }
+    },
+    {
+      "headline": "Choose the voice your buyers can learn from."
+    }
+  ],
+  "caption": "A big audience can still miss your buyers.\n\nStart b2b influencer marketing with buyer relevance.\n\nAsk sales which analysts, practitioners and technical experts come up in customer conversations. Build a shortlist with three fields: the voice, the question they help answer, and evidence that your buyers consult them.\n\nThen choose the collaboration. Co-created research, an expert discussion and employee advocacy require different budgets and support. None removes the need for clear disclosure or independent judgment.\n\nAgree the subject and boundaries; do not prescribe the verdict. Save this before briefing your next expert collaboration.\n\nRead the source: https://www.rachitmishra.in/2017/04/19/influencer-marketing-elevate-brand-reach/",
+  "alt_text": "Slide deck on b2b influencer marketing strategies.",
+  "hashtags": [
+    "#B2BMarketing",
+    "#InfluencerMarketing",
+    "#BrandStrategy"
+  ],
+  "cta": "Send this to whoever is building your next strategy.",
+  "failure_mode": "Readers might assume influencer marketing only applies to software firms, missing its structural application in industrial sectors.",
+  "content_version": 4,
+  "reader_decision": {
+    "cluster": "commercial",
+    "key": "b2b_influencer_advocacy_framework",
+    "question": "How do we build a B2B influencer strategy around trust and credibility without wasting budget on consumer-style paid social posts?",
+    "tool": "Credibility vs reach comparison table paired with a 3-tier B2B influencer identification framework (analysts, practitioners, employee advocates).",
+    "novelty": "Focuses on employee advocacy programs and un-scripted analyst co-creation, whereas previous commercial posts focused on budget allocation and margin defense."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct source and copy review",
+    "method": "Interactive review of all ten posts against the saved full blog sources; not a successful hosted Gemini review."
+  },
+  "scheduled_for": "2026-12-12T10:30:00+05:30",
+  "status": "draft",
+  "source": "blog",
+  "source_url": "https://www.rachitmishra.in/2017/04/19/influencer-marketing-elevate-brand-reach/",
+  "source_title": "Influencer Marketing: Elevate Brand Reach the B2B Way",
+  "schedule_experiment": {
+    "active": false,
+    "selected_time": "10:30"
+  },
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "cluster": "commercial",
+      "key": "b2b_influencer_advocacy_framework",
+      "question": "How do we build a B2B influencer strategy around trust and credibility without wasting budget on consumer-style paid social posts?",
+      "tool": "Credibility vs reach comparison table paired with a 3-tier B2B influencer identification framework (analysts, practitioners, employee advocates).",
+      "novelty": "Focuses on employee advocacy programs and un-scripted analyst co-creation, whereas previous commercial posts focused on budget allocation and margin defense."
+    },
+    "pillar": "inside_the_org",
+    "hook_words": 8,
+    "hook_characters": 42,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "10:30"
+    }
+  },
+  "source_preflight": {
+    "status": "reachable",
+    "url": "https://www.rachitmishra.in/2017/04/19/influencer-marketing-elevate-brand-reach/",
+    "final_url": "https://www.rachitmishra.in/2017/04/19/influencer-marketing-elevate-brand-reach/",
+    "http_status": 200
+  },
+  "sources": [
+    {
+      "title": "Paid post calendars fail in B2B.",
+      "url": "https://www.rachitmishra.in/2017/04/19/influencer-marketing-elevate-brand-reach/"
+    }
+  ],
+  "images": [
+    "content/queue/2026-12-07/sat-1030-b2b-influencer-advocacy-framework/slide-01.jpg",
+    "content/queue/2026-12-07/sat-1030-b2b-influencer-advocacy-framework/slide-02.jpg",
+    "content/queue/2026-12-07/sat-1030-b2b-influencer-advocacy-framework/slide-03.jpg",
+    "content/queue/2026-12-07/sat-1030-b2b-influencer-advocacy-framework/slide-04.jpg",
+    "content/queue/2026-12-07/sat-1030-b2b-influencer-advocacy-framework/slide-05.jpg",
+    "content/queue/2026-12-07/sat-1030-b2b-influencer-advocacy-framework/slide-06.jpg",
+    "content/queue/2026-12-07/sat-1030-b2b-influencer-advocacy-framework/slide-07.jpg",
+    "content/queue/2026-12-07/sat-1030-b2b-influencer-advocacy-framework/slide-08.jpg"
+  ],
+  "rendered_visuals": [
+    "comparison",
+    "checklist",
+    "bottleneck",
+    "checklist",
+    "comparison",
+    "checklist"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct visual review",
+    "method": "Inspected every rendered carousel slide, cover, grid crop and one decoded frame from every video beat; audio decoded and volume checked.",
+    "reviewed_images": 8,
+    "video_sample_seconds": [],
+    "grid_crop_reviewed": true,
+    "fingerprint": "c85da26d4dc09c1a70f8c97cee5c4a33fe6741e68afd56e869e25ebcf27589a1"
+  },
+  "warnings": []
+}
