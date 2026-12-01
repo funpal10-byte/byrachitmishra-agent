@@ -142,6 +142,13 @@ def main() -> int:
         problems = validate(post, require_visuals=post.get("content_version", 1) >= 2) + check_voice(
             post, brand.voice.get("banned_phrases", [])
         )
+        if post.get('content_version', 0) >= 4:
+            from .media_review import approval_valid
+            try:
+                if not approval_valid(post, f.parent):
+                    problems.append('Rendered media approval is missing or content changed after review')
+            except (OSError, ValueError):
+                problems.append('Reviewed media cannot be verified')
         if not problems:
             quality_checked.append(f)
             continue
@@ -194,7 +201,11 @@ def main() -> int:
 
     # What is already on the account. Checked against every post before it is
     # sent, so a lost commit can never cause the same thing to post twice.
-    already_live = publish.recent_captions()
+    try:
+        already_live = publish.recent_captions()
+    except Exception:
+        print('[publish] Cannot verify existing media; withholding this run to avoid duplicates', file=sys.stderr)
+        return 1
     if already_live:
         print(f"[publish] {len(already_live)} existing posts read for duplicate checking")
 
@@ -207,13 +218,20 @@ def main() -> int:
         first_line = (post.get("caption") or "").strip().splitlines()[0].strip().lower()[:90] \
             if post.get("caption") else ""
         if first_line and first_line in already_live:
-            print(f"[dupe] {folder.name} is already on the account — marking published, not resending")
-            post["status"] = "published"
-            post["published_at"] = dt.datetime.now(brand.timezone).isoformat()
-            post["media_id"] = post.get("media_id") or "recovered-duplicate"
+            matches = already_live[first_line]
+            exact = [m for m in matches if (m.get('caption') or '').strip() == publish._full_caption(post).strip()]
+            known_ids = {str(json.loads(p.read_text(encoding='utf-8')).get('media_id') or '')
+                         for p in config.PUBLISHED_DIR.rglob('post.json')}
+            recover = len(exact) == 1 and exact[0].get('timestamp') and str(exact[0]['id']) not in known_ids
+            if recover:
+                post.update(status='published', published_at=exact[0]['timestamp'], media_id=exact[0]['id'])
+                print(f'[recover] {folder.name}: exact caption matched a real Instagram media record')
+            else:
+                post.update(status='skipped', skipped_reason='Caption opening already live; not a new publication',
+                            duplicate_of=[m['id'] for m in matches])
+                print(f'[dupe] {folder.name}: retained as skipped, not counted as a publication')
             f.write_text(json.dumps(post, indent=2, ensure_ascii=False), encoding="utf-8")
-            (folder / "reel.mp4").unlink(missing_ok=True)
-            archive(folder)
+            archive(folder, published=bool(recover))
             continue
         # Images live beside post.json. Resolve by filename rather than by the
         # path recorded at generation time — the folder moves from queue/ to
@@ -257,6 +275,9 @@ def main() -> int:
         post["status"] = "published"
         post["published_at"] = dt.datetime.now(brand.timezone).isoformat()
         post["media_id"] = media_id
+        if first_line:
+            already_live.setdefault(first_line, []).append({'id':media_id,
+                'timestamp':post['published_at'], 'caption':publish._full_caption(post)})
         f.write_text(json.dumps(post, indent=2, ensure_ascii=False), encoding="utf-8")
 
         # The video is on Instagram now. Keeping a copy in git would add a few

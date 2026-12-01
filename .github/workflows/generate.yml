@@ -112,9 +112,9 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: content/queue/${{ needs.prepare.outputs.week }}/
-          key: weekly-v2-${{ needs.prepare.outputs.week }}-${{ github.run_id }}-${{ github.run_attempt }}
+          key: weekly-v4-${{ needs.prepare.outputs.week }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
-            weekly-v2-${{ needs.prepare.outputs.week }}-
+            weekly-v4-${{ needs.prepare.outputs.week }}-
 
       - name: Restore incomplete batch
         if: inputs.recovery_run_id != ''
@@ -165,7 +165,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: content/queue/${{ needs.prepare.outputs.week }}/
-          key: weekly-v2-${{ needs.prepare.outputs.week }}-${{ github.run_id }}-${{ github.run_attempt }}
+          key: weekly-v4-${{ needs.prepare.outputs.week }}-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Preserve batch for review and recovery
         if: always() && steps.batch.outcome != 'skipped'

@@ -69,6 +69,14 @@ def write_readable(post: dict, folder: Path, images: list[Path], problems: list[
         payoff = post["useful_takeaway"]
         a(f"> Useful takeaway ({payoff['kind']}): " + " / ".join(payoff['visible_steps']))
         a("> Editorial review: passed novelty, visible payoff and source-fidelity checks")
+    if post.get('reader_decision'):
+        a('> Reader decision: ' + post['reader_decision'].get('question',''))
+        a('> New contribution: ' + post['reader_decision'].get('novelty',''))
+    if post.get('hook_candidates'):
+        a('> Hook alternatives: ' + ' / '.join(post['hook_candidates']))
+        a('> Selected because: ' + post.get('hook_reason',''))
+    if post.get('media_review',{}).get('approved'):
+        a('> Rendered-media review passed: phone-size images, grid crop and sampled Reel frames. Approval is bound to these files.')
     evidence = post.get("evidence") or {}
     if isinstance(evidence, dict) and evidence.get("detail"):
         a(f">")
@@ -129,8 +137,7 @@ def write_readable(post: dict, folder: Path, images: list[Path], problems: list[
         a("")
         if (folder / "reel.mp4").exists():
             a("`reel.mp4` has been generated from this script and will publish "
-              "automatically. To use your own footage instead, replace that file "
-              "and delete `.generated-reel` from this folder.")
+              "automatically. Replacing media or editing copy requires a new rendered-media review before publishing.")
         else:
             a("No video generated. Film this and drop it in as `reel.mp4`.")
         a("")
@@ -199,6 +206,8 @@ def main() -> int:
     automated_slots = [s for s in brand.slots if pillars.get(s["pillar"]) and pillars[s["pillar"]].automate]
     try:
         plan = blog_pool.week_plan(batch_dir, automated_slots, pillars, memory)
+        from .content_strategy import decision_plan
+        decisions = decision_plan(batch_dir, plan, memory)
         print(f"[blog] {len(plan)} distinct full blog articles planned; retries reuse SOURCE_PLAN.json")
     except Exception as exc:
         print(f"[blog] Cannot build a source-backed week: {exc}", file=sys.stderr)
@@ -207,6 +216,7 @@ def main() -> int:
     failures: list[str] = []
     reel_count = 0      # rotates music/background so two Reels differ
     carousel_count = 0  # same idea for carousel hook photos
+    reel_slots = [f"{s['day']}-{s['time']}" for s in automated_slots if s['format'] == 'reel']
 
     for slot in brand.slots:
         pillar = pillars.get(slot["pillar"])
@@ -226,8 +236,14 @@ def main() -> int:
             old = json.loads(existing[0].read_text(encoding="utf-8"))
             summary.append(f"- **{when}** — [{old.get('title')}]({existing[0].parent.name}/POST.md)")
             continue
-        article = plan[f"{slot['day']}-{slot['time']}"]
+        article = dict(plan[f"{slot['day']}-{slot['time']}"])
+        article['_editorial_plan'] = decisions[f"{slot['day']}-{slot['time']}"]
+        article['_reel_variant'] = ('short_explainer' if f"{slot['day']}-{slot['time']}" in reel_slots[:2]
+                                    else 'standard_explainer')
+        repair_path = batch_dir / f'{prefix}REPAIR.txt'
         slot_brief = blog_pool.article_brief(article)
+        if repair_path.exists():
+            slot_brief += '\nPREVIOUS RENDERED DRAFT FAILED. Repair these specific problems:\n' + repair_path.read_text(encoding='utf-8')
         print(f"[write] {pillar.name} · {slot['format']} · {when}")
 
         try:
@@ -247,7 +263,7 @@ def main() -> int:
         )
         post["scheduled_for"] = scheduled.isoformat()
         post["status"] = "draft"
-        post["content_version"] = 3
+        post["content_version"] = max(4, post.get('content_version', 0))
         post["source"] = article.get("source", "blog")
         if article.get('research_angle'):
             post['research_angle'] = article['research_angle']
@@ -299,6 +315,14 @@ def main() -> int:
         if problems:
             failures.append(f"{folder.name}: final quality check failed: {'; '.join(problems)}")
             continue
+        try:
+            from .media_review import review_media
+            post['media_review'] = review_media(post, folder)
+        except Exception as exc:
+            failures.append(f'{folder.name}: rendered-media review failed: {exc}')
+            repair_path.write_text(str(exc), encoding='utf-8')
+            continue
+        repair_path.unlink(missing_ok=True)
         post["warnings"] = problems
 
         (folder / "post.json").write_text(json.dumps(post, indent=2, ensure_ascii=False), encoding="utf-8")

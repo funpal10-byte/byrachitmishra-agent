@@ -1,0 +1,27 @@
+# Content quality update — November 30, 2026
+
+The calendar remains ten posts (five carousels and five Reels), with the existing bottle-green theme and solid backgrounds.
+
+## What changes for new batches
+
+- Plan the whole week around distinct reader decisions before drafting. Use at most two posts per topic cluster; blogs remain the main source, with at most two researched developments.
+- Remember the actual visible takeaways from recent posts. Reject repeated decision keys and the demonstrated legacy repetitions about AI approvals, adjective-based prompts and AI ignoring websites. The editorial reviewer handles other semantic overlaps.
+- Generate three hook candidates and record why the selected promise matches the visible tool. Start the useful example/action by panel two.
+- Record claim-level excerpts, source URLs, scope and whether a statement is a fact, hypothetical example or proposed advice. Reject fabricated excerpts and uncovered quantitative assertions. A valid source quote alone does not establish truth; the reviewer must check meaning and caveats.
+- Simplify Reel thumbnails to a large headline and specific payoff signal. Keep infographics inside the video. Two of the five Reels test a readable 20–35-second format; the others retain the existing explainer treatment. This is an observational format experiment, not a controlled causal test.
+- Review rendered phone-size slides, centre-cropped covers and sampled frames from the actual MP4. Verify an audio stream. Bind approval to a hash of copy and media, so later edits cannot bypass review. A human still approves the batch PR.
+- Persist visual repair feedback for a retry. Keep v4 checkpoints separate from older unapproved drafts. Treat model gateway timeouts as service failures and move to the next available model.
+- Retain real Instagram IDs and timestamps when recovering an exact lost publication. Caption-opening collisions are skipped rather than logged as fake publications. If the duplicate lookup fails, publishing waits.
+- Fetch metrics every six hours. Missing values stay null. Save first available observations at 24–36 hours and 168–180 hours, with actual age recorded; missed windows stay missing. Compare these age groups separately and label paid/organic distribution unknown unless recorded. Watch-time fields remain raw milliseconds.
+
+## Review and recovery
+
+`POST.md` shows the chosen reader decision, novelty, hook alternatives, source, rendered media and review status. A failed slot remains unapproved and is retried; the agent never fills it with generic content just to reach ten.
+
+For a deliberate copy/media edit, run `python -m agent.media_review path/to/post-folder` with a configured model key, then review the changed PR. This does not publish anything. Existing approved v1–v3 batches retain their original contract.
+
+The checks reduce avoidable repetition and publishing mistakes. They do not guarantee increased reach, model availability or error-free factual judgment. Assess saves, sends and watch time over comparable observation windows; follower growth needs account-level evidence rather than inference from views.
+
+## Instagram archive action
+
+On November 30, 40 recommended carousel posts were archived through Instagram's bulk manager. The profile count changed from 136 to 96. Nothing was deleted. The remaining 53 recommended Reels could not be archived through the Chrome UI, which offered Delete only; they were left unchanged. The exact action manifest is retained in the local audit output.

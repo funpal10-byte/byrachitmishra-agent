@@ -72,8 +72,8 @@ def _get(path: str, params: dict) -> dict:
             r = requests.get(f"{BASE}/{path}", params=params, timeout=30)
         except requests.RequestException as exc:
             if attempt == 2:
-                raise
-            print(f"    network error ({exc}); retrying")
+                raise RuntimeError('Insights network request failed') from None
+            print(f"    network error ({type(exc).__name__}); retrying")
             time.sleep(2 * (attempt + 1))
             continue
         if r.status_code == 200:
@@ -86,14 +86,21 @@ def _get(path: str, params: dict) -> dict:
 
 
 def recent_media(limit: int = 50) -> list[dict]:
-    data = _get(
-        "me/media",
-        {
+    rows, after, seen = [], None, set()
+    while len(rows) < limit:
+        params = {
             "fields": "id,caption,media_type,media_product_type,timestamp,permalink",
-            "limit": limit,
-        },
-    )
-    return data.get("data", [])
+            "limit": min(50, limit-len(rows)),
+        }
+        if after:
+            params['after'] = after
+        data = _get('me/media', params)
+        rows.extend(m for m in data.get('data', []) if m.get('id') not in {r.get('id') for r in rows})
+        after = data.get('paging', {}).get('cursors', {}).get('after')
+        if not data.get('paging', {}).get('next') or not after or after in seen:
+            break
+        seen.add(after)
+    return rows[:limit]
 
 
 def insights(media_id: str) -> dict:
@@ -104,7 +111,7 @@ def insights(media_id: str) -> dict:
         except RuntimeError as exc:
             if "does not support" in str(exc) or "nonexisting field" in str(exc).lower():
                 continue  # try a smaller set
-            if "400" in str(exc):
+            if '400' in str(exc) and ('metric' in str(exc).lower()) and '190' not in str(exc):
                 continue
             raise
         out = {}
@@ -129,7 +136,7 @@ def reel_insights(media_id: str) -> dict:
         try:
             data = _get(f"{media_id}/insights", {"metric": metric})
         except RuntimeError as exc:
-            if "does not support" in str(exc) or "nonexisting field" in str(exc).lower() or "400" in str(exc):
+            if "does not support" in str(exc) or "nonexisting field" in str(exc).lower() or ('400' in str(exc) and 'metric' in str(exc).lower() and '190' not in str(exc)):
                 continue
             raise
         for row in data.get("data", []):
@@ -158,11 +165,14 @@ def collect(limit: int = 50) -> dict:
                 "type": product_type,
                 "permalink": m.get("permalink"),
                 "hook": first_line,
-                **{k: stats.get(k, 0) for k in
+                **{k: stats.get(k) for k in
                    ("reach", "views", "likes", "comments", "saved", "shares",
                     "total_interactions")},
-                "avg_watch_time": stats.get("ig_reels_avg_watch_time", 0),
-                "total_watch_time": stats.get("ig_reels_video_view_total_time", 0),
+                "avg_watch_time": stats.get("ig_reels_avg_watch_time"),
+                "total_watch_time": stats.get("ig_reels_video_view_total_time"),
+                "watch_time_unit": "milliseconds",
+                "available_metrics": sorted(stats),
+                "distribution": "unknown",
             }
         )
         print(f"  {first_line[:60]:<62} reach={stats.get('reach', '-')}")
@@ -173,12 +183,34 @@ def collect(limit: int = 50) -> dict:
         "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "count": len(rows),
         "posts": rows,
-        "timing": experiments.timing_recommendations(rows),
+        "timing": [],  # computed from same-age observations when persisted
     }
 
 
 def _num(rows: list[dict], key: str) -> list[int]:
-    return [int(r.get(key) or 0) for r in rows]
+    return [int(r[key]) for r in rows if r.get(key) is not None]
+
+
+def save_observations(data, folder):
+    """Capture first successful observations near 24h/7d, never overwrite them.
+
+    Six-hour collection tolerates delayed Actions by using 24–36h and 168–180h
+    windows. Store actual age; missing windows stay missing, not backfilled.
+    """
+    folder.mkdir(parents=True, exist_ok=True)
+    now = datetime.fromisoformat(data['fetched_at'])
+    for row in data['posts']:
+        try:
+            age = (now-datetime.fromisoformat(row['posted'].replace('Z','+00:00'))).total_seconds()/3600
+        except (ValueError, TypeError, KeyError):
+            continue
+        for label, lower in (('24h',24),('7d',168)):
+            if lower <= age < lower+12 and row.get('reach') is not None:
+                path = folder / f"{row['id']}-{label}.json"
+                if not path.exists():
+                    path.write_text(json.dumps({**row,'measurement_window':label,'age_hours':round(age,2),
+                        'observed_at':data['fetched_at']},indent=2),encoding='utf-8')
+    return [json.loads(p.read_text(encoding='utf-8')) for p in sorted(folder.glob('*.json'))]
 
 
 def summarise(data: dict) -> str:
@@ -189,7 +221,7 @@ def summarise(data: dict) -> str:
     n = len(rows)
     reach = _num(rows, "reach")
     total_reach = sum(reach)
-    avg = total_reach / n if n else 0
+    avg = total_reach / len(reach) if reach else 0
 
     # "Sends" is the strongest ranking input Instagram currently has, so it is
     # worth watching even when the absolute numbers are tiny.
@@ -202,7 +234,8 @@ def summarise(data: dict) -> str:
         "",
         f"_Fetched {data['fetched_at']}_",
         "",
-        f"- Posts measured: **{n}**",
+        f"- Posts fetched: **{n}**; reach available for **{len(reach)}**. Missing metrics are null, not zero.",
+        '- Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.',
         f"- Total reach: **{total_reach:,}**",
         f"- Mean reach per post: **{avg:.1f}**",
         f"- Best single post: **{max(reach) if reach else 0}**",
@@ -215,9 +248,7 @@ def summarise(data: dict) -> str:
         lines += [
             "> **Read this before drawing conclusions.** At this volume and",
             "> reach, the gap between the best and worst post here is noise,",
-            "> not signal. Instagram shows a new account's post to a small",
-            "> test audience; if it does not convert, distribution stops. No",
-            "> hook, format, hashtag or posting time changes that. Treat this",
+            "> not reliable evidence of a winning format. Treat this",
             "> file as a baseline being established, not as a verdict on any",
             "> individual post.",
             "",
@@ -235,7 +266,7 @@ def summarise(data: dict) -> str:
         lines.append(f"- **{r.get('reach', 0)}** — {r['hook']}")
 
     lines += ["", "## Every post", "",
-              "| Posted | Type | Reach | Saves | Sends | Avg watch time | Hook |",
+              "| Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |",
               "|---|---|---:|---:|---:|---:|---|"]
     for r in rows:
         posted = (r.get("posted") or "")[:10]
@@ -277,6 +308,9 @@ def main() -> int:
     args = ap.parse_args()
 
     data = collect(args.limit)
+    if not args.dry_run:
+        observations = save_observations(data, STATE/'observations')
+        data['timing'] = experiments.timing_recommendations(observations)
     md = summarise(data)
 
     if args.dry_run:

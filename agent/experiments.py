@@ -66,6 +66,8 @@ def post_metadata(post: dict, schedule_experiment: dict | None = None) -> dict:
         "hook_type": classify_hook(hook, str(evidence.get("type", ""))),
         "evidence_type": evidence.get("type", ""),
         "format": post.get("format", ""),
+        "reel_variant": post.get('reel_variant', 'legacy'),
+        "reader_decision": post.get('reader_decision', {}),
         "pillar": post.get("pillar", ""),
         "hook_words": len(hook.split()),
         "hook_characters": len(hook),
@@ -106,6 +108,8 @@ def published_metadata(content_root: Path) -> tuple[dict[str, dict], dict[str, d
             post = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError):
             continue
+        if post.get('media_id') == 'recovered-duplicate':
+            continue  # legacy placeholders are not real publication identities
         metadata = post.get("experiment") or post_metadata(post)
         if media_id := str(post.get("media_id") or ""):
             by_id[media_id] = metadata
@@ -138,6 +142,8 @@ def timing_recommendations(rows: list[dict], min_samples: int = 3) -> list[dict]
     """Summarise comparable posting windows; never claim a winner prematurely."""
     grouped: dict[str, list[dict]] = defaultdict(list)
     for row in rows:
+        if any(row.get(k) is None for k in ('reach','saved','shares')) or not row.get('reach'):
+            continue
         try:
             posted = datetime.fromisoformat(str(row.get("posted") or "").replace("Z", "+00:00"))
         except ValueError:
@@ -148,8 +154,10 @@ def timing_recommendations(rows: list[dict], min_samples: int = 3) -> list[dict]
         metadata = row.get("experiment")
         metadata = metadata if isinstance(metadata, dict) else {}
         label = posted.strftime("%a %H:00")
+        label += f" · {row.get('measurement_window','unknown age')} / {row.get('distribution','unknown')} distribution"
         if metadata.get("pillar") and metadata.get("format"):
             label += f" · {metadata['pillar']}/{metadata['format']}"
+        label += f" / {metadata.get('reel_variant','legacy')}"
         grouped[label].append(row)
 
     out: list[dict] = []
@@ -183,7 +191,7 @@ def timing_markdown(recommendations: list[dict]) -> str:
         "These are descriptive results, not automatic schedule changes. Compare "
         "windows only after enough like-for-like posts exist.",
         "",
-        "| IST window | Posts | Median saves + shares / 1,000 reach | Mean Reel watch time |",
+        "| IST window | Posts | Median saves + shares / 1,000 reach | Mean Reel watch time (ms) |",
         "|---|---:|---:|---:|",
     ]
     for result in recommendations:

@@ -10,6 +10,11 @@ h1{font-size:{{ 100 if headline|length > 25 else 116 }}px;line-height:.96;letter
 {% include 'visual.css' %}
 .visual{margin-top:0}.visual-item{min-height:250px}
 .visual-checklist .visual-item{min-height:0}
+{% if simple %}
+.cover{padding-top:540px}
+h1{font-size:124px;line-height:1.02;margin:36px 0 48px;letter-spacing:-.045em}
+.signal{font-size:42px;line-height:1.25;max-width:850px;color:{{ d.accent }}}
+{% endif %}
 </style></head><body><main class="cover">
 <div class="eyebrow">{{ pillar }}</div><h1>{{ headline }}</h1>
 {% if visual %}{% include 'visual.html' %}{% endif %}

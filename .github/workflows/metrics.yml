@@ -7,8 +7,8 @@ name: Metrics
 on:
   workflow_dispatch:
   schedule:
-    # Sunday 05:30 IST (00:00 UTC) — ahead of generate.yml.
-    - cron: "0 0 * * 0"
+    # Capture comparable 24-hour and seven-day observations.
+    - cron: "0 */6 * * *"
 
 permissions:
   contents: write
@@ -43,7 +43,7 @@ jobs:
             echo "no change in metrics"
             exit 0
           fi
-          git commit -m "metrics: weekly insights refresh"
+          git commit -m "metrics: refresh insights and age-matched observations"
           for i in 1 2 3; do
             git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
             if git push origin "HEAD:${GITHUB_REF_NAME}"; then

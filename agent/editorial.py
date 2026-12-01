@@ -17,6 +17,8 @@ def snapshot(post):
     item = {key: post.get(key, "") for key in (
         "scheduled_for", "title", "hook", "claim", "source_url", "useful_takeaway")}
     item['cta'] = call_to_action(post)
+    item['reader_decision'] = post.get('reader_decision', {})
+    item['visible_takeaway'] = '\n'.join(visible_panels(post))[:5000]
     return item
 
 
@@ -62,6 +64,13 @@ def visible_panels(post):
 def duplicate_problems(post, previous):
     problems = []
     for old in previous:
+        new_key = normalise((post.get('reader_decision') or {}).get('key'))
+        old_key = normalise((old.get('reader_decision') or {}).get('key'))
+        if new_key and new_key == old_key:
+            problems.append('Repeated reader decision: ' + new_key)
+        family = repeated_argument(post)
+        if family and family == repeated_argument(old):
+            problems.append('Repeated underlying argument: ' + family + '. Choose a different reader decision/tool.')
         for field in ("hook", "claim", "cta"):
             left = normalise(call_to_action(post) if field == 'cta' else post.get(field))
             right = normalise(old.get(field))
@@ -74,6 +83,22 @@ def duplicate_problems(post, previous):
                 problems.append(f"Repeated {field} from {old.get('scheduled_for', 'this batch')}: {old.get(field)}. Choose a different idea, not synonyms.")
                 break
     return problems[:5]
+
+
+def repeated_argument(post):
+    """Conservative legacy backfill for the three demonstrated failure clusters.
+
+    This is a regression guard, not a claim to general semantic understanding.
+    The independent reviewer compares full takeaways for other paraphrases.
+    """
+    text = normalise(str(post.get('hook', '')) + ' ' + str(post.get('claim', '')))
+    if 'adjective' in text and any(w in text for w in ('prompt', 'voice', 'copy')):
+        return 'voice requires constraints rather than adjectives'
+    if any(w in text for w in ('draft', 'generation', 'production')) and any(w in text for w in ('queue', 'bottleneck', 'backlog')) and any(w in text for w in ('approval', 'review', 'editing')):
+        return 'drafting speed moves bottleneck to approval'
+    if any(w in text for w in ('ai search', 'search engine', 'chatgpt')) and any(w in text for w in ('ignores', 'filter out', 'not care', 'does not read')) and any(w in text for w in ('blog', 'website', 'marketing copy', 'ad copy')):
+        return 'AI search ignores marketing websites'
+    return ''
 
 
 def payoff_problems(post):

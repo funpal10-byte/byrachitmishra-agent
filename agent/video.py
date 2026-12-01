@@ -455,6 +455,9 @@ def build_reel(post: dict, brand, folder: Path, index: int = 0) -> Path | None:
     work.mkdir(parents=True, exist_ok=True)
     try:
         durations = beat_durations(beats, readable=post.get('content_version', 0) >= 3)
+        if post.get('reel_variant') == 'short_explainer' and not 20 <= sum(durations) <= 35:
+            raise VideoError('Short Reel must remain 20–35 seconds at readable speed')
+        post['duration_seconds'] = sum(durations)
         if post.get('content_version', 0) >= 3:
             elapsed = 0
             for beat, duration in zip(beats, durations):
@@ -472,6 +475,8 @@ def build_reel(post: dict, brand, folder: Path, index: int = 0) -> Path | None:
         music = pick_music(post, brand, index) or generate_music(
             post, brand, work, sum(durations)
         )
+        if post.get('content_version', 0) >= 4 and not music:
+            raise VideoError('No Reel music available; restore a usable track in music/')
         post["reel_assets"] = {
             "background": _asset_record(
                 bg, assets.IMAGE_DIR, "images_folder", "designed_gradient"

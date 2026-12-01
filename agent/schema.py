@@ -38,6 +38,12 @@ POST_SCHEMA: dict = {
         "failure_mode",
     ],
     "properties": {
+        "hook_candidates": {"type":"array", "minItems":3, "maxItems":3,
+                            "items":{"type":"string"}, "description":"Three distinct hooks; choose one verbatim. Required for v4."},
+        "hook_reason": {"type":"string", "description":"Why this specific hook leads to the visible payoff. Required for v4."},
+        "claim_support": {"type":"array", "description":"Required for v4. Cover factual assertions and proposed advice.",
+            "items":{"type":"object", "required":["claim","source_excerpt","source_url","scope","basis"],
+                     "properties":{k:{"type":"string"} for k in ("claim","source_excerpt","source_url","scope","basis")}}},
         "useful_takeaway": {
             "type": "object", "required": ["kind", "visible_steps"],
             "properties": {
@@ -295,7 +301,7 @@ def validate(post: dict, require_visuals: bool = True) -> list[str]:
             if require_visuals and not str(cover.get(key, "")).strip():
                 problems.append(f"reel cover missing {key}")
         cover_headline = str(cover.get("headline", "")).strip()
-        if require_visuals:
+        if require_visuals and post.get('content_version', 0) < 4:
             problems.extend(validate_visual(cover.get("visual"), "reel cover"))
         cover_words = len(cover_headline.split())
         too_long("reel cover headline", cover_headline, LIMITS["reel_cover_headline"])

@@ -12,7 +12,7 @@ from tests.test_schema import reel_post
 
 
 def article(i):
-    return {"title": f"Customer decision {i}", "link": f"https://example.com/article-{i}/",
+    return {"title": f"Distinct subject {i}", "link": f"https://example.com/article-{i}/",
             "body": "A full source article. " * 100, "words": 400,
             "published": f"2026-11-{i + 1:02d}T00:00:00+00:00"}
 
@@ -235,6 +235,8 @@ class ContentPipelineTests(unittest.TestCase):
                  patch.object(config, 'api_key', return_value='test-only'), \
                  patch.object(blog_pool, 'available_articles', return_value=[article(i) for i in range(10)]), \
                  patch.object(generate, 'generate_post', side_effect=draft), \
+                 patch('agent.content_strategy.decision_plan', side_effect=lambda f,p,h:{k:{} for k in p}), \
+                 patch('agent.media_review.review_media', return_value={'approved':True}), \
                  patch.object(run_batch.render, 'render_carousel', side_effect=pictures), \
                  patch.object(run_batch.render, 'render_reel_cover', side_effect=lambda p,b,t: pictures(p,b,t)[0]), \
                  patch.object(run_batch.video, 'build_reel', side_effect=reel), \
@@ -249,4 +251,4 @@ class ContentPipelineTests(unittest.TestCase):
             posts = [json.loads(p.read_text()) for p in queue.rglob('post.json')]
             self.assertEqual(len(posts), 10)
             self.assertEqual(len({p['source_url'] for p in posts}), 10)
-            self.assertTrue(all(p['source'] == 'blog' and p['content_version'] == 3 for p in posts))
+            self.assertTrue(all(p['source'] == 'blog' and p['content_version'] == 4 for p in posts))

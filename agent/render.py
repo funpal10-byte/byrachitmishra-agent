@@ -102,7 +102,7 @@ def render_carousel(post: dict, brand, out_dir: Path, index: int = 0) -> list[Pa
                 W=d["slide_width"],
                 H=d["slide_height"],
             )
-            page.set_content(html, wait_until="networkidle")
+            page.set_content(html, wait_until="domcontentloaded")
             _await_fonts(page)
             path = out_dir / f"slide-{i + 1:02d}.jpg"
             page.screenshot(path=str(path), type="jpeg", quality=92)
@@ -140,11 +140,12 @@ def render_reel_cover(post: dict, brand, out_dir: Path) -> Path | None:
             headline=cover.get("headline", ""),
             signal=cover.get("signal", ""),
             layout=cover.get("layout", "signal"),
-            visual=cover.get("visual"),
+            visual=cover.get("visual") if post.get('content_version', 0) < 4 else None,
+            simple=post.get('content_version', 0) >= 4,
             logo=(assets.data_uri(assets.logo("dark")) if d.get("show_logo", True) else ""),
             d=d,
         )
-        page.set_content(html, wait_until="networkidle")
+        page.set_content(html, wait_until="domcontentloaded")
         _await_fonts(page)
         if page.evaluate("""() => {
             const text = document.querySelector('.signal').getBoundingClientRect();

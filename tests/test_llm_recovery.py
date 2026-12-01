@@ -1,4 +1,5 @@
 import sys
+import base64
 import types
 import unittest
 from unittest.mock import Mock, patch
@@ -27,6 +28,19 @@ class RecoveryTests(unittest.TestCase):
             types.SimpleNamespace(finish_reason='MAX_TOKENS')])
         with self.assertRaisesRegex(llm.LLMError, 'truncated'):
             llm._gemini_text(response)
+
+    def test_gemini_receives_actual_image_bytes(self):
+        from google import genai
+        client=Mock()
+        client.models.generate_content.return_value=types.SimpleNamespace(text='ok',candidates=[])
+        message=[{'role':'user','content':[{'type':'text','text':'Inspect pixels'},
+            {'type':'image','source':{'media_type':'image/jpeg','data':base64.b64encode(b'image bytes').decode()}}]}]
+        with patch.object(genai,'Client',return_value=client),patch.object(llm,'_pace'), \
+             patch.object(llm,'_gemini_candidates',return_value=['test-model']):
+            self.assertEqual(llm._gemini_generate('review',message,100),'ok')
+        parts=client.models.generate_content.call_args.kwargs['contents'][0].parts
+        self.assertEqual(parts[0].text,'Inspect pixels')
+        self.assertEqual(parts[1].inline_data.data,b'image bytes')
 
     def test_fourth_available_model_is_actually_attempted(self):
         client = Mock()

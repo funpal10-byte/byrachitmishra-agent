@@ -75,6 +75,9 @@ def plan_articles(articles, slots, pillars, previous):
     if len(pool) < len(slots):
         raise ValueError(f"Need {len(slots)} distinct full blog sources, found {len(pool)}")
     plan = []
+    from collections import Counter
+    from .content_strategy import topic_cluster
+    clusters = Counter()
     for slot in slots:
         pillar = pillars[slot["pillar"]]
         terms = set(re.findall(r"[a-z]{3,}", " ".join(pillar.keywords + pillar.long_tail).lower())) - {"marketing", "for", "the", "how", "and"}
@@ -85,7 +88,11 @@ def plan_articles(articles, slots, pillars, previous):
             # pillar vocabulary keeps resurrecting familiar older subjects.
             return (canonical_url(article["link"]) not in used,
                     article.get("published", ""), relevance, article["link"])
-        chosen = max(pool, key=score)
+        eligible = [a for a in pool if clusters[topic_cluster(a)] < 2]
+        if not eligible:
+            raise ValueError('Not enough distinct reader topics for ten posts; refusing repetitive filler')
+        chosen = max(eligible, key=score)
+        clusters[topic_cluster(chosen)] += 1
         plan.append(chosen)
         pool.remove(chosen)
     return plan
@@ -108,7 +115,12 @@ def week_plan(batch_dir, slots, pillars, previous):
             from .daily_research import select
             topical = select(monday, previous, config.load_brand())
             for index, article in enumerate(topical[:2]):
-                articles[-1-index] = article
+                from collections import Counter
+                from .content_strategy import topic_cluster
+                candidate = articles.copy()
+                candidate[-1-index] = article
+                if max(Counter(topic_cluster(a) for a in candidate).values()) <= 2:
+                    articles = candidate
         plan = dict(zip(keys, articles))
         path.write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
     if set(plan) != set(keys) or len({canonical_url(a['link']) for a in plan.values()}) != len(keys):

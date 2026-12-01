@@ -86,10 +86,10 @@ Market: {audience_market}
 Most posts fail here, not in the body. A hook that names a topic is not a
 hook; a hook that names a **tension** is.
 
-**Derive it from a pain, not from the subject.** Before writing, name the
-specific frustration this audience feels about the topic — the thing that
-wastes their week, embarrasses them in a meeting, or that they suspect is true
-but have not said out loud. The hook is that pain said plainly.
+**Derive the hook from the useful payoff.** Name a recognisable reader situation.
+Compare an example-led opening, a concrete question, and a practical promise.
+Pain is optional. Do not make every post a warning about failure, risk or budgets.
+Choose clarity and a visible demonstration over alarm or abstract provocation.
 
 Bad: "Let's talk about brand positioning."
 Bad: "Brand positioning is important for growth."

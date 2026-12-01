@@ -276,11 +276,29 @@ def generate_post(
     # worse than telling it nothing.
     performance = brief_context()
     previous = editorial.history() if editorial_history is None else editorial_history
+    strategy = (source_article or {}).get('_editorial_plan')
     full_brief = brief or "(no brief available this week — write evergreen)"
     if ideas := idea_context():
         full_brief = f"{ideas}\n\n{full_brief}"
     if performance:
         full_brief = f"{full_brief}\n\n{performance}"
+    if strategy:
+        full_brief += '\nASSIGNED READER DECISION: ' + json.dumps(strategy, ensure_ascii=False)
+        full_brief += ('\nNew v4 contract: include claim_support, hook_candidates (three distinct strings including the chosen hook), '
+                       'and hook_reason. Each claim_support entry has claim (exact visible copy), source_excerpt '
+                       '(verbatim from assigned article), source_url, scope (population/date/denominator/caveats), '
+                       'basis (source, hypothetical, or proposed_advice). Cover every number and factual assertion. '
+                       'Do not treat a blog assertion as verified primary research; omit unsupported statistics or '
+                       'attribute and qualify them. Label hypothetical examples on screen. '
+                       'Deliver the first useful action/example by panel two. Use the assigned tool, not a summary. ')
+        if fmt == 'reel':
+            full_brief += ('\nV4 cover overrides older visual-cover instructions: headline plus a specific payoff signal only. '
+                           'No diagram on the cover; keep the infographics in the video. Name a familiar subject '
+                           'and the usable outcome, so the profile thumbnail stands alone.')
+        if fmt == 'reel' and source_article.get('_reel_variant') == 'short_explainer':
+            full_brief += ('\nThis is a short visual-explainer experiment: six concise beats, 20–35 seconds total, '
+                           'at most one compact diagram per beat. No spoken narration. Shorten ideas rather than '
+                           'speeding text up. Beat two starts the example/tool. Use only one reader decision.')
 
     user = USER_TEMPLATE.format(
         pillar_name=(f"Source adaptation: {source_article['title']}" if source_article else pillar.name),
@@ -335,7 +353,13 @@ def generate_post(
             continue
         post["pillar"] = pillar.id
         post["format"] = fmt
-        post["content_version"] = 3
+        post["content_version"] = 4 if strategy else 3
+        if strategy:
+            post['reader_decision'] = strategy
+            if fmt == 'reel':
+                post['reel_variant'] = source_article.get('_reel_variant', 'standard_explainer')
+                if isinstance(post.get('reel_cover'), dict):
+                    post['reel_cover'].pop('visual', None)
         post = _normalise_generated_opening(post)
         post = _normalise_attribution(post, source_article)
         post = _repair_visual_lengths(post)
@@ -343,6 +367,9 @@ def generate_post(
 
         problems = validate(post) + check_voice(post, brand.voice.get("banned_phrases", []))
         problems += editorial.duplicate_problems(post, previous)
+        if strategy:
+            from .content_strategy import evidence_problems
+            problems += evidence_problems(post, source_article)
         if source_article:
             evidence = post.get("evidence") or {}
             if evidence.get("type") != "source" or evidence.get("source_url", "").rstrip("/") != source_article["link"].rstrip("/"):
@@ -357,6 +384,9 @@ def generate_post(
                     "cover": post.get("reel_cover"), "caption": post.get("caption"),
                     "visible_panels": editorial.visible_panels(post),
                     "useful_takeaway": post.get("useful_takeaway"),
+                    "reader_decision": post.get('reader_decision'),
+                    "claim_support": post.get('claim_support'),
+                    "hook_candidates": post.get('hook_candidates'),
                 }, ensure_ascii=False)}], max_tokens=1800))
             if not review["approved"]:
                 problems.extend(review["issues"])

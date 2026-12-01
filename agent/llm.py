@@ -12,6 +12,7 @@ works either way.
 from __future__ import annotations
 
 import time
+import base64
 
 from . import config
 
@@ -89,7 +90,7 @@ def _status_code(exc: Exception) -> int | None:
         if isinstance(val, int):
             return val
     text = str(exc)
-    for code in (429, 400, 404, 403, 500, 503):
+    for code in (429, 400, 404, 403, 500, 502, 503, 504):
         if str(code) in text[:40]:
             return code
     return None
@@ -161,7 +162,10 @@ def _gemini_generate(
             # Gemini calls the assistant turn "model", Anthropic calls it
             # "assistant". Translate so callers can use one vocabulary.
             role="model" if m["role"] == "assistant" else "user",
-            parts=[types.Part(text=m["content"])],
+            parts=([types.Part(text=m['content'])] if isinstance(m['content'], str) else [
+                types.Part(text=p['text']) if p['type'] == 'text' else
+                types.Part.from_bytes(data=base64.b64decode(p['source']['data']), mime_type=p['source']['media_type'])
+                for p in m['content']]),
         )
         for m in messages
     ]
@@ -241,7 +245,7 @@ def _gemini_generate(
                         # won't help, so move on to the next model.
                         quota_hit = True
                         _cooldown_until[model] = time.monotonic() + 900
-                    elif code in (403, 404, 500, 503) or code is None:
+                    elif code in (403, 404, 500, 502, 503, 504) or code is None:
                         # A new output format cannot fix an outage or timeout.
                         quota_hit = True
                         _cooldown_until[model] = time.monotonic() + 300

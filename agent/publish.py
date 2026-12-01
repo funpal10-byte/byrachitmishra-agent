@@ -149,7 +149,7 @@ def publish_reel(post: dict, video_url: str, cover_url: str | None = None) -> st
     return published["id"]
 
 
-def recent_captions(limit: int = 40) -> set[str]:
+def recent_captions(limit: int = 100) -> dict[str, list[dict]]:
     """First lines of the captions already live on the account.
 
     The repo is supposed to be the record of what has been published, but that
@@ -157,23 +157,20 @@ def recent_captions(limit: int = 40) -> set[str]:
     directly removes that dependency: if a post is already up there, it is
     already up there, whatever the repo thinks.
 
-    Returns an empty set on any failure — this is a safety net, not a gate.
+    Preserve the real media identity/date. Failure blocks publishing.
     """
-    try:
-        data = _get(
+    data = _get(
             f"{config.IG_USER_ID}/media",
             {"fields": "id,caption,timestamp", "limit": limit},
         )
-    except Exception as exc:
-        print(f"[publish] could not read existing media ({str(exc)[:120]}) — "
-              "duplicate protection is off for this run")
-        return set()
 
-    out: set[str] = set()
+    out: dict[str, list[dict]] = {}
     for item in data.get("data", []):
         caption = (item.get("caption") or "").strip()
         if caption:
-            out.add(caption.splitlines()[0].strip().lower()[:90])
+            if not item.get('id'):
+                raise PublishError('Existing media response missing identity')
+            out.setdefault(caption.splitlines()[0].strip().lower()[:90], []).append(item)
     return out
 
 
