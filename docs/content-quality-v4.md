@@ -17,6 +17,8 @@ Scheduled monthly newsletter runs now render previews outside the queue, so they
 
 ## Review and recovery
 
+The December 1 live run exposed duration and evidence-transcription failures. Short Reels now receive an explicit six-beat word budget consistent with the renderer's reading-time formula, overriding older longer-format guidance. The v4 prompt schema no longer requests a cover diagram. After copy edits, evidence repair selects exact existing visible text and source passages by index; the independent editorial reviewer still checks whether the passage actually supports the claim. Invalid indices or unsupported mappings do not pass the gate. Text-quality failures now persist alongside visual feedback for the next checkpoint recovery.
+
 `POST.md` shows the chosen reader decision, novelty, hook alternatives, source, rendered media and review status. A failed slot remains unapproved and is retried; the agent never fills it with generic content just to reach ten.
 
 For a deliberate copy/media edit, run `python -m agent.media_review path/to/post-folder` with a configured model key, then review the changed PR. This does not publish anything. Existing approved v1–v3 batches retain their original contract.

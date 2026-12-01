@@ -133,6 +133,11 @@ def evidence_problems(post, source):
             duration = sum(beat_durations(post.get('reel_script') or [], readable=True))
             if not 20 <= duration <= 35:
                 errors.append(f'Short Reel needs {duration}s at readable speed; rewrite to 20–35s, never accelerate text')
+                counts = [len(p.split()) for p in editorial.visible_panels(post)]
+                errors.append(f'Visible words per beat (includes diagrams and notes): {counts}. '
+                              'Use six beats: at most 14 words on each of two diagram beats and '
+                              '8 words on the other four. Recalculate timecodes; old longer '
+                              'timecodes also increase runtime.')
         except VideoError as exc:
             errors.append(str(exc))
     return errors

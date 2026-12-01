@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 from PIL import Image
-from agent import config, blog_pool, content_strategy as strategy, editorial, media_review, metrics, experiments, publish
+from agent import config, blog_pool, content_strategy as strategy, editorial, media_review, metrics, experiments, publish, generate
 
 
 def decision(i):
@@ -27,6 +27,35 @@ def evidence_post():
 
 
 class StrategyTests(unittest.TestCase):
+    def test_evidence_repair_selects_existing_strings_after_copy_edit(self):
+        p,s=evidence_post()
+        p['claim_support'][0]['claim']='Outdated copy before the visual rewrite'
+        entry=dict(claim_index=1,source_index=0,basis='proposed_advice',scope='Proposed method, not a measured outcome.')
+        with patch.object(generate.llm,'generate',return_value=json.dumps({'entries':[entry]})):
+            generate._repair_evidence_quotes(p,s)
+        self.assertEqual(strategy.evidence_problems(p,s),[])
+        self.assertEqual(p['claim_support'][0]['source_excerpt'],s['body'])
+
+    def test_evidence_repair_rejects_invalid_indices_and_unsupported_mapping(self):
+        for entries in ([], [dict(claim_index=-1,source_index=0)], [dict(claim_index=0,source_index=100)]):
+            p,s=evidence_post();p['claim_support'][0]['claim']='Outdated text'
+            old=copy.deepcopy(p['claim_support'])
+            with patch.object(generate.llm,'generate',return_value=json.dumps({'entries':entries})):
+                generate._repair_evidence_quotes(p,s)
+            self.assertEqual(p['claim_support'],old)
+            self.assertTrue(strategy.evidence_problems(p,s))
+
+    def test_short_reel_budget_remains_readable_with_two_diagrams(self):
+        from agent.video import beat_durations
+        beats=[{'onscreen':'one two three four five six seven eight'} for _ in range(6)]
+        for b in beats[1:3]:
+            b['onscreen']='Check the owner'
+            b['visual']={'kind':'checklist','items':[{'label':'Owner','detail':'Name one person'},
+                {'label':'Decision','detail':'Name the next step'}], 'note':'Suggested check'}
+        self.assertLessEqual(sum(beat_durations(beats,readable=True)),35)
+        beats[0]['onscreen']='word '*80
+        self.assertGreater(sum(beat_durations(beats,readable=True)),35)
+
     def test_reworded_legacy_arguments_are_blocked(self):
         for a,b in [
             ('Adjectives cannot define your brand voice','Your prompt needs more than adjectives'),

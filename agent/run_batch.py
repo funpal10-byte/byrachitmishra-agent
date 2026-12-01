@@ -243,7 +243,7 @@ def main() -> int:
         repair_path = batch_dir / f'{prefix}REPAIR.txt'
         slot_brief = blog_pool.article_brief(article)
         if repair_path.exists():
-            slot_brief += '\nPREVIOUS RENDERED DRAFT FAILED. Repair these specific problems:\n' + repair_path.read_text(encoding='utf-8')
+            slot_brief += '\nPREVIOUS DRAFT FAILED. Repair these specific problems:\n' + repair_path.read_text(encoding='utf-8')
         print(f"[write] {pillar.name} · {slot['format']} · {when}")
 
         try:
@@ -252,6 +252,8 @@ def main() -> int:
                 editorial_history=memory, source_article=article,
             )
         except Exception as exc:
+            if isinstance(exc, ValueError):
+                repair_path.write_text(str(exc), encoding='utf-8')
             failures.append(f"{pillar.name}: {type(exc).__name__}: {exc}")
             print(f"[write] FAILED for {pillar.name}: {type(exc).__name__}: {exc}", file=sys.stderr)
             continue
