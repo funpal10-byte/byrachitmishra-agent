@@ -51,21 +51,22 @@ jobs:
           LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
           AGENT_MODEL: ${{ vars.AGENT_MODEL }}
           REQUESTED_MONTH: ${{ inputs.month }}
-          PREVIEW_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.preview == true }}
+          # Scheduled roundups are previews: the weekly Instagram calendar stays at ten.
+          PREVIEW_ONLY: ${{ github.event_name != 'workflow_dispatch' || inputs.preview == true }}
         run: |
           args=()
           if [ -n "$REQUESTED_MONTH" ]; then args+=(--month "$REQUESTED_MONTH"); fi
           if [ "$PREVIEW_ONLY" = "true" ]; then args+=(--preview); fi
           python -m agent.monthly_roundup "${args[@]}"
       - name: Save preview for download
-        if: github.event_name == 'workflow_dispatch' && inputs.preview == true
+        if: github.event_name != 'workflow_dispatch' || inputs.preview == true
         uses: actions/upload-artifact@v7
         with:
           name: newsletter-carousel-preview
           path: preview/newsletter/
           if-no-files-found: warn
       - name: Open normal content approval pull request
-        if: steps.monthly.outputs.count == '1' && !(github.event_name == 'workflow_dispatch' && inputs.preview == true)
+        if: steps.monthly.outputs.count == '1' && github.event_name == 'workflow_dispatch' && inputs.preview == false
         uses: peter-evans/create-pull-request@v6
         with:
           branch: draft/newsletter-${{ steps.monthly.outputs.month }}

@@ -1,6 +1,7 @@
 # Content quality update — November 30, 2026
 
 The calendar remains ten posts (five carousels and five Reels), with the existing bottle-green theme and solid backgrounds.
+Scheduled monthly newsletter runs now render previews outside the queue, so they cannot automatically add an eleventh Instagram post. A deliberate manual run with preview disabled still requires its own approval PR.
 
 ## What changes for new batches
 
