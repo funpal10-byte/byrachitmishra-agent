@@ -1,0 +1,44 @@
+{
+  "id": "18118521296163495",
+  "posted": "2026-11-30T21:15:56+0000",
+  "type": "FEED",
+  "permalink": "https://www.instagram.com/p/DgYWS4OlH03/",
+  "hook": "Your attribution model is starving your brand.",
+  "reach": 5,
+  "views": 14,
+  "likes": 1,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 1,
+  "avg_watch_time": null,
+  "total_watch_time": null,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "pillar": "b2b_brand",
+    "hook_words": 7,
+    "hook_characters": 46,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "19:00"
+    }
+  },
+  "measurement_window": "24h",
+  "age_hours": 28.4,
+  "observed_at": "2026-12-02T01:40:13+00:00"
+}
