@@ -50,9 +50,10 @@ def plan_problems(plan, keys):
     return errors
 
 
-def decision_plan(folder, sources, previous):
+def decision_plan(folder, sources, previous, reserved=None):
     """One whole-week decision, saved so retrying cannot reshuffle completed slots."""
     path = folder / 'DECISION_PLAN.json'
+    reserved = reserved or {}
     if path.exists():
         result = json.loads(path.read_text(encoding='utf-8'))
     else:
@@ -79,11 +80,16 @@ def decision_plan(folder, sources, previous):
                    + ' entries. Never collapse this into one post per day. '
                    'If a source was used recently, select a genuinely different practical decision from it; '
                    'changing the key or wording of an already-covered tool is not a new decision.')
+        if reserved:
+            system += (' Already reserved decisions (do not rewrite these): ' + json.dumps(reserved)
+                       + '. The two-per-cluster limit applies to reserved plus new decisions together.')
         for attempt in range(3):
             raw = llm.generate(system=system, messages=messages, max_tokens=5000)
             try:
                 result = json.loads(raw[raw.index('{'):raw.rindex('}')+1])
                 errors = plan_problems(result, sources)
+                if isinstance(result, dict):
+                    errors += plan_problems({**reserved, **result}, {**reserved, **sources})
                 old_keys = {editorial.normalise((p.get('reader_decision') or {}).get('key')) for p in previous}
                 if isinstance(result, dict) and any(editorial.normalise(v.get('key')) in old_keys for v in result.values() if isinstance(v, dict)):
                     errors.append('A planned decision already appears in recent history')
@@ -91,11 +97,12 @@ def decision_plan(folder, sources, previous):
                 errors = ['Return a complete JSON decision plan']
             if not errors:
                 break
+            llm.invalidate_response(system, messages, max_tokens=5000)
             messages += [{'role':'assistant','content':raw}, {'role':'user','content':'Repair the plan: '+ '; '.join(errors)}]
         else:
             raise ValueError('Cannot create a distinct weekly decision plan: ' + '; '.join(errors))
         path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
-    errors = plan_problems(result, sources)
+    errors = plan_problems(result, sources) + plan_problems({**reserved, **result}, {**reserved, **sources})
     if errors:
         raise ValueError('; '.join(errors))
     return result

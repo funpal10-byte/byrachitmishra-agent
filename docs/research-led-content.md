@@ -1,5 +1,8 @@
 # Research-led weekly content
 
+Generation now follows [daily drafting with weekly approval](daily-generation.md).
+The source mix below is assigned incrementally, not frozen in one weekly call.
+
 Daily collection runs at 04:45 IST through the existing research workflow. It
 reads public publisher feeds and article bodies from Marketing Dive, MarTech,
 Manufacturing Dive, Supply Chain Dive, Google and Meta. It does not require an

@@ -15,7 +15,7 @@ from pathlib import Path
 
 from . import blog_pool, config, editorial, experiments, generate, render, sources, video
 from .schema import check_voice, validate
-from .llm import QuotaDeferred
+from .llm import QuotaDeferred, LLMError
 
 
 def pause_for_quota(exc) -> int:
@@ -230,12 +230,18 @@ def main() -> int:
     seen = recent_titles()
     memory = editorial.history()
     automated_slots = [s for s in brand.slots if pillars.get(s["pillar"]) and pillars[s["pillar"]].automate]
+    daily = None
     try:
-        plan = blog_pool.week_plan(batch_dir, automated_slots, pillars, memory)
+        if os.getenv('DAILY_GENERATION', '').lower() == 'true' or (batch_dir/'DAILY_GENERATION.json').exists():
+            from .daily_generation import DailyDraft
+            daily = DailyDraft(batch_dir, brand, today)
+            plan, decisions = daily.prepare(memory)
+        else:
+            plan = blog_pool.week_plan(batch_dir, automated_slots, pillars, memory)
+            from .content_strategy import decision_plan
+            decisions = decision_plan(batch_dir, plan, memory)
         automated_slots = [s for s in automated_slots + brand.optional_slots
                            if f"{s['day']}-{s['time']}" in plan]
-        from .content_strategy import decision_plan
-        decisions = decision_plan(batch_dir, plan, memory)
         print(f"[sources] {len(plan)} distinct sources planned; retries reuse SOURCE_PLAN.json")
     except QuotaDeferred as exc:
         return pause_for_quota(exc)
@@ -247,8 +253,14 @@ def main() -> int:
     reel_count = 0      # rotates music/background so two Reels differ
     carousel_count = 0  # same idea for carousel hook photos
     reel_slots = [f"{s['day']}-{s['time']}" for s in automated_slots if s['format'] == 'reel']
+    carousel_slots = [f"{s['day']}-{s['time']}" for s in automated_slots if s['format'] == 'carousel']
 
     for slot in automated_slots:
+        slot_key = f"{slot['day']}-{slot['time']}"
+        if slot['format'] == 'reel':
+            reel_count = reel_slots.index(slot_key)
+        elif slot['format'] == 'carousel':
+            carousel_count = carousel_slots.index(slot_key)
         pillar = pillars.get(slot["pillar"])
         if not pillar or not pillar.automate:
             print(f"[skip] {slot['pillar']} is marked manual")
@@ -265,6 +277,12 @@ def main() -> int:
         if existing:
             old = json.loads(existing[0].read_text(encoding="utf-8"))
             summary.append(f"- **{when}** — [{old.get('title')}]({existing[0].parent.name}/POST.md)")
+            if slot['format'] == 'reel':
+                reel_count += 1
+            else:
+                carousel_count += 1
+            continue
+        if daily and not daily.start():
             continue
         article = dict(plan[f"{slot['day']}-{slot['time']}"])
         article['_editorial_plan'] = decisions[f"{slot['day']}-{slot['time']}"]
@@ -285,7 +303,13 @@ def main() -> int:
             if isinstance(exc, ValueError):
                 save_repair(repair_path, str(exc))
             if isinstance(exc, QuotaDeferred):
+                if daily:
+                    daily.quota_wait()
                 return pause_for_quota(exc)
+            if daily and isinstance(exc, LLMError):
+                daily.quota_wait()
+                print(f'[daily] Provider unavailable; saved work will resume: {exc}', file=sys.stderr)
+                return 1
             failures.append(f"{pillar.name}: {type(exc).__name__}: {exc}")
             print(f"[write] FAILED for {pillar.name}: {type(exc).__name__}: {exc}", file=sys.stderr)
             continue
@@ -354,9 +378,14 @@ def main() -> int:
             post['media_review'] = review_media(post, folder)
         except Exception as exc:
             if isinstance(exc, QuotaDeferred):
+                if daily:
+                    daily.quota_wait()
                 return pause_for_quota(exc)
+            if daily and isinstance(exc, LLMError):
+                daily.quota_wait()
+                print(f'[daily] Media review will resume after provider recovery: {exc}', file=sys.stderr)
+                return 1
             failures.append(f'{folder.name}: rendered-media review failed: {exc}')
-            from .llm import LLMError
             if not isinstance(exc, LLMError):
                 save_repair(repair_path, str(exc))
             continue
@@ -401,9 +430,17 @@ def main() -> int:
             fh.write(f"week={dates['mon']:%Y-%m-%d}\n")
             fh.write(f"count={len(summary)}\n")
             fh.write(f"expected={expected}\n")
+            fh.write(f"ready={str(daily.ready() if daily else not failures and len(summary) == expected).lower()}\n")
 
     # A partial week is a failure too. Shipping a quiet nine-post PR when one
     # scheduled slot failed is how cadence regresses without anybody noticing.
+    if daily and not failures:
+        daily.ready()
+        if daily.state.get('overdue'):
+            print('[daily] Saved batch has missed publication slots; reschedule before approval.', file=sys.stderr)
+            return 1
+        print('[daily] Saved progress; weekly approval opens only when the complete week is ready.')
+        return 0
     if failures or len(summary) != expected:
         print("\n[FAILED] The batch is incomplete. Reasons:", file=sys.stderr)
         for f in failures or [f"expected {expected} automated slots, wrote {len(summary)}"]:
