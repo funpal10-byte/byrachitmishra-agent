@@ -101,7 +101,10 @@ jobs:
       # check rather than assume — a missing binary here fails five posts.
       - name: Ensure ffmpeg
         run: |
-          ffmpeg -version >/dev/null 2>&1 || sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          if ! ffmpeg -version >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
           ffmpeg -version | head -1
 
       - name: Run agent checks
