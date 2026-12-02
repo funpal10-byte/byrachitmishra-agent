@@ -184,7 +184,7 @@
     "reviewed_by": "Codex"
   },
   "scheduled_for": "2026-12-01T19:00:00+05:30",
-  "status": "approved",
+  "status": "published",
   "source": "blog",
   "source_url": "https://www.rachitmishra.in/2026/08/05/b2b-brand-awareness-metrics/",
   "source_title": "Why B2B Brand Awareness Is the Wrong Metric to Track",
@@ -234,5 +234,7 @@
     "checklist",
     "comparison"
   ],
-  "warnings": []
+  "warnings": [],
+  "published_at": "2026-12-02T14:21:04.362477+05:30",
+  "media_id": "18391290715233091"
 }
