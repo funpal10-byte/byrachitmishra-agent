@@ -61,7 +61,8 @@ jobs:
               && p.path.endsWith('/post.json')).length;
             const prs = await github.rest.pulls.list({...context.repo, state:'all', head:`${context.repo.owner}:draft/week-${week}`});
             const review = prs.data.find(p => p.state === 'open');
-            if (complete === 10 || review) {
+            // Approved weeks are never expanded after approval (including legacy ten-post weeks).
+            if (complete >= 10 || review) {
               core.notice(`Week ${week} already approved or awaiting review; no duplicate generation.`);
               core.setOutput('needed', 'false');
             } else if (prs.data.some(p => p.state === 'closed' && !p.merged_at)) {
@@ -178,7 +179,7 @@ jobs:
           include-hidden-files: true
 
       - name: Open review pull request
-        if: success() && steps.batch.outputs.paused != 'true' && steps.batch.outputs.count == '10'
+        if: success() && steps.batch.outputs.paused != 'true' && steps.batch.outputs.count != '' && steps.batch.outputs.count == steps.batch.outputs.expected
         uses: peter-evans/create-pull-request@v6
         with:
           add-paths: |

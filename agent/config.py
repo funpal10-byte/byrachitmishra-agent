@@ -131,6 +131,10 @@ class Brand:
         return self.raw["schedule"]["slots"]
 
     @property
+    def optional_slots(self) -> list[dict[str, Any]]:
+        return self.raw['schedule'].get('optional_slots', [])
+
+    @property
     def pillars(self) -> dict[str, Pillar]:
         out: dict[str, Pillar] = {}
         for p in self.raw["pillars"]:

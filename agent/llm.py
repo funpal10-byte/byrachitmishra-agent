@@ -328,6 +328,14 @@ def _gemini_text(resp) -> str:
 _BACKENDS = {"anthropic": _anthropic_generate, "gemini": _gemini_generate}
 
 
+def invalidate_response(system, messages, max_tokens=4000, web_search=0):
+    """Discard a rejected structured response, without losing successful work."""
+    if os.getenv('LLM_CACHE_DIR') and not web_search:
+        key = hashlib.sha256(json.dumps([1, config.provider(), config.model_name(), system, messages, max_tokens],
+            sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+        (Path(os.environ['LLM_CACHE_DIR']) / (key + '.json')).unlink(missing_ok=True)
+
+
 def generate(
     system: str,
     messages: list[dict],

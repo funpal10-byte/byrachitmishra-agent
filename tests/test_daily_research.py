@@ -34,6 +34,9 @@ class ResearchTests(unittest.TestCase):
     def test_selector_requires_verbatim_event_evidence(self):
         row = {'title':'Brand event', 'link':'https://example.com/event', 'body':'The company launched a new brand on November 18, 2026.', 'words':200}
         selection = {'index':0, 'event_date':'2026-11-18', 'event_evidence':'Invented supporting evidence that is not in the article.', 'angle':'Interpretation', 'tool':'Decision test'}
+        selection.update(event_key='brand_launch_nov18', kind='case_study', theme='b2b_brand',
+                         why_it_matters='Changes the buyer decision.', tradeoff='Reach versus specificity.',
+                         caveat='No independently measured outcome.')
         with patch.object(research, 'recent_candidates', return_value=[row]), \
              patch.object(research.llm, 'generate', return_value=json.dumps({'selected':[selection]})):
             self.assertEqual(research.select(dt.date(2026,11,23), [], config.load_brand()), [])
@@ -48,4 +51,5 @@ class ResearchTests(unittest.TestCase):
             model.assert_not_called()
         with patch.object(research, 'recent_candidates', return_value=[{'title':'event'}]), \
              patch.object(research.llm, 'generate', side_effect=RuntimeError('quota')):
-            self.assertEqual(research.select(dt.date(2026,11,23), [], config.load_brand()), [])
+            with self.assertRaisesRegex(ValueError, 'Research selection failed'):
+                research.select(dt.date(2026,11,23), [], config.load_brand())

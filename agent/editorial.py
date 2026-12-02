@@ -18,6 +18,7 @@ def snapshot(post):
         "scheduled_for", "title", "hook", "claim", "source_url", "useful_takeaway")}
     item['cta'] = call_to_action(post)
     item['reader_decision'] = post.get('reader_decision', {})
+    item['research_angle'] = post.get('research_angle', {})
     item['visible_takeaway'] = '\n'.join(visible_panels(post))[:5000]
     return item
 
@@ -54,6 +55,7 @@ def prompt_history(records, subject=''):
         item['claim']=str(record.get('claim',''))[:220]
         item['reader_decision']={k:str(decision.get(k,''))[:220] for k in ('key','question','tool')}
         item['useful_takeaway']=record.get('useful_takeaway',{})
+        item['research_angle']=record.get('research_angle',{})
         if i in closest:item['visible_takeaway']=str(record.get('visible_takeaway',''))[:1800]
         result.append(item)
     return result

@@ -95,6 +95,12 @@ def write_readable(post: dict, folder: Path, images: list[Path], problems: list[
     if post.get('hook_candidates'):
         a('> Hook alternatives: ' + ' / '.join(post['hook_candidates']))
         a('> Selected because: ' + post.get('hook_reason',''))
+    if post.get('research_angle'):
+        research = post['research_angle']
+        a('> Research: ' + research.get('kind', 'development') + ' · event date ' + research.get('event_date', ''))
+        for label, key in [('Reported fact', 'event_evidence'), ('Our view', 'angle'),
+                           ('Why it matters', 'why_it_matters'), ('Tradeoff', 'tradeoff'), ('Caveat', 'caveat')]:
+            a(f'> {label}: {research.get(key, "")}')
     if post.get('media_review',{}).get('approved'):
         a('> Rendered-media review passed: phone-size images, grid crop and sampled Reel frames. Approval is bound to these files.')
     evidence = post.get("evidence") or {}
@@ -226,9 +232,11 @@ def main() -> int:
     automated_slots = [s for s in brand.slots if pillars.get(s["pillar"]) and pillars[s["pillar"]].automate]
     try:
         plan = blog_pool.week_plan(batch_dir, automated_slots, pillars, memory)
+        automated_slots = [s for s in automated_slots + brand.optional_slots
+                           if f"{s['day']}-{s['time']}" in plan]
         from .content_strategy import decision_plan
         decisions = decision_plan(batch_dir, plan, memory)
-        print(f"[blog] {len(plan)} distinct full blog articles planned; retries reuse SOURCE_PLAN.json")
+        print(f"[sources] {len(plan)} distinct sources planned; retries reuse SOURCE_PLAN.json")
     except QuotaDeferred as exc:
         return pause_for_quota(exc)
     except Exception as exc:
@@ -240,7 +248,7 @@ def main() -> int:
     carousel_count = 0  # same idea for carousel hook photos
     reel_slots = [f"{s['day']}-{s['time']}" for s in automated_slots if s['format'] == 'reel']
 
-    for slot in brand.slots:
+    for slot in automated_slots:
         pillar = pillars.get(slot["pillar"])
         if not pillar or not pillar.automate:
             print(f"[skip] {slot['pillar']} is marked manual")
@@ -371,6 +379,8 @@ def main() -> int:
                 f"# Week of {dates['mon']:%d %B %Y}",
                 "",
                 f"{len(summary)} posts drafted. Open each POST.md, read the caption,",
+                f"Source mix: {sum(a.get('source') != 'recent_development' for a in plan.values())} blog posts; "
+                f"{sum(a.get('source') == 'recent_development' for a in plan.values())} developments/case studies.",
                 "check the images. Merge this pull request to approve the whole batch.",
                 "Delete a folder before merging to drop that post.",
                 "",
@@ -382,8 +392,7 @@ def main() -> int:
         encoding="utf-8",
     )
 
-    expected = len([slot for slot in brand.slots if brand.pillars.get(slot["pillar"], None)
-                    and brand.pillars[slot["pillar"]].automate])
+    expected = len(automated_slots)
     print(f"[done] {len(summary)}/{expected} posts written to {batch_dir}")
     # Expose the batch path to later workflow steps.
     if out := os.getenv("GITHUB_OUTPUT"):
@@ -391,6 +400,7 @@ def main() -> int:
             fh.write(f"batch_dir={batch_dir.relative_to(config.ROOT).as_posix()}\n")
             fh.write(f"week={dates['mon']:%Y-%m-%d}\n")
             fh.write(f"count={len(summary)}\n")
+            fh.write(f"expected={expected}\n")
 
     # A partial week is a failure too. Shipping a quiet nine-post PR when one
     # scheduled slot failed is how cadence regresses without anybody noticing.

@@ -341,6 +341,13 @@ def generate_post(
             full_brief += ('\nThis is a short visual-explainer experiment: six concise beats, 20–35 seconds total, '
                            'at most one compact diagram per beat. No spoken narration. Shorten ideas rather than '
                            'speeding text up. Beat two starts the example/tool. Use only one reader decision.')
+    if (source_article or {}).get('source') == 'recent_development':
+        full_brief += ('\nRESEARCH-LED POST: Name the verified development and its actual event date in the caption. '
+                       'Connect the hook to that concrete development, not generic industry commentary. '
+                       'The body must deliver our interpretation, an industrial/B2B consequence, a usable '
+                       'action and its tradeoff. Distinguish reported facts from our advice. A case study '
+                       'must state whether outcomes were measured or merely claimed. Never invent personal '
+                       'involvement, causality, popularity or performance. Avoid undated "today" or "breaking" claims.')
 
     schema = copy.deepcopy(POST_SCHEMA)
     schema['properties']['claim_support']['items']['properties']['basis']['enum'] = [
@@ -450,6 +457,11 @@ def generate_post(
                     "reader_decision": post.get('reader_decision'),
                     "claim_support": post.get('claim_support'),
                     "hook_candidates": post.get('hook_candidates'),
+                    "research_angle": (source_article or {}).get('research_angle'),
+                    "research_review_rules": ('For a research-led post, reject a generic summary: require a '
+                        'verified dated development, a distinct industrial implication, an actionable tool '
+                        'and a caveat. Check event date against source text. Separate reported claims, measured '
+                        'outcomes and our interpretation; do not infer causality or experience.'),
                 }, ensure_ascii=False)}], max_tokens=1800))
             if not review["approved"]:
                 problems.extend(review["issues"])

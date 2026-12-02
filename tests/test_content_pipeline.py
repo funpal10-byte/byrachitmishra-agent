@@ -216,7 +216,11 @@ class ContentPipelineTests(unittest.TestCase):
         from agent.llm import QuotaDeferred
         self._exercise_batch_resume(QuotaDeferred('simulated quota reset wait'), 0)
 
-    def _exercise_batch_resume(self, failure, first_status):
+    def test_full_fifteen_post_research_batch_resumes_without_duplicates(self):
+        from agent.llm import QuotaDeferred
+        self._exercise_batch_resume(QuotaDeferred('quota wait'), 0, researched=10)
+
+    def _exercise_batch_resume(self, failure, first_status, researched=0):
         brand = config.load_brand()
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
@@ -241,6 +245,8 @@ class ContentPipelineTests(unittest.TestCase):
             with patch.multiple(config, ROOT=root, QUEUE_DIR=queue, APPROVED_DIR=root/'approved', PUBLISHED_DIR=root/'published'), \
                  patch.object(config, 'api_key', return_value='test-only'), \
                  patch.object(blog_pool, 'available_articles', return_value=[article(i) for i in range(10)]), \
+                 patch('agent.daily_research.select', return_value=[dict(article(i+10), source='recent_development',
+                     research_angle={'event_key':f'event-{i}'}) for i in range(researched)]), \
                  patch.object(generate, 'generate_post', side_effect=draft), \
                  patch('agent.content_strategy.decision_plan', side_effect=lambda f,p,h:{k:{} for k in p}), \
                  patch('agent.media_review.review_media', return_value={'approved':True}), \
@@ -256,8 +262,10 @@ class ContentPipelineTests(unittest.TestCase):
                     self.assertEqual(len(list(queue.rglob('post.json'))), 2)
                 self.assertEqual(run_batch.main(), 0)
                 self.assertEqual(run_batch.main(), 0)
-            self.assertEqual(calls, [0,1,2,2,3,4,5,6,7,8,9])
+            expected = 10 + max(0, researched - 5)
+            self.assertEqual(calls, [0,1,2] + list(range(2, expected)))
             posts = [json.loads(p.read_text()) for p in queue.rglob('post.json')]
-            self.assertEqual(len(posts), 10)
-            self.assertEqual(len({p['source_url'] for p in posts}), 10)
-            self.assertTrue(all(p['source'] == 'blog' and p['content_version'] == 4 for p in posts))
+            self.assertEqual(len(posts), expected)
+            self.assertEqual(len({p['source_url'] for p in posts}), expected)
+            self.assertEqual(sum(p['source'] == 'recent_development' for p in posts), researched)
+            self.assertTrue(all(p['content_version'] == 4 for p in posts))
