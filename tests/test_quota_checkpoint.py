@@ -4,9 +4,21 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
-from agent import llm, editorial
+from agent import llm, editorial, blog_pool, config, content_strategy
 
 class QuotaCheckpointTests(unittest.TestCase):
+    def test_source_reuse_prefers_oldest_use_not_newest_article(self):
+        a=dict(title='Customer conversation',link='https://example.com/a',published='2026-12-01')
+        b=dict(title='Leadership decision',link='https://example.com/b',published='2026-01-01')
+        previous=[dict(source_url=a['link'],scheduled_for='2026-12-10T08:00:00'),
+                  dict(source_url=b['link'],scheduled_for='2026-09-20T08:00:00')]
+        brand=config.load_brand()
+        self.assertEqual(blog_pool.plan_articles([a,b],brand.slots[:1],brand.pillars,previous)[0]['link'],b['link'])
+
+    def test_planner_names_missing_slots_in_correction(self):
+        errors=content_strategy.plan_problems({'mon-08:30':{}},['mon-08:30','mon-19:00'])
+        self.assertIn('mon-19:00',errors[0])
+
     def test_daily_quota_does_not_trigger_immediate_retry(self):
         self.assertTrue(llm.quota_policy(RuntimeError('GenerateRequestsPerDayPerProject limit: 20'))[0])
         self.assertTrue(llm.quota_policy(RuntimeError('input_tokens_per_minute limit: 0'))[0])

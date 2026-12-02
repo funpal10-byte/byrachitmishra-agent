@@ -71,6 +71,11 @@ def plan_articles(articles, slots, pillars, previous):
     90-day claim/payoff review. A source is never used twice in one batch.
     """
     used = {canonical_url(p["source_url"]) for p in previous if p.get("source_url")}
+    last_used = {}
+    for p in previous:
+        if p.get('source_url'):
+            url=canonical_url(p['source_url'])
+            last_used[url]=max(last_used.get(url,''),str(p.get('scheduled_for',''))[:10])
     pool = list({canonical_url(a["link"]): a for a in articles}.values())
     if len(pool) < len(slots):
         raise ValueError(f"Need {len(slots)} distinct full blog sources, found {len(pool)}")
@@ -87,6 +92,8 @@ def plan_articles(articles, slots, pillars, previous):
             # Fresh source ideas outrank keyword matches; otherwise the same
             # pillar vocabulary keeps resurrecting familiar older subjects.
             return (canonical_url(article["link"]) not in used,
+                    -dt.date.fromisoformat(last_used[canonical_url(article['link'])]).toordinal()
+                    if last_used.get(canonical_url(article['link'])) else 0,
                     article.get("published", ""), relevance, article["link"])
         eligible = [a for a in pool if clusters[topic_cluster(a)] < 2]
         if not eligible:
@@ -102,6 +109,21 @@ def week_plan(batch_dir, slots, pillars, previous):
     """Persist assignments and source text so retries do not change the topic."""
     path = batch_dir / "SOURCE_PLAN.json"
     keys = [f"{s['day']}-{s['time']}" for s in slots]
+    # An old planner may have selected next week's just-approved sources. Repair
+    # only a failed planning checkpoint: never reshuffle authored/decided slots.
+    if path.exists() and not (batch_dir/'DECISION_PLAN.json').exists() and not list(batch_dir.glob('*/post.json')):
+        saved=json.loads(path.read_text(encoding='utf-8'))
+        try:
+            cutoff=(dt.date.fromisoformat(batch_dir.name)-dt.timedelta(days=21)).isoformat()
+        except ValueError:
+            cutoff=None
+        recent={canonical_url(p['source_url']) for p in previous if p.get('source_url')
+                and cutoff and str(p.get('scheduled_for',''))[:10]>=cutoff}
+        if any(canonical_url(a['link']) in recent for a in saved.values()):
+            articles=plan_articles(available_articles(),slots,pillars,previous)
+            replacement=dict(zip(keys,articles))
+            if replacement != saved:
+                path.write_text(json.dumps(replacement,ensure_ascii=False,indent=2),encoding='utf-8')
     if path.exists():
         plan = json.loads(path.read_text(encoding="utf-8"))
     else:

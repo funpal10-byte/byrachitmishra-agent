@@ -28,7 +28,9 @@ def topic_cluster(article):
 
 def plan_problems(plan, keys):
     if not isinstance(plan, dict) or set(plan) != set(keys):
-        return ['Plan must contain exactly the scheduled slot keys']
+        found=set(plan) if isinstance(plan,dict) else set()
+        return ['Plan must contain exactly the scheduled slot keys. Missing: '
+                + ', '.join(sorted(set(keys)-found)) + '; unexpected: ' + ', '.join(sorted(found-set(keys)))]
     errors, counts, decisions = [], Counter(), set()
     for key, item in plan.items():
         if not isinstance(item, dict):
@@ -69,6 +71,11 @@ def decision_plan(folder, sources, previous):
                   'Do not repeat AI approvals, procurement risk or budget cuts with new wording. '
                   'No invented experience. Avoid already covered decisions; a shared broad topic is fine only with a different tool.')
         messages = [{'role':'user', 'content':json.dumps(brief, ensure_ascii=False)}]
+        system += (' Required output keys, including both posts on the same day: '
+                   + json.dumps(list(sources)) + '. Return ALL ' + str(len(sources))
+                   + ' entries. Never collapse this into one post per day. '
+                   'If a source was used recently, select a genuinely different practical decision from it; '
+                   'changing the key or wording of an already-covered tool is not a new decision.')
         for attempt in range(3):
             raw = llm.generate(system=system, messages=messages, max_tokens=5000)
             try:
