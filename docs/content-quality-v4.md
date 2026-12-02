@@ -17,7 +17,7 @@ Scheduled monthly newsletter runs now render previews outside the queue, so they
 
 ## Review and recovery
 
-Quota recovery (December 2): generation starts Wednesday at 06:00 IST and retries at 06:00/18:00 through Sunday. Completed or open-review weeks are skipped. Each run makes one batch attempt, preserving provider cooldowns instead of immediately resetting them three times. Minute limits respect the provider's retry delay (at least 60 seconds); daily or zero allowances move to another available model without a futile immediate retry. The live diagnostic found three responsive models and two retired 2.5 models; retired models are excluded from automatic selection.
+Quota recovery (December 2): generation starts Wednesday at 06:00 IST and checks hourly during the scheduled generation window described below. Completed or open-review weeks are skipped. Each run makes one batch attempt, preserving provider cooldowns instead of immediately resetting them three times. Minute limits respect the provider's retry delay (at least 60 seconds); daily or zero allowances move to another available model without a futile immediate retry. The live diagnostic found three responsive models and two retired 2.5 models; retired models are excluded from automatic selection.
 
 The subsequent full-run check also exposed an incomplete weekly-plan response. The planner now receives every required slot explicitly and corrections identify missing keys. Source reuse prioritises the longest-unused article before publication freshness; it no longer immediately recycles newly approved sources when the archive has few unused articles. An obsolete source selection can be repaired only before any decision plan or complete post exists; authored batches retain their assignments.
 
