@@ -9,6 +9,22 @@ from tests.test_content_pipeline import article
 
 
 class ResearchLedPlanTests(unittest.TestCase):
+    def test_research_gets_topic_priority_over_blog_candidates(self):
+        brand = config.load_brand()
+        blogs = [article(i) for i in range(10)]
+        blogs[0]['title'] = 'Measurement old method'
+        blogs[1]['title'] = 'Measurement old budget'
+        news = [dict(article(i+10), title=f'Measurement launch {i}', source='recent_development',
+                     research_angle={'event_date':'2026-12-09'}) for i in range(2)]
+        with tempfile.TemporaryDirectory() as folder:
+            batch = Path(folder)/'2026-12-14'
+            batch.mkdir()
+            with patch.object(blog_pool, 'available_articles', return_value=blogs), \
+                 patch.object(research, 'select', return_value=news):
+                plan = blog_pool.week_plan(batch, brand.slots, brand.pillars, [])
+            self.assertEqual(sum(a.get('source') == 'recent_development' for a in plan.values()), 2)
+            self.assertFalse(any(a['title'].startswith('Measurement old') for a in plan.values()))
+
     def test_research_does_not_go_stale_in_late_week_slots(self):
         brand = config.load_brand()
         news = [dict(article(i+10), source='recent_development',

@@ -68,7 +68,7 @@ def available_articles():
     return list(unique.values())
 
 
-def plan_articles(articles, slots, pillars, previous):
+def plan_articles(articles, slots, pillars, previous, reserved=()):
     """Allocate distinct sources before writing, prefer fresh/unused material.
 
     Older sources can return with a new practical angle, subject to the
@@ -80,13 +80,15 @@ def plan_articles(articles, slots, pillars, previous):
         if p.get('source_url'):
             url=canonical_url(p['source_url'])
             last_used[url]=max(last_used.get(url,''),str(p.get('scheduled_for',''))[:10])
-    pool = list({canonical_url(a["link"]): a for a in articles}.values())
+    reserved_urls = {canonical_url(a['link']) for a in reserved}
+    pool = list({canonical_url(a["link"]): a for a in articles
+                 if canonical_url(a['link']) not in reserved_urls}.values())
     if len(pool) < len(slots):
         raise ValueError(f"Need {len(slots)} distinct full blog sources, found {len(pool)}")
     plan = []
     from collections import Counter
     from .content_strategy import topic_cluster
-    clusters = Counter()
+    clusters = Counter(topic_cluster(a) for a in reserved)
     for slot in slots:
         pillar = pillars[slot["pillar"]]
         terms = set(re.findall(r"[a-z]{3,}", " ".join(pillar.keywords + pillar.long_tail).lower())) - {"marketing", "for", "the", "how", "and"}
@@ -119,23 +121,22 @@ def week_plan(batch_dir, slots, pillars, previous):
     if path.exists():
         plan = json.loads(path.read_text(encoding="utf-8"))
     else:
-        articles = plan_articles(available_articles(), slots, pillars, previous)
         # Research leads the mix; preserve at least five blog slots. Additional
         # slots are earned by verified developments, not filled to hit a quota.
+        topical = []
         try:
             monday = dt.date.fromisoformat(batch_dir.name)
         except ValueError:
             monday = None
         if monday:
             from .daily_research import select
-            topical = select(monday, previous, config.load_brand())
-            replacement_index = 0
-            for article in topical:
-                from collections import Counter
-                from .content_strategy import topic_cluster
-                target_slot = (slots[replacement_index] if replacement_index < 5
-                               else extras[len(articles) - len(slots)]
-                               if len(articles) - len(slots) < len(extras) else None)
+            from collections import Counter
+            from .content_strategy import topic_cluster
+            counts = Counter()
+            for article in select(monday, previous, brand):
+                index = len(topical)
+                target_slot = (slots[index] if index < 5 else extras[index-5]
+                               if index-5 < len(extras) else None)
                 if target_slot is None:
                     break
                 event_date = (article.get('research_angle') or {}).get('event_date')
@@ -143,16 +144,13 @@ def week_plan(batch_dir, slots, pillars, previous):
                     publication = monday + dt.timedelta(days=('mon','tue','wed','thu','fri','sat','sun').index(target_slot['day']))
                     if (publication - dt.date.fromisoformat(event_date)).days > 14:
                         continue
-                candidate = articles.copy()
-                if replacement_index < 5:
-                    candidate[replacement_index] = article
-                elif len(candidate) < min(15, len(slots) + len(extras)):
-                    candidate.append(article)
-                else:
-                    break
-                if max(Counter(topic_cluster(a) for a in candidate).values()) <= 2:
-                    articles = candidate
-                    replacement_index += 1
+                cluster = topic_cluster(article)
+                if counts[cluster] < 2:
+                    topical.append(article)
+                    counts[cluster] += 1
+        base_news = min(5, len(topical))
+        blogs = plan_articles(available_articles(), slots[base_news:], pillars, previous, reserved=topical)
+        articles = topical[:base_news] + blogs + topical[base_news:]
         plan = dict(zip(allowed, articles))
         path.write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
     if (not set(keys).issubset(plan) or not set(plan).issubset(allowed)
