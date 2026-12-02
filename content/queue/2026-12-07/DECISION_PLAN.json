@@ -1,0 +1,72 @@
+{
+  "mon-08:30": {
+    "cluster": "customer_experience",
+    "key": "customer_feedback_decision_loop",
+    "question": "How do we ensure customer feedback leads to operational process changes rather than sitting unused in a satisfaction dashboard?",
+    "tool": "One-row feedback record connecting the reported gap, named decision owner, action check and response.",
+    "novelty": "Focuses on connecting open-ended feedback directly to accountable operational decisions and verification steps, whereas previous CX posts focused on multi-stakeholder churn or NPS limitations."
+  },
+  "tue-19:00": {
+    "cluster": "reputation",
+    "key": "customer_promise_audit_worksheet",
+    "question": "How do we systematically find and fix gaps between public marketing claims and actual operational delivery before a launch?",
+    "tool": "Worked support-coverage example: match one promise to verified locations, exceptions, owner and review trigger.",
+    "novelty": "Traces specific sales deck and website claim wordings directly through the operational delivery chain, whereas previous posts focused on crisis communication or procurement audits."
+  },
+  "wed-20:00": {
+    "cluster": "leadership",
+    "key": "marketer_personal_brand_transfer",
+    "question": "How can a senior marketer build an online personal brand that actually transfers into checkable career opportunities like board seats?",
+    "tool": "Personal brand checkability audit comparing generic thought-leadership posting tactics against checkable track-record metrics and external contributions.",
+    "novelty": "Evaluates individual professional posting checkability and audience borrowing, whereas executive positioning posts focused on corporate governance guardrails."
+  },
+  "thu-13:00": {
+    "cluster": "positioning",
+    "key": "b2b_story_structure_audit",
+    "question": "How do we audit technical B2B case studies to ensure they tell a real story with structural tension rather than copy disguised as a story?",
+    "tool": "Before/after opening and protagonist–obstacle–stakes–resolution writing template.",
+    "novelty": "Focuses on narrative tension, technical precision, and moving brand claims out of opening sentences, differing from previous positioning posts on category entry points."
+  },
+  "sat-10:30": {
+    "cluster": "commercial",
+    "key": "b2b_influencer_advocacy_framework",
+    "question": "How do we build a B2B influencer strategy around trust and credibility without wasting budget on consumer-style paid social posts?",
+    "tool": "Credibility vs reach comparison table paired with a 3-tier B2B influencer identification framework (analysts, practitioners, employee advocates).",
+    "novelty": "Focuses on employee advocacy programs and un-scripted analyst co-creation, whereas previous commercial posts focused on budget allocation and margin defense."
+  },
+  "mon-19:00": {
+    "cluster": "customer_experience",
+    "key": "multi_stakeholder_cx_mapping",
+    "question": "Why are our customer satisfaction scores high while key accounts continue to churn at renewal time?",
+    "tool": "Three-role account experience map with different questions and deliverables for users, sponsors and finance.",
+    "novelty": "Maps parallel, role-specific experience tracks across the full buying committee, contrasting with single-respondent NPS surveys."
+  },
+  "wed-08:30": {
+    "cluster": "reputation",
+    "key": "brand_authenticity_claims_audit",
+    "question": "How can a marketing team objectively measure and audit brand authenticity instead of treating it as a vague aesthetic standard?",
+    "tool": "Five-claim public-copy audit and scope-qualified replacement sentence template.",
+    "novelty": "Focuses on auditing public claims against verifiable evidence to create narrow competitive assertions, differing from promise audits that inspect operational handoff steps."
+  },
+  "fri-08:30": {
+    "cluster": "commercial",
+    "key": "ninety_day_plan_decision_template",
+    "question": "How should a B2B marketing team structure a quarterly plan around buyer decision friction rather than an activity calendar?",
+    "tool": "Three-phase quarterly plan with a decision gate, baseline and limits for each test.",
+    "novelty": "Provides a phased quarterly decision-gate template to test small interventions, contrasting with activity-focused campaign calendars."
+  },
+  "fri-19:00": {
+    "cluster": "ai_governance",
+    "key": "ai_content_review_checklist",
+    "question": "What concrete steps must an editor follow to verify facts, permissions, and operational claims in AI-generated copy before publishing?",
+    "tool": "Claim-ledger verification table paired with a 3-part source test (existence, fit, currency) and consequence-based approval thresholds.",
+    "novelty": "Establishes a claim ledger and a 3-part source test for factual verification, whereas previous AI governance posts focused on prompt boundaries or compliance legal gates."
+  },
+  "sun-10:30": {
+    "cluster": "leadership",
+    "key": "executive_linkedin_governance",
+    "question": "How can an executive maintain a useful LinkedIn presence without spending hours writing daily posts or resorting to ghostwritten filler?",
+    "tool": "Interview question set and drafting sequence separating leader meaning from sensitive-fact review.",
+    "novelty": "Details an interview-based drafting workflow and evergreen content territory selection, building upon basic executive governance boundaries."
+  }
+}

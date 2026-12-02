@@ -1,0 +1,241 @@
+{
+  "title": "ai_content_review_checklist",
+  "pillar": "ai_in_practice",
+  "format": "carousel",
+  "primary_keyword": "AI content review checklist",
+  "claim": "AI content review requires testing factual claims against verified operational sources and establishing consequence-based approval thresholds, rather than just editing prose.",
+  "hook": "AI copy passes grammar checks but invents facts.",
+  "hook_candidates": [
+    "AI copy passes grammar checks but invents facts.",
+    "Verify sources before publishing AI drafts.",
+    "A fluent draft is not evidence of accuracy."
+  ],
+  "hook_reason": "It names the core risk of generative text—plausible inaccuracy—and leads directly to factual ledger checks.",
+  "claim_support": [
+    {
+      "claim": "Extract facts into a ledger before editing grammar.",
+      "source_excerpt": "Extract every factual assertion that could influence a reader’s decision. Include statistics, named examples, product capabilities, comparative claims, dates and quotations. Put them in a simple claim ledger with a source and an owner.",
+      "source_url": "https://www.rachitmishra.in/2026/10/27/ai-content-review-checklist/",
+      "scope": "Industrial and enterprise publishing workflows",
+      "basis": "source"
+    },
+    {
+      "claim": "Run the three-part source validation test.",
+      "source_excerpt": "Use a three-part source test. First, existence: the source and quotation must be real. Second, fit: it must support the statement being made. Third, currency: it must still be appropriate for a claim that can change, such as product features or regulations.",
+      "source_url": "https://www.rachitmishra.in/2026/10/27/ai-content-review-checklist/",
+      "scope": "Editorial verification standards",
+      "basis": "source"
+    }
+  ],
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "Extract facts into a ledger before editing grammar.",
+      "Run the three-part source validation test.",
+      "Confirm existence, fit, and currency.",
+      "Route capability claims directly to operational owners."
+    ]
+  },
+  "evidence": {
+    "type": "source",
+    "detail": "Published editorial framework establishing factual claim ledgers, source verification tests, and risk-based approval routing.",
+    "source_url": "https://www.rachitmishra.in/2026/10/27/ai-content-review-checklist/"
+  },
+  "slides": [
+    {
+      "headline": "AI copy passes grammar checks but invents facts."
+    },
+    {
+      "kicker": "01 / CLAIM LEDGER",
+      "headline": "Extract facts into a ledger before editing grammar.",
+      "body": "AI creates authoritative prose for weak claims. Isolate numbers, dates, and capabilities into a ledger with an owner.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Assertions",
+            "detail": "Isolate stats, dates, capabilities"
+          },
+          {
+            "label": "Ownership",
+            "detail": "Assign ledger owner and source"
+          }
+        ],
+        "note": "AI review verification workflow"
+      }
+    },
+    {
+      "kicker": "02 / SOURCE TEST",
+      "headline": "Run the three-part source validation test.",
+      "body": "Confirm existence, fit, and currency. Verify the reference is real, matches the exact scope, and stays active.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Existence",
+            "detail": "Source and quotation are real"
+          },
+          {
+            "label": "Fit & Currency",
+            "detail": "Scope matches and terms are active"
+          }
+        ],
+        "note": "Three-part validation standard"
+      }
+    },
+    {
+      "kicker": "03 / OPERATIONAL CHECK",
+      "headline": "Verify operational reality against sales drafts.",
+      "body": "Models can copy uncontracted terms from old decks. Route capability claims directly to operational owners.",
+      "visual": {
+        "kind": "comparison",
+        "items": [
+          {
+            "label": "AI Draft Claim",
+            "detail": "Nationwide same-day service promised"
+          },
+          {
+            "label": "Operations Reality",
+            "detail": "Coverage limited to contracted hubs"
+          }
+        ],
+        "note": "Illustrative service-claim check"
+      }
+    },
+    {
+      "kicker": "04 / RISK ROUTING",
+      "headline": "Set review thresholds based on consequence.",
+      "body": "Low-risk copy needs standard editing. Statements touching safety, compliance, or finance need specialist approval.",
+      "visual": {
+        "kind": "bottleneck",
+        "items": [
+          {
+            "label": "Explanatory Content",
+            "detail": "Editor and subject expert review"
+          },
+          {
+            "label": "Regulated Claims",
+            "detail": "Technical and legal verification gate"
+          }
+        ],
+        "note": "Consequence routing matrix"
+      }
+    },
+    {
+      "kicker": "05 / THE FINAL TEST",
+      "headline": "Can the named author defend every fact?",
+      "body": "A draft is ready to publish only when the professional named on it can personally defend every underlying assertion.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Traceability",
+            "detail": "Every claim traces to a source"
+          },
+          {
+            "label": "Defense",
+            "detail": "Author can explain reasoning"
+          }
+        ],
+        "note": "Release readiness standard"
+      }
+    },
+    {
+      "headline": "Proof lives in operations, not language.",
+      "body": "Run this editorial review checklist before publishing AI content. Read the complete guide on rachitmishra.in"
+    }
+  ],
+  "caption": "AI copy passes grammar checks but invents facts.\n\nAn AI content review checklist requires testing claims against sources, not just editing prose.\n\nScaling output without a verification workflow shifts the editorial bottleneck from writing speed to factual liability. A model generates fluent prose instantly, but it cannot verify whether a cited statistic applies to your specific market scope or operational reality.\n\nThe review cannot stop at tone and grammar. Treating generated text as a finished asset introduces unverified claims that may not survive an operational or compliance review.\n\nSet your content approval thresholds by consequence before publishing automated drafts.\n\nAsk your operations head to audit these claims against current site data.\n\n[ai content review checklist, editorial governance, content verification, b2b publishing, brand risk]\n\n#ContentGovernance #EditorialWorkflow #Compliance\n\nRead the source: https://www.rachitmishra.in/2026/10/27/ai-content-review-checklist/",
+  "alt_text": "Carousel slide outlining an AI content review checklist with factual verification steps.",
+  "hashtags": [
+    "#ContentGovernance",
+    "#EditorialWorkflow",
+    "#Compliance"
+  ],
+  "cta": "Ask your operations head to audit these claims against current site data.",
+  "failure_mode": "Readers might focus purely on text tone rather than enforcing a factual claim ledger for operational safety.",
+  "sources": [
+    {
+      "title": "AI Content Review Checklist: What a Human Must Verify Before Publishing",
+      "url": "https://www.rachitmishra.in/2026/10/27/ai-content-review-checklist/"
+    }
+  ],
+  "content_version": 4,
+  "reader_decision": {
+    "cluster": "ai_governance",
+    "key": "ai_content_review_checklist",
+    "question": "What concrete steps must an editor follow to verify facts, permissions, and operational claims in AI-generated copy before publishing?",
+    "tool": "Claim-ledger verification table paired with a 3-part source test (existence, fit, currency) and consequence-based approval thresholds.",
+    "novelty": "Establishes a claim ledger and a 3-part source test for factual verification, whereas previous AI governance posts focused on prompt boundaries or compliance legal gates."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct source and copy review",
+    "method": "Interactive review of all ten posts against the saved full blog sources; not a successful hosted Gemini review."
+  },
+  "scheduled_for": "2026-12-11T19:00:00+05:30",
+  "status": "draft",
+  "source": "blog",
+  "source_url": "https://www.rachitmishra.in/2026/10/27/ai-content-review-checklist/",
+  "source_title": "AI Content Review Checklist: What a Human Must Verify Before Publishing",
+  "schedule_experiment": {
+    "active": false,
+    "selected_time": "19:00"
+  },
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "cluster": "ai_governance",
+      "key": "ai_content_review_checklist",
+      "question": "What concrete steps must an editor follow to verify facts, permissions, and operational claims in AI-generated copy before publishing?",
+      "tool": "Claim-ledger verification table paired with a 3-part source test (existence, fit, currency) and consequence-based approval thresholds.",
+      "novelty": "Establishes a claim ledger and a 3-part source test for factual verification, whereas previous AI governance posts focused on prompt boundaries or compliance legal gates."
+    },
+    "pillar": "ai_in_practice",
+    "hook_words": 8,
+    "hook_characters": 48,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "19:00"
+    }
+  },
+  "source_preflight": {
+    "status": "reachable",
+    "url": "https://www.rachitmishra.in/2026/10/27/ai-content-review-checklist/",
+    "final_url": "https://www.rachitmishra.in/2026/10/27/ai-content-review-checklist/",
+    "http_status": 200
+  },
+  "images": [
+    "content/queue/2026-12-07/fri-1900-ai-content-review-checklist/slide-01.jpg",
+    "content/queue/2026-12-07/fri-1900-ai-content-review-checklist/slide-02.jpg",
+    "content/queue/2026-12-07/fri-1900-ai-content-review-checklist/slide-03.jpg",
+    "content/queue/2026-12-07/fri-1900-ai-content-review-checklist/slide-04.jpg",
+    "content/queue/2026-12-07/fri-1900-ai-content-review-checklist/slide-05.jpg",
+    "content/queue/2026-12-07/fri-1900-ai-content-review-checklist/slide-06.jpg",
+    "content/queue/2026-12-07/fri-1900-ai-content-review-checklist/slide-07.jpg"
+  ],
+  "rendered_visuals": [
+    "checklist",
+    "checklist",
+    "comparison",
+    "bottleneck",
+    "checklist"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct visual review",
+    "method": "Inspected every rendered carousel slide, cover, grid crop and one decoded frame from every video beat; audio decoded and volume checked.",
+    "reviewed_images": 7,
+    "video_sample_seconds": [],
+    "grid_crop_reviewed": true,
+    "fingerprint": "31c583def413cdd1f7fea92402863e964135e9bffd9696659032c7b9fcb6b187"
+  },
+  "warnings": []
+}

@@ -1,0 +1,240 @@
+{
+  "title": "Find the missing condition in a customer promise",
+  "pillar": "ai_marketing",
+  "format": "reel",
+  "primary_keyword": "customer promise audit",
+  "hook": "Does your support promise include everywhere?",
+  "claim": "Worked support-coverage example: match one promise to verified locations, exceptions, owner and review trigger.",
+  "hook_candidates": [
+    "Does your support promise include everywhere?",
+    "Find the missing condition in a customer promise",
+    "Worked support-coverage example: match one promise to verified locations, exceptions, owner and review trigger."
+  ],
+  "hook_reason": "Names the reader’s concrete situation and delivers the associated tool on the next panel.",
+  "content_version": 4,
+  "status": "draft",
+  "scheduled_for": "2026-12-08T19:00:00+05:30",
+  "caption": "Does your support promise include everywhere?\n\nA customer promise audit starts with exact wording.\n\nHypothetical example: a slide says “support everywhere,” but delivery covers named locations with separate arrangements elsewhere. Confirm the current scope with the operational owner before rewriting it.\n\nRecord: claim/version, scope, owner, evidence, delivery path, exceptions, corrective action and review trigger. Check the quote and distributor deck as well as the website.\n\nUse this on one live sales promise before the next launch.\n\nRead the source: https://www.rachitmishra.in/2026/11/24/customer-promise-audit/",
+  "alt_text": "Find the missing condition in a customer promise",
+  "hashtags": [
+    "#B2BMarketing",
+    "#BrandStrategy",
+    "#MarketingLeadership"
+  ],
+  "failure_mode": "The proposed tool needs local evidence and context; it does not guarantee a commercial outcome.",
+  "source": "blog",
+  "source_url": "https://www.rachitmishra.in/2026/11/24/customer-promise-audit/",
+  "source_title": "The Customer Promise Audit: Find Gaps Between Claims and Delivery",
+  "sources": [
+    {
+      "title": "The Customer Promise Audit: Find Gaps Between Claims and Delivery",
+      "url": "https://www.rachitmishra.in/2026/11/24/customer-promise-audit/"
+    }
+  ],
+  "evidence": {
+    "type": "source",
+    "source_url": "https://www.rachitmishra.in/2026/11/24/customer-promise-audit/",
+    "detail": "Proposed working method adapted from the assigned blog."
+  },
+  "reader_decision": {
+    "cluster": "reputation",
+    "key": "customer_promise_audit_worksheet",
+    "question": "How do we systematically find and fix gaps between public marketing claims and actual operational delivery before a launch?",
+    "tool": "Worked support-coverage example: match one promise to verified locations, exceptions, owner and review trigger.",
+    "novelty": "Traces specific sales deck and website claim wordings directly through the operational delivery chain, whereas previous posts focused on crisis communication or procurement audits."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct source and copy review",
+    "method": "Interactive review of all ten posts against the saved full blog sources; not a successful hosted Gemini review."
+  },
+  "recovery_provenance": "Source-authored and directly reviewed in Codex after the hosted provider exhausted quota.",
+  "reel_script": [
+    {
+      "onscreen": "Does your support promise include everywhere?",
+      "voiceover": "Does your support promise include everywhere?",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "timecode": "0:00-0:04"
+    },
+    {
+      "onscreen": "Audit one sentence",
+      "voiceover": "Audit one sentence",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "visual": {
+        "kind": "comparison",
+        "items": [
+          {
+            "label": "Claim",
+            "detail": "Support everywhere"
+          },
+          {
+            "label": "Scope",
+            "detail": "Named locations only"
+          }
+        ],
+        "note": "Hypothetical example"
+      },
+      "timecode": "0:04-0:10"
+    },
+    {
+      "onscreen": "Ask the owner",
+      "voiceover": "Ask the owner",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Coverage",
+            "detail": "Which locations?"
+          },
+          {
+            "label": "Exceptions",
+            "detail": "Who confirms?"
+          }
+        ],
+        "note": "Suggested check"
+      },
+      "timecode": "0:10-0:16"
+    },
+    {
+      "onscreen": "Put verified limits beside the promise.",
+      "voiceover": "Put verified limits beside the promise.",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "timecode": "0:16-0:20"
+    },
+    {
+      "onscreen": "Update decks and quotes, not just websites.",
+      "voiceover": "Update decks and quotes, not just websites.",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "timecode": "0:20-0:24"
+    },
+    {
+      "onscreen": "Save the owner and next review trigger.",
+      "voiceover": "Save the owner and next review trigger.",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "timecode": "0:24-0:28"
+    }
+  ],
+  "reel_cover": {
+    "headline": "Support everywhere?",
+    "signal": "Check the exclusions",
+    "layout": "signal"
+  },
+  "reel_variant": "short_explainer",
+  "useful_takeaway": {
+    "kind": "template",
+    "visible_steps": [
+      "Claim Support everywhere",
+      "Scope Named locations only",
+      "Coverage Which locations?",
+      "Exceptions Who confirms?"
+    ]
+  },
+  "claim_support": [
+    {
+      "claim": "Does your support promise include everywhere?",
+      "source_excerpt": "A customer promise audit worksheet Field What to record Review question Exact claim Wording, location and version What might a reasonable customer understand? Scope Offer, geography, conditions and time period Where does the promise hold? Accountable owner The person responsible for the capability Who can confirm the current position? Supporting evidence Current records, method and relevant limitations Does the evidence support this wording? Delivery path Teams, handoffs and dependencies Can the operating process support the expectation? Exceptions Known exclusions and the approved escalation route Can customer-facing staff explain the limits? Corrective action Decision, owner and due date What will change, and who verifies closure? Review trigger Date or event that requires rechecking What would make the current evidence stale? ",
+      "source_url": "https://www.rachitmishra.in/2026/11/24/customer-promise-audit/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Audit one sentence\nClaim\nSupport everywhere\nScope\nNamed locations only\nHypothetical example",
+      "source_excerpt": "A customer promise audit worksheet Field What to record Review question Exact claim Wording, location and version What might a reasonable customer understand? Scope Offer, geography, conditions and time period Where does the promise hold? Accountable owner The person responsible for the capability Who can confirm the current position? Supporting evidence Current records, method and relevant limitations Does the evidence support this wording? Delivery path Teams, handoffs and dependencies Can the operating process support the expectation? Exceptions Known exclusions and the approved escalation route Can customer-facing staff explain the limits? Corrective action Decision, owner and due date What will change, and who verifies closure? Review trigger Date or event that requires rechecking What would make the current evidence stale? ",
+      "source_url": "https://www.rachitmishra.in/2026/11/24/customer-promise-audit/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Ask the owner\nCoverage\nWhich locations?\nExceptions\nWho confirms?\nSuggested check",
+      "source_excerpt": "A customer promise audit worksheet Field What to record Review question Exact claim Wording, location and version What might a reasonable customer understand? Scope Offer, geography, conditions and time period Where does the promise hold? Accountable owner The person responsible for the capability Who can confirm the current position? Supporting evidence Current records, method and relevant limitations Does the evidence support this wording? Delivery path Teams, handoffs and dependencies Can the operating process support the expectation? Exceptions Known exclusions and the approved escalation route Can customer-facing staff explain the limits? Corrective action Decision, owner and due date What will change, and who verifies closure? Review trigger Date or event that requires rechecking What would make the current evidence stale? ",
+      "source_url": "https://www.rachitmishra.in/2026/11/24/customer-promise-audit/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Put verified limits beside the promise.",
+      "source_excerpt": "A customer promise audit worksheet Field What to record Review question Exact claim Wording, location and version What might a reasonable customer understand? Scope Offer, geography, conditions and time period Where does the promise hold? Accountable owner The person responsible for the capability Who can confirm the current position? Supporting evidence Current records, method and relevant limitations Does the evidence support this wording? Delivery path Teams, handoffs and dependencies Can the operating process support the expectation? Exceptions Known exclusions and the approved escalation route Can customer-facing staff explain the limits? Corrective action Decision, owner and due date What will change, and who verifies closure? Review trigger Date or event that requires rechecking What would make the current evidence stale? ",
+      "source_url": "https://www.rachitmishra.in/2026/11/24/customer-promise-audit/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Update decks and quotes, not just websites.",
+      "source_excerpt": "A customer promise audit worksheet Field What to record Review question Exact claim Wording, location and version What might a reasonable customer understand? Scope Offer, geography, conditions and time period Where does the promise hold? Accountable owner The person responsible for the capability Who can confirm the current position? Supporting evidence Current records, method and relevant limitations Does the evidence support this wording? Delivery path Teams, handoffs and dependencies Can the operating process support the expectation? Exceptions Known exclusions and the approved escalation route Can customer-facing staff explain the limits? Corrective action Decision, owner and due date What will change, and who verifies closure? Review trigger Date or event that requires rechecking What would make the current evidence stale? ",
+      "source_url": "https://www.rachitmishra.in/2026/11/24/customer-promise-audit/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Save the owner and next review trigger.",
+      "source_excerpt": "A customer promise audit worksheet Field What to record Review question Exact claim Wording, location and version What might a reasonable customer understand? Scope Offer, geography, conditions and time period Where does the promise hold? Accountable owner The person responsible for the capability Who can confirm the current position? Supporting evidence Current records, method and relevant limitations Does the evidence support this wording? Delivery path Teams, handoffs and dependencies Can the operating process support the expectation? Exceptions Known exclusions and the approved escalation route Can customer-facing staff explain the limits? Corrective action Decision, owner and due date What will change, and who verifies closure? Review trigger Date or event that requires rechecking What would make the current evidence stale? ",
+      "source_url": "https://www.rachitmishra.in/2026/11/24/customer-promise-audit/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    }
+  ],
+  "rendered_visuals": [
+    "comparison",
+    "checklist"
+  ],
+  "duration_seconds": 28,
+  "reel_assets": {
+    "background": {
+      "source": "designed_gradient"
+    },
+    "music": {
+      "source": "music_folder",
+      "file": "bed-something (10).mp3"
+    }
+  },
+  "video": "reel.mp4",
+  "images": [
+    "content/queue/2026-12-07/tue-1900-find-the-missing-condition-in-a-customer-promise/reel-cover.jpg"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct visual review",
+    "method": "Inspected every rendered carousel slide, cover, grid crop and one decoded frame from every video beat; audio decoded and volume checked.",
+    "reviewed_images": 1,
+    "video_sample_seconds": [
+      2.0,
+      7.0,
+      13.0,
+      18.0,
+      22.0,
+      26.0
+    ],
+    "grid_crop_reviewed": true,
+    "fingerprint": "11d2f88e9a6b9ab7cb528108ae026178d1f1c3b44bd2271bfc7aa66009de1c27"
+  },
+  "schedule_experiment": {
+    "active": false,
+    "selected_time": "19:00"
+  },
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "short_explainer",
+    "reader_decision": {
+      "cluster": "reputation",
+      "key": "customer_promise_audit_worksheet",
+      "question": "How do we systematically find and fix gaps between public marketing claims and actual operational delivery before a launch?",
+      "tool": "Worked support-coverage example: match one promise to verified locations, exceptions, owner and review trigger.",
+      "novelty": "Traces specific sales deck and website claim wordings directly through the operational delivery chain, whereas previous posts focused on crisis communication or procurement audits."
+    },
+    "pillar": "ai_marketing",
+    "hook_words": 6,
+    "hook_characters": 45,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "19:00"
+    }
+  },
+  "warnings": []
+}

@@ -1,0 +1,92 @@
+{
+  "week": "2026-12-07",
+  "posts": [
+    {
+      "slot": "2026-12-07T08:30:00+05:30",
+      "format": "reel",
+      "hook": "The complaint is logged. Who closes it?",
+      "folder": "mon-0830-turn-one-customer-comment-into-a-closed-loop",
+      "fingerprint": "251ad0fc15d14d1f2d1be925c51209a1372f7982b6ce03dd57403f78910e98dc",
+      "duration_seconds": 28
+    },
+    {
+      "slot": "2026-12-07T19:00:00+05:30",
+      "format": "carousel",
+      "hook": "Happy users. An unhappy renewal sponsor.",
+      "folder": "mon-1900-map-the-customer-your-satisfaction-survey-misses",
+      "fingerprint": "09e5aebaa421b28e87743e76e3e61ecc021c458707dc567f0a94ac20edefd41c",
+      "duration_seconds": null
+    },
+    {
+      "slot": "2026-12-08T19:00:00+05:30",
+      "format": "reel",
+      "hook": "Does your support promise include everywhere?",
+      "folder": "tue-1900-find-the-missing-condition-in-a-customer-promise",
+      "fingerprint": "11d2f88e9a6b9ab7cb528108ae026178d1f1c3b44bd2271bfc7aa66009de1c27",
+      "duration_seconds": 28
+    },
+    {
+      "slot": "2026-12-09T08:30:00+05:30",
+      "format": "reel",
+      "hook": "“Reliable” needs more than a warmer tone.",
+      "folder": "wed-0830-replace-one-vague-brand-claim-with-checkable-wording",
+      "fingerprint": "cec1ccfcb9fa0bd79d67414d8cb103890999e3ffb2a420a894bf3ee6b6e091eb",
+      "duration_seconds": 36
+    },
+    {
+      "slot": "2026-12-09T20:00:00+05:30",
+      "format": "carousel",
+      "hook": "Follower count won't get you a board seat.",
+      "folder": "wed-2000-personalbrandingformarketers",
+      "fingerprint": "6e120b3b380d51e7e5772fd4af6a9e2ab86919172f52b6f586832c2c3d73a8f4",
+      "duration_seconds": null
+    },
+    {
+      "slot": "2026-12-10T13:00:00+05:30",
+      "format": "reel",
+      "hook": "Your case study opens with the wrong hero.",
+      "folder": "thu-1300-rewrite-a-case-study-around-the-customer-problem",
+      "fingerprint": "bb993dcacadbceca3b19282720d1ece10795f951295098e1cff0e9239a4c7ae8",
+      "duration_seconds": 41
+    },
+    {
+      "slot": "2026-12-11T08:30:00+05:30",
+      "format": "reel",
+      "hook": "Your quarter is full. What will it decide?",
+      "folder": "fri-0830-give-each-phase-of-the-quarter-a-decision-gate",
+      "fingerprint": "60e776a42b7402042b952854821c182177dda11839f9302bf9fe79732648d63c",
+      "duration_seconds": 42
+    },
+    {
+      "slot": "2026-12-11T19:00:00+05:30",
+      "format": "carousel",
+      "hook": "AI copy passes grammar checks but invents facts.",
+      "folder": "fri-1900-ai-content-review-checklist",
+      "fingerprint": "31c583def413cdd1f7fea92402863e964135e9bffd9696659032c7b9fcb6b187",
+      "duration_seconds": null
+    },
+    {
+      "slot": "2026-12-12T10:30:00+05:30",
+      "format": "carousel",
+      "hook": "A big audience can still miss your buyers.",
+      "folder": "sat-1030-b2b-influencer-advocacy-framework",
+      "fingerprint": "c85da26d4dc09c1a70f8c97cee5c4a33fe6741e68afd56e869e25ebcf27589a1",
+      "duration_seconds": null
+    },
+    {
+      "slot": "2026-12-13T10:30:00+05:30",
+      "format": "carousel",
+      "hook": "An empty calendar needs a better interview.",
+      "folder": "sun-1030-interview-the-executive-before-filling-the-calendar",
+      "fingerprint": "1fa6fd9ab1b9564dba36b8e9e5d69a137167ba441cf39b7f74b2dd4f774056ff",
+      "duration_seconds": null
+    }
+  ],
+  "reviewed_on": "2026-12-01",
+  "ready_for_user_approval": true,
+  "publication_approved": false,
+  "tests_passed": 81,
+  "review_method": "Codex direct source/copy/pixel inspection; audio stream and volume checks",
+  "recovery_reason": "Hosted generation exhausted Gemini quota. Seven drafts were source-authored in Codex; three saved drafts were edited and rerendered.",
+  "limitation": "This completed batch does not establish that unattended generation can succeed while provider quota remains exhausted."
+}

@@ -1,0 +1,240 @@
+{
+  "title": "Turn one customer comment into a closed loop",
+  "pillar": "b2b_brand",
+  "format": "reel",
+  "primary_keyword": "B2B customer feedback",
+  "hook": "The complaint is logged. Who closes it?",
+  "claim": "One-row feedback record connecting the reported gap, named decision owner, action check and response.",
+  "hook_candidates": [
+    "The complaint is logged. Who closes it?",
+    "Turn one customer comment into a closed loop",
+    "One-row feedback record connecting the reported gap, named decision owner, action check and response."
+  ],
+  "hook_reason": "Names the reader’s concrete situation and delivers the associated tool on the next panel.",
+  "content_version": 4,
+  "status": "draft",
+  "scheduled_for": "2026-12-07T08:30:00+05:30",
+  "caption": "The complaint is logged. Who closes it?\n\nB2B customer feedback needs a decision trail.\n\nUse one row: observation | expectation | owner | decision | action evidence | customer follow-up. Confirm the underlying record before treating a comment as the cause of a wider problem.\n\nA reasoned decision not to change still needs an explanation. For a repeated issue, distinguish fixing this customer’s request from changing the process.\n\nSave this row for your next account review.\n\nRead the source: https://www.rachitmishra.in/2026/11/27/b2b-customer-feedback-loop/",
+  "alt_text": "Turn one customer comment into a closed loop",
+  "hashtags": [
+    "#B2BMarketing",
+    "#BrandStrategy",
+    "#MarketingLeadership"
+  ],
+  "failure_mode": "The proposed tool needs local evidence and context; it does not guarantee a commercial outcome.",
+  "source": "blog",
+  "source_url": "https://www.rachitmishra.in/2026/11/27/b2b-customer-feedback-loop/",
+  "source_title": "From Customer Feedback to Business Decisions: Close the Loop",
+  "sources": [
+    {
+      "title": "From Customer Feedback to Business Decisions: Close the Loop",
+      "url": "https://www.rachitmishra.in/2026/11/27/b2b-customer-feedback-loop/"
+    }
+  ],
+  "evidence": {
+    "type": "source",
+    "source_url": "https://www.rachitmishra.in/2026/11/27/b2b-customer-feedback-loop/",
+    "detail": "Proposed working method adapted from the assigned blog."
+  },
+  "reader_decision": {
+    "cluster": "customer_experience",
+    "key": "customer_feedback_decision_loop",
+    "question": "How do we ensure customer feedback leads to operational process changes rather than sitting unused in a satisfaction dashboard?",
+    "tool": "One-row feedback record connecting the reported gap, named decision owner, action check and response.",
+    "novelty": "Focuses on connecting open-ended feedback directly to accountable operational decisions and verification steps, whereas previous CX posts focused on multi-stakeholder churn or NPS limitations."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct source and copy review",
+    "method": "Interactive review of all ten posts against the saved full blog sources; not a successful hosted Gemini review."
+  },
+  "recovery_provenance": "Source-authored and directly reviewed in Codex after the hosted provider exhausted quota.",
+  "reel_script": [
+    {
+      "onscreen": "The complaint is logged. Who closes it?",
+      "voiceover": "The complaint is logged. Who closes it?",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "timecode": "0:00-0:04"
+    },
+    {
+      "onscreen": "Record the gap",
+      "voiceover": "Record the gap",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observed",
+            "detail": "What happened?"
+          },
+          {
+            "label": "Expected",
+            "detail": "What was needed?"
+          }
+        ],
+        "note": "Working record"
+      },
+      "timecode": "0:04-0:10"
+    },
+    {
+      "onscreen": "Assign the decision",
+      "voiceover": "Assign the decision",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Owner",
+            "detail": "Who decides?"
+          },
+          {
+            "label": "Action",
+            "detail": "What changes?"
+          }
+        ],
+        "note": "Working record"
+      },
+      "timecode": "0:10-0:16"
+    },
+    {
+      "onscreen": "Check the change with affected customers.",
+      "voiceover": "Check the change with affected customers.",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "timecode": "0:16-0:20"
+    },
+    {
+      "onscreen": "Explain the result, even when nothing changes.",
+      "voiceover": "Explain the result, even when nothing changes.",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "timecode": "0:20-0:24"
+    },
+    {
+      "onscreen": "Reopen one unresolved comment. Close its loop.",
+      "voiceover": "Reopen one unresolved comment. Close its loop.",
+      "direction": "Readable text over the current solid green-accent theme.",
+      "timecode": "0:24-0:28"
+    }
+  ],
+  "reel_cover": {
+    "headline": "Logged. Still unresolved?",
+    "signal": "Close the feedback loop",
+    "layout": "signal"
+  },
+  "reel_variant": "short_explainer",
+  "useful_takeaway": {
+    "kind": "template",
+    "visible_steps": [
+      "Observed What happened?",
+      "Expected What was needed?",
+      "Owner Who decides?",
+      "Action What changes?"
+    ]
+  },
+  "claim_support": [
+    {
+      "claim": "The complaint is logged. Who closes it?",
+      "source_excerpt": "A working feedback-to-decision loop Stage Working record Responsible question Capture Observation, situation, source and relevant date What happened, and to whom? Clarify Customer expectation and verified supporting facts What does the customer need next? Assign Issue owner and communication owner Who can make or obtain the decision? Decide Action, further investigation or a reasoned decision not to change What will we do, and why? Act Change, accountable person and completion evidence Has the agreed work actually happened? Verify Relevant cases, measures and customer follow-up Did the change address the problem? Close and learn Response to the customer and lesson for the wider team Can the people affected understand the outcome? ",
+      "source_url": "https://www.rachitmishra.in/2026/11/27/b2b-customer-feedback-loop/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Record the gap\nObserved\nWhat happened?\nExpected\nWhat was needed?\nWorking record",
+      "source_excerpt": "A working feedback-to-decision loop Stage Working record Responsible question Capture Observation, situation, source and relevant date What happened, and to whom? Clarify Customer expectation and verified supporting facts What does the customer need next? Assign Issue owner and communication owner Who can make or obtain the decision? Decide Action, further investigation or a reasoned decision not to change What will we do, and why? Act Change, accountable person and completion evidence Has the agreed work actually happened? Verify Relevant cases, measures and customer follow-up Did the change address the problem? Close and learn Response to the customer and lesson for the wider team Can the people affected understand the outcome? ",
+      "source_url": "https://www.rachitmishra.in/2026/11/27/b2b-customer-feedback-loop/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Assign the decision\nOwner\nWho decides?\nAction\nWhat changes?\nWorking record",
+      "source_excerpt": "A working feedback-to-decision loop Stage Working record Responsible question Capture Observation, situation, source and relevant date What happened, and to whom? Clarify Customer expectation and verified supporting facts What does the customer need next? Assign Issue owner and communication owner Who can make or obtain the decision? Decide Action, further investigation or a reasoned decision not to change What will we do, and why? Act Change, accountable person and completion evidence Has the agreed work actually happened? Verify Relevant cases, measures and customer follow-up Did the change address the problem? Close and learn Response to the customer and lesson for the wider team Can the people affected understand the outcome? ",
+      "source_url": "https://www.rachitmishra.in/2026/11/27/b2b-customer-feedback-loop/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Check the change with affected customers.",
+      "source_excerpt": "A working feedback-to-decision loop Stage Working record Responsible question Capture Observation, situation, source and relevant date What happened, and to whom? Clarify Customer expectation and verified supporting facts What does the customer need next? Assign Issue owner and communication owner Who can make or obtain the decision? Decide Action, further investigation or a reasoned decision not to change What will we do, and why? Act Change, accountable person and completion evidence Has the agreed work actually happened? Verify Relevant cases, measures and customer follow-up Did the change address the problem? Close and learn Response to the customer and lesson for the wider team Can the people affected understand the outcome? ",
+      "source_url": "https://www.rachitmishra.in/2026/11/27/b2b-customer-feedback-loop/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Explain the result, even when nothing changes.",
+      "source_excerpt": "A working feedback-to-decision loop Stage Working record Responsible question Capture Observation, situation, source and relevant date What happened, and to whom? Clarify Customer expectation and verified supporting facts What does the customer need next? Assign Issue owner and communication owner Who can make or obtain the decision? Decide Action, further investigation or a reasoned decision not to change What will we do, and why? Act Change, accountable person and completion evidence Has the agreed work actually happened? Verify Relevant cases, measures and customer follow-up Did the change address the problem? Close and learn Response to the customer and lesson for the wider team Can the people affected understand the outcome? ",
+      "source_url": "https://www.rachitmishra.in/2026/11/27/b2b-customer-feedback-loop/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Reopen one unresolved comment. Close its loop.",
+      "source_excerpt": "A working feedback-to-decision loop Stage Working record Responsible question Capture Observation, situation, source and relevant date What happened, and to whom? Clarify Customer expectation and verified supporting facts What does the customer need next? Assign Issue owner and communication owner Who can make or obtain the decision? Decide Action, further investigation or a reasoned decision not to change What will we do, and why? Act Change, accountable person and completion evidence Has the agreed work actually happened? Verify Relevant cases, measures and customer follow-up Did the change address the problem? Close and learn Response to the customer and lesson for the wider team Can the people affected understand the outcome? ",
+      "source_url": "https://www.rachitmishra.in/2026/11/27/b2b-customer-feedback-loop/",
+      "scope": "Proposed source-derived method; examples and templates are illustrative, not measured results.",
+      "basis": "proposed_advice"
+    }
+  ],
+  "rendered_visuals": [
+    "checklist",
+    "checklist"
+  ],
+  "duration_seconds": 28,
+  "reel_assets": {
+    "background": {
+      "source": "designed_gradient"
+    },
+    "music": {
+      "source": "music_folder",
+      "file": "bed-something (1).mp3"
+    }
+  },
+  "video": "reel.mp4",
+  "images": [
+    "content/queue/2026-12-07/mon-0830-turn-one-customer-comment-into-a-closed-loop/reel-cover.jpg"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewer": "Codex direct visual review",
+    "method": "Inspected every rendered carousel slide, cover, grid crop and one decoded frame from every video beat; audio decoded and volume checked.",
+    "reviewed_images": 1,
+    "video_sample_seconds": [
+      2.0,
+      7.0,
+      13.0,
+      18.0,
+      22.0,
+      26.0
+    ],
+    "grid_crop_reviewed": true,
+    "fingerprint": "251ad0fc15d14d1f2d1be925c51209a1372f7982b6ce03dd57403f78910e98dc"
+  },
+  "schedule_experiment": {
+    "active": false,
+    "selected_time": "08:30"
+  },
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "short_explainer",
+    "reader_decision": {
+      "cluster": "customer_experience",
+      "key": "customer_feedback_decision_loop",
+      "question": "How do we ensure customer feedback leads to operational process changes rather than sitting unused in a satisfaction dashboard?",
+      "tool": "One-row feedback record connecting the reported gap, named decision owner, action check and response.",
+      "novelty": "Focuses on connecting open-ended feedback directly to accountable operational decisions and verification steps, whereas previous CX posts focused on multi-stakeholder churn or NPS limitations."
+    },
+    "pillar": "b2b_brand",
+    "hook_words": 7,
+    "hook_characters": 39,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "08:30"
+    }
+  },
+  "warnings": []
+}
