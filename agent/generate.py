@@ -317,6 +317,7 @@ def generate_post(
     # worse than telling it nothing.
     performance = brief_context()
     previous = editorial.history() if editorial_history is None else editorial_history
+    prompt_previous = editorial.prompt_history(previous, (source_article or {}).get('title',''))
     strategy = (source_article or {}).get('_editorial_plan')
     full_brief = brief or "(no brief available this week — write evergreen)"
     if ideas := idea_context():
@@ -355,7 +356,7 @@ def generate_post(
         long_tail=("Derive from the source; the calendar pillar does not determine the topic" if source_article else "; ".join(pillar.long_tail)),
         hashtags=("Choose three hashtags that describe this article; do not force AI or industry tags" if source_article else " ".join(pillar.hashtags)),
         brief=full_brief,
-        recent=json.dumps(previous, ensure_ascii=False) if previous else "\n".join(recent_titles),
+        recent=json.dumps(prompt_previous, ensure_ascii=False) if previous else "\n".join(recent_titles),
         schema=json.dumps(schema, indent=2),
     )
 
@@ -441,7 +442,7 @@ def generate_post(
                 system=editorial.REVIEW_SYSTEM,
                 messages=[{"role": "user", "content": json.dumps({
                     "source": full_brief,
-                    "recent_posts": previous,
+                    "recent_posts": prompt_previous,
                     "hook": post.get("hook"), "claim": post.get("claim"),
                     "cover": post.get("reel_cover"), "caption": post.get("caption"),
                     "visible_panels": editorial.visible_panels(post),

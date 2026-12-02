@@ -42,6 +42,23 @@ def history(now=None, days=90):
     return sorted(records.values(), key=lambda p: p["scheduled_for"], reverse=True)
 
 
+def prompt_history(records, subject=''):
+    """Keep every decision in memory, expand only the nearest visible examples."""
+    terms=set(normalise(subject).split())
+    closest=sorted(range(len(records)), key=lambda i: len(terms & set(normalise(
+        str(records[i].get('title',''))+' '+str(records[i].get('claim',''))).split())),reverse=True)[:6]
+    result=[]
+    for i,record in enumerate(records):
+        decision=record.get('reader_decision') or {}
+        item={k:record.get(k,'') for k in ('scheduled_for','title','hook')}
+        item['claim']=str(record.get('claim',''))[:220]
+        item['reader_decision']={k:str(decision.get(k,''))[:220] for k in ('key','question','tool')}
+        item['useful_takeaway']=record.get('useful_takeaway',{})
+        if i in closest:item['visible_takeaway']=str(record.get('visible_takeaway',''))[:1800]
+        result.append(item)
+    return result
+
+
 def visible_panels(post):
     """Exactly the content rendered; deliberately excludes voiceover/direction."""
     panels = post.get("slides", []) if post.get("format") == "carousel" else post.get("reel_script", [])

@@ -8,3 +8,4 @@ venv/
 # Intermediate video frames — cleaned up automatically, but just in case
 .frames/
 preview/
+.llm-cache/

@@ -1,10 +1,10 @@
 name: Draft the week
 
-# Start Saturday at 06:00 IST, retry unfinished work at 12:00/18:00 and Sunday.
+# Start Wednesday; retry at 06:00/18:00 IST through Sunday across daily quota resets.
 # A complete review PR or approved week is skipped without spending model quota.
 on:
   schedule:
-    - cron: "30 0,6,12 * * 0,6"
+    - cron: "30 0,12 * * 0,3-6"
   workflow_dispatch:
     inputs:
       week_start:
@@ -148,17 +148,14 @@ jobs:
           # A manual recovery can fill the week that a scheduled run missed,
           # instead of calculating the following Monday.
           BATCH_WEEK_START: ${{ needs.prepare.outputs.week }}
+          LLM_CACHE_DIR: content/queue/${{ needs.prepare.outputs.week }}/.llm-cache
         run: |
           # run_batch writes completed slots before it exits. A retry therefore
           # resumes only the failed slot instead of spending a second batch's
           # API quota or duplicating posts.
-          for attempt in 1 2 3; do
-            python -u -m agent.run_batch && exit 0
-            echo "Batch attempt $attempt failed; retrying any unfinished slot."
-            sleep $((attempt * 15))
-          done
-          echo "::error::The batch remained incomplete after 3 attempts."
-          exit 1
+          # Preserve in-process cooldowns. The next scheduled run resumes the
+          # checkpoint instead of immediately resetting and exhausting quotas again.
+          python -u -m agent.run_batch
 
       - name: Save completed slots for the next scheduled attempt
         if: always() && steps.batch.outcome != 'skipped'
@@ -174,11 +171,14 @@ jobs:
           name: weekly-batch-${{ github.run_id }}
           path: content/queue/
           retention-days: 7
+          include-hidden-files: true
 
       - name: Open review pull request
         if: success() && steps.batch.outputs.count != '' && steps.batch.outputs.count != '0'
         uses: peter-evans/create-pull-request@v6
         with:
+          add-paths: |
+            content/queue/${{ steps.batch.outputs.week }}/
           draft: ${{ inputs.draft_review || false }}
           branch: draft/week-${{ steps.batch.outputs.week }}
           commit-message: "Draft: week of ${{ steps.batch.outputs.week }}"

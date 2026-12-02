@@ -13,6 +13,11 @@ from __future__ import annotations
 
 import time
 import base64
+import os
+import re
+import json
+import hashlib
+from pathlib import Path
 
 from . import config
 
@@ -59,10 +64,9 @@ def _anthropic_generate(
 # pinned IDs they point at. Anything unavailable is skipped.
 _GEMINI_PREFERENCE = (
     "gemini-3.6-flash",
-    "gemini-3.5-flash",
     "gemini-3.5-flash-lite",
-    "gemini-2.5-flash-lite",
-    "gemini-2.5-flash",
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash",
 )
 
 _gemini_candidates_cache: list[str] | None = None
@@ -72,7 +76,7 @@ _cooldown_until: dict[str, float] = {}
 # Free-tier quotas are per-minute as well as per-day, and a batch fires five
 # posts back to back. A small gap between calls is the difference between a
 # clean run and a wall of 429s.
-_MIN_GAP_SECONDS = 4.0
+_MIN_GAP_SECONDS = 15.0
 _last_call_at = 0.0
 
 
@@ -94,6 +98,18 @@ def _status_code(exc: Exception) -> int | None:
         if str(code) in text[:40]:
             return code
     return None
+
+
+def quota_policy(exc):
+    """Distinguish daily/zero allowances from short-window throttling."""
+    detail = str(exc)
+    compact = re.sub(r'[^a-z0-9]', '', detail.lower())
+    hard = ('perday' in compact or 'requestsperday' in compact
+            or bool(re.search(r'\blimit\s*[:=]\s*0\b', detail, re.I)))
+    hint = re.search(r'(?:retryDelay[\s\"\x27:]+|retry in\s+)([\d.]+)s', detail, re.I)
+    delay = max(60, float(hint.group(1)) + 1) if hint else 60
+    # Long windows are resumed by the scheduled job instead of sleeping on a runner.
+    return hard or delay > 120, min(delay, 120)
 
 
 def _gemini_candidates(client) -> list[str]:
@@ -129,6 +145,7 @@ def _gemini_candidates(client) -> list[str]:
             n
             for n in available
             if "flash" in n
+            and not n.startswith('gemini-2.')
             and n not in ranked
             and not any(bad in n for bad in ("image", "latest", "preview", "tts", "audio", "embedding"))
         ),
@@ -237,19 +254,23 @@ def _gemini_generate(
                     code = _status_code(exc)
                     print(f"[llm] {model}: {type(exc).__name__} status={code}", flush=True)
                     if code == 429:
-                        if attempt == 0:
-                            print(f"[llm] {model}: rate limited, waiting 30s")
-                            time.sleep(30)
+                        hard, delay = quota_policy(exc)
+                        if attempt == 0 and not hard:
+                            print(f"[llm] {model}: short-window rate limit; waiting {delay:.0f}s")
+                            time.sleep(delay)
                             continue
                         # Out of quota on this model — a different config
                         # won't help, so move on to the next model.
                         quota_hit = True
-                        _cooldown_until[model] = time.monotonic() + 900
+                        _cooldown_until[model] = time.monotonic() + (86400 if hard else 900)
                     elif code in (403, 404, 500, 502, 503, 504) or code is None:
                         # A new output format cannot fix an outage or timeout.
                         quota_hit = True
                         _cooldown_until[model] = time.monotonic() + 300
-                    problems.append(f"{model} [{label}]: {str(exc)[:160]}")
+                    detail = str(exc)
+                    if config.GOOGLE_API_KEY:
+                        detail = detail.replace(config.GOOGLE_API_KEY, '[REDACTED]')
+                    problems.append(f"{model} [{label}]: {detail[:3000]}")
                     break
             if quota_hit:
                 print(f"[llm] {model}: unavailable; cooling down and trying next model")
@@ -313,4 +334,26 @@ def generate(
             f"Add {'GOOGLE_API_KEY' if provider == 'gemini' else 'ANTHROPIC_API_KEY'} "
             "to your repository secrets."
         )
-    return backend(system, messages, max_tokens, web_search)
+    cache = None
+    # Weekly checkpoints retain successful work, including intermediate drafts
+    # and reviews. Hash actual image bytes/text and prompts; never cache errors
+    # or web research. All content gates still run on a recovered response.
+    if os.getenv('LLM_CACHE_DIR') and not web_search:
+        key = hashlib.sha256(json.dumps([1,provider,config.model_name(),system,messages,max_tokens],
+            sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+        cache = Path(os.environ['LLM_CACHE_DIR']) / (key + '.json')
+        if cache.exists():
+            try:
+                value = json.loads(cache.read_text(encoding='utf-8'))['text']
+                if isinstance(value,str) and value.strip():
+                    print('[llm] resumed a successful checkpoint response')
+                    return value
+            except (ValueError,KeyError,OSError):
+                pass
+    result = backend(system, messages, max_tokens, web_search)
+    if cache and result.strip():
+        cache.parent.mkdir(parents=True,exist_ok=True)
+        pending=cache.with_suffix('.tmp')
+        pending.write_text(json.dumps({'text':result},ensure_ascii=False),encoding='utf-8')
+        pending.replace(cache)
+    return result

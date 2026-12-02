@@ -322,7 +322,9 @@ def main() -> int:
             post['media_review'] = review_media(post, folder)
         except Exception as exc:
             failures.append(f'{folder.name}: rendered-media review failed: {exc}')
-            repair_path.write_text(str(exc), encoding='utf-8')
+            from .llm import LLMError
+            if not isinstance(exc, LLMError):
+                repair_path.write_text(str(exc), encoding='utf-8')
             continue
         repair_path.unlink(missing_ok=True)
         post["warnings"] = problems
