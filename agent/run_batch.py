@@ -28,6 +28,14 @@ def pause_for_quota(exc) -> int:
             fh.write(f'Batch paused: {exc}\n\nNo partial approval PR was opened. The hourly scheduled run resumes saved work.\n')
     return 0
 
+
+def save_repair(path: Path, feedback: str) -> None:
+    """A rejected draft needs a new request, even if its error text repeats."""
+    previous = path.read_text(encoding='utf-8') if path.exists() else ''
+    match = re.search(r'^Repair revision: (\d+)$', previous, re.M)
+    revision = int(match.group(1)) + 1 if match else 1
+    path.write_text(f'Repair revision: {revision}\n{feedback}', encoding='utf-8')
+
 DAY_INDEX = {"mon": 0, "tue": 1, "wed": 2, "thu": 3, "fri": 4, "sat": 5, "sun": 6}
 
 # Set the BUILD_REELS repository variable to "false" if you would rather film
@@ -267,7 +275,7 @@ def main() -> int:
             )
         except Exception as exc:
             if isinstance(exc, ValueError):
-                repair_path.write_text(str(exc), encoding='utf-8')
+                save_repair(repair_path, str(exc))
             if isinstance(exc, QuotaDeferred):
                 return pause_for_quota(exc)
             failures.append(f"{pillar.name}: {type(exc).__name__}: {exc}")
@@ -342,7 +350,7 @@ def main() -> int:
             failures.append(f'{folder.name}: rendered-media review failed: {exc}')
             from .llm import LLMError
             if not isinstance(exc, LLMError):
-                repair_path.write_text(str(exc), encoding='utf-8')
+                save_repair(repair_path, str(exc))
             continue
         repair_path.unlink(missing_ok=True)
         post["warnings"] = problems

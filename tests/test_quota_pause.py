@@ -67,3 +67,13 @@ class QuotaPauseTests(unittest.TestCase):
                 self.assertEqual(run_batch.pause_for_quota(llm.QuotaDeferred('waiting')), 0)
             self.assertEqual(output.read_text(), 'paused=true\n')
             self.assertIn('No partial approval PR', summary.read_text())
+
+    def test_repeated_quality_error_cannot_replay_identical_cached_requests_forever(self):
+        with tempfile.TemporaryDirectory() as folder:
+            repair = Path(folder)/'REPAIR.txt'
+            run_batch.save_repair(repair, 'Model returned invalid JSON')
+            first = repair.read_text()
+            run_batch.save_repair(repair, 'Model returned invalid JSON')
+            self.assertNotEqual(first, repair.read_text())
+            self.assertIn('Repair revision: 2', repair.read_text())
+            self.assertIn('Model returned invalid JSON', repair.read_text())
