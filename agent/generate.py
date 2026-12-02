@@ -471,6 +471,12 @@ def generate_post(
                 "content": (
                     "That output has problems. Keep all valid content unchanged. "
                     "For length errors, rewrite the whole sentence shorter, never cut it off. "
+                    "Leave room below the limit: carousel visual bodies should target 100 characters "
+                    "including spaces and punctuation, not 120. For short Reels, target at most "
+                    "12 total visible words on each diagram beat and 6 on other beats. Count "
+                    "onscreen, labels, details and notes together; shorten the whole diagram, "
+                    "not just its headline. Recompute every beat's timecode from the new copy "
+                    "instead of retaining old durations. Preserve caveats by narrowing the tool. "
                     "For missing visible instructions, put a genuinely useful action on screen "
                     "and copy its EXACT text into visible_steps. Fix every problem and return "
                     "the corrected JSON object only:\n\n"
