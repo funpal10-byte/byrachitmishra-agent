@@ -34,3 +34,23 @@ The checks reduce avoidable repetition and publishing mistakes. They do not guar
 ## Instagram archive action
 
 On November 30, 40 recommended carousel posts were archived through Instagram's bulk manager. The profile count changed from 136 to 96. Nothing was deleted. The remaining 53 recommended Reels could not be archived through the Chrome UI, which offered Delete only; they were left unchanged. The exact action manifest is retained in the local audit output.
+
+## Google quota pause and resume
+
+Google remains the configured provider; no backup-provider key is required.
+Daily quota errors persist a wait until the next midnight in America/Los_Angeles
+(with a one-minute margin). Short-window limits honor the provider retry hint.
+The wait is saved inside the private weekly checkpoint, alongside successful
+model responses and completed posts, so a new runner does not forget it.
+
+The Wednesday–Sunday generation window checks hourly. While all candidate
+models are waiting, the batch reports `paused`, preserves its checkpoint, and
+does not open a partial review PR. After the wait expires, it tries Google
+again and resumes unfinished work. A review PR requires all ten complete posts.
+Content, evidence and rendered-media quality checks remain mandatory.
+
+This handles renewable API quotas, not account funding: depleted billing credits
+or disabled billing still require replenishment in the provider account. Service
+outages and content-validation errors remain visible failures, with saved work
+available to the next scheduled attempt. Hourly runs depend on GitHub Actions
+schedule delivery and available runner minutes; they are not exact timers.

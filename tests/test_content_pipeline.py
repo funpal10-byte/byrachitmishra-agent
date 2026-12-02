@@ -210,6 +210,13 @@ class ContentPipelineTests(unittest.TestCase):
             self.assertIn('do not establish', prompt)
 
     def test_partial_batch_recovers_only_failed_slot_then_skips_complete_week(self):
+        self._exercise_batch_resume(RuntimeError('simulated transient provider failure'), 1)
+
+    def test_quota_pause_resumes_to_ten_posts_without_rewriting_completed_slots(self):
+        from agent.llm import QuotaDeferred
+        self._exercise_batch_resume(QuotaDeferred('simulated quota reset wait'), 0)
+
+    def _exercise_batch_resume(self, failure, first_status):
         brand = config.load_brand()
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
@@ -221,7 +228,7 @@ class ContentPipelineTests(unittest.TestCase):
                 p.update(title=f'post {len(calls)}', format=args[3], pillar=args[2].id)
                 calls.append(len(kwargs['editorial_history']))
                 if len(calls) == 3:
-                    raise RuntimeError('simulated transient provider failure')
+                    raise failure
                 p['source_url'] = kwargs['source_article']['link']
                 return p
             def pictures(post, brand, target, **kwargs):
@@ -244,7 +251,9 @@ class ContentPipelineTests(unittest.TestCase):
                  patch.object(run_batch, 'validate', return_value=[]), \
                  patch.object(run_batch, 'check_voice', return_value=[]), \
                  patch.dict('os.environ', {'BATCH_WEEK_START': '2026-11-23'}):
-                self.assertEqual(run_batch.main(), 1)
+                self.assertEqual(run_batch.main(), first_status)
+                if first_status == 0:
+                    self.assertEqual(len(list(queue.rglob('post.json'))), 2)
                 self.assertEqual(run_batch.main(), 0)
                 self.assertEqual(run_batch.main(), 0)
             self.assertEqual(calls, [0,1,2,2,3,4,5,6,7,8,9])

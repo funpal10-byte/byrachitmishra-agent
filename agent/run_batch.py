@@ -15,6 +15,18 @@ from pathlib import Path
 
 from . import blog_pool, config, editorial, experiments, generate, render, sources, video
 from .schema import check_voice, validate
+from .llm import QuotaDeferred
+
+
+def pause_for_quota(exc) -> int:
+    print(f'[paused] {exc} Completed posts and successful responses are saved.', flush=True)
+    if out := os.getenv('GITHUB_OUTPUT'):
+        with open(out, 'a', encoding='utf-8') as fh:
+            fh.write('paused=true\n')
+    if report := os.getenv('GITHUB_STEP_SUMMARY'):
+        with open(report, 'a', encoding='utf-8') as fh:
+            fh.write(f'Batch paused: {exc}\n\nNo partial approval PR was opened. The hourly scheduled run resumes saved work.\n')
+    return 0
 
 DAY_INDEX = {"mon": 0, "tue": 1, "wed": 2, "thu": 3, "fri": 4, "sat": 5, "sun": 6}
 
@@ -209,6 +221,8 @@ def main() -> int:
         from .content_strategy import decision_plan
         decisions = decision_plan(batch_dir, plan, memory)
         print(f"[blog] {len(plan)} distinct full blog articles planned; retries reuse SOURCE_PLAN.json")
+    except QuotaDeferred as exc:
+        return pause_for_quota(exc)
     except Exception as exc:
         print(f"[blog] Cannot build a source-backed week: {exc}", file=sys.stderr)
         return 1
@@ -254,6 +268,8 @@ def main() -> int:
         except Exception as exc:
             if isinstance(exc, ValueError):
                 repair_path.write_text(str(exc), encoding='utf-8')
+            if isinstance(exc, QuotaDeferred):
+                return pause_for_quota(exc)
             failures.append(f"{pillar.name}: {type(exc).__name__}: {exc}")
             print(f"[write] FAILED for {pillar.name}: {type(exc).__name__}: {exc}", file=sys.stderr)
             continue
@@ -321,6 +337,8 @@ def main() -> int:
             from .media_review import review_media
             post['media_review'] = review_media(post, folder)
         except Exception as exc:
+            if isinstance(exc, QuotaDeferred):
+                return pause_for_quota(exc)
             failures.append(f'{folder.name}: rendered-media review failed: {exc}')
             from .llm import LLMError
             if not isinstance(exc, LLMError):

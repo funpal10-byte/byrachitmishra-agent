@@ -19,11 +19,15 @@ import json
 import hashlib
 from pathlib import Path
 
-from . import config
+from . import config, quota_state
 
 
 class LLMError(RuntimeError):
     pass
+
+
+class QuotaDeferred(LLMError):
+    """A saved wait, not a bad draft. The next scheduled run resumes it."""
 
 
 # --------------------------------------------------------------------------
@@ -217,6 +221,10 @@ def _gemini_generate(
     problems: list[str] = []
 
     candidates = list(_gemini_candidates(client))
+    saved_waits = quota_state.read()
+    for model, until in saved_waits.items():
+        _cooldown_until[model] = max(_cooldown_until.get(model, 0),
+                                    time.monotonic() + until - time.time())
     working = _working_variant.get(bool(web_search))
     if working and working[0] in candidates:
         candidates.remove(working[0])
@@ -262,7 +270,10 @@ def _gemini_generate(
                         # Out of quota on this model — a different config
                         # won't help, so move on to the next model.
                         quota_hit = True
-                        _cooldown_until[model] = time.monotonic() + (86400 if hard else 900)
+                        until = quota_state.reset_at(time.time()) if hard else time.time() + delay
+                        saved_waits[model] = until
+                        quota_state.save(saved_waits)
+                        _cooldown_until[model] = time.monotonic() + until - time.time()
                     elif code in (403, 404, 500, 502, 503, 504) or code is None:
                         # A new output format cannot fix an outage or timeout.
                         quota_hit = True
@@ -276,6 +287,10 @@ def _gemini_generate(
                 print(f"[llm] {model}: unavailable; cooling down and trying next model")
                 break
 
+    if candidates and all(saved_waits.get(m, 0) > time.time() for m in candidates):
+        from datetime import datetime, timezone
+        resume = datetime.fromtimestamp(min(saved_waits[m] for m in candidates), timezone.utc)
+        raise QuotaDeferred(f'Google quota unavailable. Saved work will resume after {resume.isoformat()}.')
     raise LLMError("every Gemini attempt failed:\n  " + "\n  ".join(problems))
 
 
