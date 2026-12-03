@@ -12,7 +12,7 @@
   ],
   "hook_reason": "Connects a concrete reader situation to the complete visible working tool, without an unsupported outcome promise.",
   "content_version": 4,
-  "status": "draft",
+  "status": "approved",
   "scheduled_for": "2026-12-14T08:30:00+05:30",
   "caption": "Late shipment. Another guessed ETA?\n\nDelivery delay communication needs two commitments: the next message and the next delivery. Own the first without inventing the second.\n\nAdapt this template: “We confirmed [change]. It affects [customer plan]. We are still checking [uncertainty]. [Owner] will update you by [time and time zone], even if the investigation continues. Does [customer constraint] change what you need?”\n\nReplace every field with verified information. Offer alternatives only after the responsible team confirms they are available. Save this for the next uncertain shipment.\n\nRead the source: https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/",
   "alt_text": "Separate the delivery date from the next update; a visual working guide.",

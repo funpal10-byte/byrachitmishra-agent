@@ -12,7 +12,7 @@
   ],
   "hook_reason": "Connects a concrete reader situation to the complete visible working tool, without an unsupported outcome promise.",
   "content_version": 4,
-  "status": "draft",
+  "status": "approved",
   "scheduled_for": "2026-12-15T19:00:00+05:30",
   "caption": "Nobody uses it. Why renew it?\n\nA martech stack audit should name the decision behind each renewal. Feature lists cannot tell you whether that decision still exists.\n\nUse one row: tool | decision supported | named users in the last 90 days | overlapping tool | business dependency | owner | migration action.\n\nThe blog proposes that failing two diagnostic checks makes a tool a cut candidate. That is a review rule, not permission to switch off a live dependency. If a stakeholder needs its dashboard, agree the replacement view and access before retiring the application.\n\nTry the row on your next renewal.\n\nRead the source: https://www.rachitmishra.in/2026/09/20/martech-stack-audit/",
   "alt_text": "Audit the decision behind a software renewal; a visual working guide.",
