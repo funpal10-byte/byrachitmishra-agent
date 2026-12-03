@@ -2,6 +2,7 @@
 import datetime as dt
 import hashlib
 import json
+import copy
 from collections import Counter
 from . import blog_pool, content_strategy, daily_research
 from .wordpress import canonical_url
@@ -23,6 +24,16 @@ class DailyDraft:
         self.path = folder/'DAILY_GENERATION.json'
         self.state = read(self.path, {'version':1, 'days':{},
             'legacy': (folder/'SOURCE_PLAN.json').exists()})
+        schedule = copy.deepcopy(brand.raw['schedule'])
+        if 'schedule' not in self.state:
+            if (folder/'SOURCE_PLAN.json').exists():
+                # Migrate checkpoints created before schedule snapshots existed.
+                for slot in schedule.get('optional_slots', []):
+                    slot.pop('time_candidates', None)
+                    slot['format'] = 'carousel'
+            self.state['schedule'] = schedule
+        self.brand = copy.deepcopy(brand)
+        self.brand.raw['schedule'] = copy.deepcopy(self.state['schedule'])
         self.day = self.state['days'].setdefault(today.isoformat(), {'attempts':0})
         self.limit = 3 if today.weekday() == 6 else 2
         self.plan = read(folder/'SOURCE_PLAN.json', {})

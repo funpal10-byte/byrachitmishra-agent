@@ -146,4 +146,4 @@ class DailyGenerationTests(unittest.TestCase):
                 posts = [json.loads(p.read_text()) for p in queue.rglob('post.json')]
                 self.assertEqual(len({p['source_url'] for p in posts}), 15)
                 self.assertEqual(sum(p['source'] == 'blog' for p in posts), 5)
-                self.assertEqual(music_indices, [0,1,2,3,4])
+                self.assertEqual(music_indices, [0,1,2,3,4,5,6])

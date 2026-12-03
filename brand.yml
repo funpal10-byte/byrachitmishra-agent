@@ -277,8 +277,8 @@ voice:
       the cost of a decision is not.
 
 # ---------------------------------------------------------------------------
-#  Schedule. Reel-heavy while the account is small — carousels reach almost
-#  no non-followers. Times are Asia/Kolkata.
+#  Schedule. Test discovery Reels alongside useful, saveable carousels.
+#  Times are Asia/Kolkata; these are hypotheses, not algorithm guarantees.
 # ---------------------------------------------------------------------------
 schedule:
   timezone: Asia/Kolkata
@@ -297,11 +297,11 @@ schedule:
   weekly_max: 15
   # Activated only for additional verified research, never filled with weak news.
   optional_slots:
-    - { day: tue, time: "08:30", pillar: b2b_brand, format: carousel }
-    - { day: thu, time: "08:30", pillar: ai_in_practice, format: carousel }
-    - { day: sat, time: "19:00", pillar: reputation, format: carousel }
-    - { day: sun, time: "19:00", pillar: inside_the_org, format: carousel }
-    - { day: wed, time: "13:00", pillar: ai_marketing, format: carousel }
+    - { day: tue, time: "08:30", time_candidates: ["08:30", "09:30"], pillar: b2b_brand, format: carousel }
+    - { day: thu, time: "08:30", time_candidates: ["08:30", "09:30"], pillar: ai_in_practice, format: carousel }
+    - { day: sat, time: "19:00", time_candidates: ["19:00", "20:00"], pillar: reputation, format: reel }
+    - { day: sun, time: "19:00", time_candidates: ["19:00", "20:00"], pillar: inside_the_org, format: reel }
+    - { day: wed, time: "13:00", time_candidates: ["13:00", "14:00"], pillar: ai_marketing, format: carousel }
 
 # ---------------------------------------------------------------------------
 #  Visual system. Unchanged — the palette and logo already work.

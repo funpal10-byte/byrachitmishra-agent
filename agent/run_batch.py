@@ -235,6 +235,8 @@ def main() -> int:
         if os.getenv('DAILY_GENERATION', '').lower() == 'true' or (batch_dir/'DAILY_GENERATION.json').exists():
             from .daily_generation import DailyDraft
             daily = DailyDraft(batch_dir, brand, today)
+            brand = daily.brand
+            automated_slots = [s for s in brand.slots if pillars.get(s['pillar']) and pillars[s['pillar']].automate]
             plan, decisions = daily.prepare(memory)
         else:
             plan = blog_pool.week_plan(batch_dir, automated_slots, pillars, memory)

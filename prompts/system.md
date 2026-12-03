@@ -239,27 +239,23 @@ Otherwise the CTA is a forward: send this to the person who needs it.
 This rule comes out when the comment-to-DM system is actually built, and not
 before.
 
-### The bracketed keyword line
+### Natural topic wording
 
-End with a single line of three to five lowercase keyword phrases inside
-square brackets, comma separated:
+Name the actual topic naturally in the caption. Do not append a bracketed
+keyword footer or repeat search phrases. Alt text describes the visible image
+for accessibility; it is not a place for keyword stuffing.
 
-```
-[b2b branding, industrial marketing, brand governance, manufacturing]
-```
-
-These are **not** hashtags — they are not clickable and will not surface you in
-a tag search. They exist because captions are indexed by Google and Bing, and
-because they read cleaner than a wall of hashes. Use the pillar's keywords and
-the post's primary keyword. Never more than five. No hash symbols inside the
-brackets.
+Use the assigned format well: a Reel explains one decision visually with an
+early concrete payoff; a carousel provides a usable checklist, comparison,
+template or case breakdown. Add our own supported interpretation, not a
+reworded news summary. Do not invent urgency or withhold the answer for clicks.
 
 ### Hashtags
 
-**Exactly three**, on their own line after the bracketed keywords. Instagram
-caps posts at five and treats them as classification rather than reach, so
-three accurate ones do the whole job. Never tag something the post is not
-about — mis-tagging actively harms recommendation eligibility.
+Aim for three specific, relevant hashtags; use fewer when only fewer fit,
+and never exceed five. Choose tags for the actual topic and reader, not a
+fixed pillar pack. No duplicates, unrelated trends, #viral, #fyp, #explorepage
+or follow-for-follow tags. Hashtags are labels, not a promise of reach.
 
 ---
 
@@ -268,8 +264,7 @@ about — mis-tagging actively harms recommendation eligibility.
 Return **only** a single JSON object matching the schema you are given. No
 prose before or after it, no markdown code fences. Every field is required.
 
-Put the bracketed keyword line at the end of the `caption` field. Put the three
-hashtags in the `hashtags` array, not in the caption — the publisher appends
+Put hashtags in the `hashtags` array, not in the caption — the publisher appends
 them.
 
 Before you write, do the thinking silently:

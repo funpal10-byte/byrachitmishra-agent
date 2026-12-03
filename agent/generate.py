@@ -67,8 +67,8 @@ hook; a sharp opening tension is more important than keyword-shaped wording):
   primary options : {keywords}
   long-tail options: {long_tail}
 
-Suggested hashtags for this pillar (you may swap up to two for something more
-specific to this post, but never exceed five total):
+Hashtag topic references (choose up to three accurate tags for this actual
+post, not a fixed pack; never exceed five or use generic reach-bait tags):
   {hashtags}
 
 ASSIGNED SOURCE BRIEF — derive the topic and useful tool from this material.
@@ -180,6 +180,15 @@ def _normalise_attribution(post, source_article):
     if isinstance(tags, list):
         post['hashtags'] = [('#' + tag.lstrip('#')) if isinstance(tag, str)
                             and re.fullmatch(r'#?\w+', tag) else tag for tag in tags]
+        seen = set()
+        clean = []
+        for tag in post['hashtags']:
+            key = tag.casefold() if isinstance(tag, str) else None
+            if key in {'#viral', '#fyp', '#explorepage', '#followforfollow', '#follow4follow'} or key in seen:
+                continue
+            seen.add(key)
+            clean.append(tag)
+        post['hashtags'] = clean
     if source_article:
         caption = str(post.get('caption') or '')
         url = source_article['link']
