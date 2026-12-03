@@ -1,13 +1,13 @@
 # Metrics
 
-_Fetched 2026-12-02T01:40:13+00:00_
+_Fetched 2026-12-03T06:37:43+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **535**
-- Mean reach per post: **10.7**
+- Total reach: **527**
+- Mean reach per post: **10.5**
 - Best single post: **26**
-- Total saves: **2**  ·  sends: **1**
+- Total saves: **1**  ·  sends: **1**
 
 > **Read this before drawing conclusions.** At this volume and
 > reach, the gap between the best and worst post here is noise,
@@ -19,9 +19,9 @@ _Fetched 2026-12-02T01:40:13+00:00_
 
 - **1 sends · 0 saves · 10 reach** — Prompts make you faster at being wrong.
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 1 saves · 9 reach** — Reputation is priced in before they call you.
-- **0 sends · 0 saves · 5 reach** — Your attribution model is starving your brand.
-- **0 sends · 0 saves · 6 reach** — Your launch is ready. Is support?
+- **0 sends · 0 saves · 4 reach** — Silence is read as the worst case.
+- **0 sends · 0 saves · 6 reach** — Awareness scores don't touch purchase moments.
+- **0 sends · 0 saves · 6 reach** — Your attribution model is starving your brand.
 
 ## Widest reach
 
@@ -35,10 +35,12 @@ _Fetched 2026-12-02T01:40:13+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-11-30 | FEED | 5 | 0 | 0 | None | Your attribution model is starving your brand. |
+| 2026-12-02 | REELS | 4 | 0 | 0 | 2402 | Silence is read as the worst case. |
+| 2026-12-02 | REELS | 6 | 0 | 0 | 1968 | Awareness scores don't touch purchase moments. |
+| 2026-11-30 | FEED | 6 | 0 | 0 | None | Your attribution model is starving your brand. |
 | 2026-11-30 | REELS | 6 | 0 | 0 | 1834 | Your launch is ready. Is support? |
 | 2026-11-29 | FEED | 6 | 0 | 0 | None | Two logos. Which name does the buyer trust? |
-| 2026-11-28 | FEED | 6 | 0 | 0 | None | Who publishes when the approver is asleep? |
+| 2026-11-28 | FEED | 7 | 0 | 0 | None | Who publishes when the approver is asleep? |
 | 2026-11-27 | FEED | 8 | 0 | 0 | None | What would make you stop this campaign? |
 | 2026-11-27 | REELS | 9 | 0 | 0 | 2034 | Your journey map forgot the sceptic. |
 | 2026-11-26 | REELS | 26 | 0 | 0 | 1699 | Is a 3-point brand lift just noise? |
@@ -83,8 +85,6 @@ _Fetched 2026-12-02T01:40:13+00:00_
 | 2026-10-13 | REELS | 7 | 0 | 0 | 4102 | AI search ignores your marketing blog. |
 | 2026-10-12 | FEED | 6 | 0 | 0 | None | Your brand is changing at every manager's desk. |
 | 2026-10-12 | REELS | 9 | 0 | 0 | 6370 | Spec sheets do not command a premium. |
-| 2026-10-09 | REELS | 11 | 0 | 0 | 2465 | AI search does not read your marketing copy. |
-| 2026-10-08 | REELS | 9 | 1 | 0 | 3005 | Reputation is priced in before they call you. |
 
 # Timing experiments
 
