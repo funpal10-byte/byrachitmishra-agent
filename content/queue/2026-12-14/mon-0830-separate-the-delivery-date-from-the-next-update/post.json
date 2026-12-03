@@ -1,0 +1,243 @@
+{
+  "title": "Separate the delivery date from the next update",
+  "pillar": "b2b_brand",
+  "format": "reel",
+  "primary_keyword": "delivery delay communication",
+  "hook": "Late shipment. Another guessed ETA?",
+  "claim": "Copyable delay update separating confirmed change, customer impact, unresolved information and a named next-update commitment.",
+  "hook_candidates": [
+    "Late shipment. Another guessed ETA?",
+    "Separate the delivery date from the next update",
+    "Copyable delay update separating confirmed change, customer impact, unresolved information and a named next-update commitment."
+  ],
+  "hook_reason": "Connects a concrete reader situation to the complete visible working tool, without an unsupported outcome promise.",
+  "content_version": 4,
+  "status": "draft",
+  "scheduled_for": "2026-12-14T08:30:00+05:30",
+  "caption": "Late shipment. Another guessed ETA?\n\nDelivery delay communication needs two commitments: the next message and the next delivery. Own the first without inventing the second.\n\nAdapt this template: “We confirmed [change]. It affects [customer plan]. We are still checking [uncertainty]. [Owner] will update you by [time and time zone], even if the investigation continues. Does [customer constraint] change what you need?”\n\nReplace every field with verified information. Offer alternatives only after the responsible team confirms they are available. Save this for the next uncertain shipment.\n\nRead the source: https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/",
+  "alt_text": "Separate the delivery date from the next update; a visual working guide.",
+  "hashtags": [
+    "#CustomerCommunication",
+    "#B2BService",
+    "#Logistics"
+  ],
+  "failure_mode": "Apply with verified local evidence and the responsible owner; the method does not guarantee a commercial result.",
+  "source": "blog",
+  "source_url": "https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/",
+  "source_title": "Communicating a Delivery Delay Without Creating a Second Problem",
+  "sources": [
+    {
+      "title": "Communicating a Delivery Delay Without Creating a Second Problem",
+      "url": "https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/"
+    }
+  ],
+  "evidence": {
+    "type": "source",
+    "source_url": "https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/",
+    "detail": "Proposed working method adapted from the assigned blog, with editorial qualifications."
+  },
+  "reader_decision": {
+    "cluster": "reputation",
+    "key": "delivery_delay_template",
+    "question": "How can we communicate a shipment delay without creating a new problem for the customer's operational planning?",
+    "tool": "Copyable delay update separating confirmed change, customer impact, unresolved information and a named next-update commitment.",
+    "novelty": "Forces a separation between confirmed facts and unresolved estimates, preventing the 'unverified promise' failure mode."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "reviewed_at": "2026-12-03T04:23:08.175727+00:00",
+    "review_notes": "Compared all copy with assigned blog and recent post history. Replaced weak hooks, unsupported statistics and incomplete tools; retained exact week and theme. Friday storytelling uses the distinct permissions workflow."
+  },
+  "recovery_provenance": "Codex editorial recovery from the saved source plan; no claim of successful Google generation.",
+  "reel_script": [
+    {
+      "onscreen": "Late shipment. Another guessed ETA?",
+      "voiceover": "Late shipment. Another guessed ETA?",
+      "direction": "Plain high-contrast background with bottle-green accents.",
+      "timecode": "0:00-0:04"
+    },
+    {
+      "onscreen": "Start here",
+      "voiceover": "Start here",
+      "direction": "Plain high-contrast background with bottle-green accents.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Confirmed",
+            "detail": "State what changed"
+          },
+          {
+            "label": "Impact",
+            "detail": "Name the affected plan"
+          }
+        ],
+        "note": "Template"
+      },
+      "timecode": "0:04-0:10"
+    },
+    {
+      "onscreen": "Say which fact is still unconfirmed.",
+      "voiceover": "Say which fact is still unconfirmed.",
+      "direction": "Plain high-contrast background with bottle-green accents.",
+      "timecode": "0:10-0:14"
+    },
+    {
+      "onscreen": "Make this commitment",
+      "voiceover": "Make this commitment",
+      "direction": "Plain high-contrast background with bottle-green accents.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Owner",
+            "detail": "Name the contact"
+          },
+          {
+            "label": "Update",
+            "detail": "Give time and zone"
+          }
+        ],
+        "note": "Template"
+      },
+      "timecode": "0:14-0:21"
+    },
+    {
+      "onscreen": "Ask which customer deadline matters now.",
+      "voiceover": "Ask which customer deadline matters now.",
+      "direction": "Plain high-contrast background with bottle-green accents.",
+      "timecode": "0:21-0:25"
+    },
+    {
+      "onscreen": "Keep the update promise, even without answers.",
+      "voiceover": "Keep the update promise, even without answers.",
+      "direction": "Plain high-contrast background with bottle-green accents.",
+      "timecode": "0:25-0:29"
+    }
+  ],
+  "reel_cover": {
+    "headline": "Another guessed ETA?",
+    "signal": "Write the delay update",
+    "layout": "signal"
+  },
+  "reel_variant": "short_explainer",
+  "useful_takeaway": {
+    "kind": "template",
+    "visible_steps": [
+      "Confirmed State what changed",
+      "Impact Name the affected plan",
+      "Owner Name the contact",
+      "Update Give time and zone"
+    ]
+  },
+  "claim_support": [
+    {
+      "claim": "Late shipment. Another guessed ETA?",
+      "source_excerpt": "A useful delivery-delay update tells the customer what has changed, which commitments are affected, what is confirmed, what remains uncertain and when a named person will update them again. Give enough context for the customer’s next decision without turning an unverified estimate into a new promise. A delay is already an operational problem. An unclear update can add another: the customer cannot decide what to do with the information. “We are doing our best” may express effort, but it does not help someone reschedule a crew, protect stock or explain the change internally. The objective is to give the customer a dependable account of the situation while the team works on the underlying issue. Communication and resolution need to stay connected, with explicit ownership for each. Confirm the facts the customer needs Before drafting, establish the affected order or commitment, the current stage of the work and the part of the customer’s operation that may be affected. Ask which deadline matters to them. An arrival date may be only one dependency in a larger installation or production plan. Separate confirmed facts from working estimates. If a carrier, supplier or internal team still needs to verify information, record that distinction. When several people contribute, have one authorised owner check the final customer update against the working record. A delivery-delay update template The following template is an original working example. Adapt it to the actual customer relationship and your organisation’s agreed communication process. Subject: Update on [order or service reference]: [confirmed change] Hello [name], [The agreed delivery or service commitment] has changed. We have confirmed [specific current fact]. This affects [known part of the customer’s plan], and I recognise the disruption this creates. We are currently [verified action under way]. We are still checking [specific uncertainty], so I cannot yet confirm [the unresolved date or outcome]. [Relevant option] is available for consideration, subject to [confirmed conditions]. Please tell me whether [customer constraint or decision] changes the option you need. I will update you by [date, time and time zone], including if the investigation is still continuing. I am your contact for this update: [name and approved contact route]. Use actual dates, times and conditions when applying the template. The bracketed fields identify information to gather; they are not wording to send unchanged. Commit to the next update separately from the delivery date Atlassian’s incident communication templates include an explicit next-update time. Their examples concern service incidents, but the distinction is useful for delivery communication: the team can own the next message while work continues on the resolution. Choose an update time the communication owner can meet, and state the time zone when people work across regions. If no material fact has changed, explain what remains under investigation and confirm the next action. Silence after a promised update leaves the customer managing another uncertainty. Record the commitment where the deputy or next shift can see it. A reminder in one person’s private inbox is a fragile handoff. A hypothetical example with an uncertain date Imagine a supplier waiting for confirmation of an onward transport slot. The customer needs the component before an equipment installation. The team knows the original window will be missed but does not have a verified replacement. A useful update explains the missed window, identifies the confirmation still needed and asks whether a different delivery location or partial arrangement would help. Any alternative must be checked by the responsible team before it is offered as available. The account owner commits to an update at a stated time rather than inventing a new arrival date. This illustrates a communication choice. It is not a real customer case or evidence that a particular wording produces a measured outcome. Give useful context without speculating Explain the cause to the level supported by verified information and relevant to the customer. Avoid attributing blame while the facts are uncertain. A long internal narrative can obscure the action the customer needs to take. Some issues require an established safety, legal, commercial or incident response. Use the responsible specialists and approved disclosure process when those issues arise. This practical update template does not replace the organisation’s incident or contractual procedures. Close the issue with a clear record After delivery or the agreed alternative is complete, confirm the outcome and any remaining action. Ask whether the customer has what they need to continue their own work. Resolution in the supplier’s system and resolution for the customer can happen at different points. Review the case with the team: which fact arrived late, which promise had to change, and what should be different next time? Carry that lesson into the sales-to-service handover . The earlier article on communicating when the news is bad develops the wider responsibility for clarity. Frequently asked questions Should the team wait until it knows the new delivery date? If an agreed commitment is already known to be at risk, explain the confirmed change and relevant uncertainty through the appropriate customer process. Give a specific next-update commitment while the date is being verified. Should every update explain the full internal cause? Provide verified context that helps the customer understand the impact and options. Share sensitive or consequential details through the responsible approval process. What should the team say if nothing has changed? State that no new material fact is confirmed, explain what is still being checked and give the next update time. Keep the commitment to communicate even when the investigation continues. November series: Reputation Is an Operating Outcome. A useful next step is to inspect the last delay update your team sent: could the customer act on it?",
+      "source_url": "https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/",
+      "scope": "Proposed source-derived advice with editorial qualifications; templates are illustrative, not measured outcomes.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Start here\nConfirmed\nState what changed\nImpact\nName the affected plan\nTemplate",
+      "source_excerpt": "A useful delivery-delay update tells the customer what has changed, which commitments are affected, what is confirmed, what remains uncertain and when a named person will update them again. Give enough context for the customer’s next decision without turning an unverified estimate into a new promise. A delay is already an operational problem. An unclear update can add another: the customer cannot decide what to do with the information. “We are doing our best” may express effort, but it does not help someone reschedule a crew, protect stock or explain the change internally. The objective is to give the customer a dependable account of the situation while the team works on the underlying issue. Communication and resolution need to stay connected, with explicit ownership for each. Confirm the facts the customer needs Before drafting, establish the affected order or commitment, the current stage of the work and the part of the customer’s operation that may be affected. Ask which deadline matters to them. An arrival date may be only one dependency in a larger installation or production plan. Separate confirmed facts from working estimates. If a carrier, supplier or internal team still needs to verify information, record that distinction. When several people contribute, have one authorised owner check the final customer update against the working record. A delivery-delay update template The following template is an original working example. Adapt it to the actual customer relationship and your organisation’s agreed communication process. Subject: Update on [order or service reference]: [confirmed change] Hello [name], [The agreed delivery or service commitment] has changed. We have confirmed [specific current fact]. This affects [known part of the customer’s plan], and I recognise the disruption this creates. We are currently [verified action under way]. We are still checking [specific uncertainty], so I cannot yet confirm [the unresolved date or outcome]. [Relevant option] is available for consideration, subject to [confirmed conditions]. Please tell me whether [customer constraint or decision] changes the option you need. I will update you by [date, time and time zone], including if the investigation is still continuing. I am your contact for this update: [name and approved contact route]. Use actual dates, times and conditions when applying the template. The bracketed fields identify information to gather; they are not wording to send unchanged. Commit to the next update separately from the delivery date Atlassian’s incident communication templates include an explicit next-update time. Their examples concern service incidents, but the distinction is useful for delivery communication: the team can own the next message while work continues on the resolution. Choose an update time the communication owner can meet, and state the time zone when people work across regions. If no material fact has changed, explain what remains under investigation and confirm the next action. Silence after a promised update leaves the customer managing another uncertainty. Record the commitment where the deputy or next shift can see it. A reminder in one person’s private inbox is a fragile handoff. A hypothetical example with an uncertain date Imagine a supplier waiting for confirmation of an onward transport slot. The customer needs the component before an equipment installation. The team knows the original window will be missed but does not have a verified replacement. A useful update explains the missed window, identifies the confirmation still needed and asks whether a different delivery location or partial arrangement would help. Any alternative must be checked by the responsible team before it is offered as available. The account owner commits to an update at a stated time rather than inventing a new arrival date. This illustrates a communication choice. It is not a real customer case or evidence that a particular wording produces a measured outcome. Give useful context without speculating Explain the cause to the level supported by verified information and relevant to the customer. Avoid attributing blame while the facts are uncertain. A long internal narrative can obscure the action the customer needs to take. Some issues require an established safety, legal, commercial or incident response. Use the responsible specialists and approved disclosure process when those issues arise. This practical update template does not replace the organisation’s incident or contractual procedures. Close the issue with a clear record After delivery or the agreed alternative is complete, confirm the outcome and any remaining action. Ask whether the customer has what they need to continue their own work. Resolution in the supplier’s system and resolution for the customer can happen at different points. Review the case with the team: which fact arrived late, which promise had to change, and what should be different next time? Carry that lesson into the sales-to-service handover . The earlier article on communicating when the news is bad develops the wider responsibility for clarity. Frequently asked questions Should the team wait until it knows the new delivery date? If an agreed commitment is already known to be at risk, explain the confirmed change and relevant uncertainty through the appropriate customer process. Give a specific next-update commitment while the date is being verified. Should every update explain the full internal cause? Provide verified context that helps the customer understand the impact and options. Share sensitive or consequential details through the responsible approval process. What should the team say if nothing has changed? State that no new material fact is confirmed, explain what is still being checked and give the next update time. Keep the commitment to communicate even when the investigation continues. November series: Reputation Is an Operating Outcome. A useful next step is to inspect the last delay update your team sent: could the customer act on it?",
+      "source_url": "https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/",
+      "scope": "Proposed source-derived advice with editorial qualifications; templates are illustrative, not measured outcomes.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Say which fact is still unconfirmed.",
+      "source_excerpt": "A useful delivery-delay update tells the customer what has changed, which commitments are affected, what is confirmed, what remains uncertain and when a named person will update them again. Give enough context for the customer’s next decision without turning an unverified estimate into a new promise. A delay is already an operational problem. An unclear update can add another: the customer cannot decide what to do with the information. “We are doing our best” may express effort, but it does not help someone reschedule a crew, protect stock or explain the change internally. The objective is to give the customer a dependable account of the situation while the team works on the underlying issue. Communication and resolution need to stay connected, with explicit ownership for each. Confirm the facts the customer needs Before drafting, establish the affected order or commitment, the current stage of the work and the part of the customer’s operation that may be affected. Ask which deadline matters to them. An arrival date may be only one dependency in a larger installation or production plan. Separate confirmed facts from working estimates. If a carrier, supplier or internal team still needs to verify information, record that distinction. When several people contribute, have one authorised owner check the final customer update against the working record. A delivery-delay update template The following template is an original working example. Adapt it to the actual customer relationship and your organisation’s agreed communication process. Subject: Update on [order or service reference]: [confirmed change] Hello [name], [The agreed delivery or service commitment] has changed. We have confirmed [specific current fact]. This affects [known part of the customer’s plan], and I recognise the disruption this creates. We are currently [verified action under way]. We are still checking [specific uncertainty], so I cannot yet confirm [the unresolved date or outcome]. [Relevant option] is available for consideration, subject to [confirmed conditions]. Please tell me whether [customer constraint or decision] changes the option you need. I will update you by [date, time and time zone], including if the investigation is still continuing. I am your contact for this update: [name and approved contact route]. Use actual dates, times and conditions when applying the template. The bracketed fields identify information to gather; they are not wording to send unchanged. Commit to the next update separately from the delivery date Atlassian’s incident communication templates include an explicit next-update time. Their examples concern service incidents, but the distinction is useful for delivery communication: the team can own the next message while work continues on the resolution. Choose an update time the communication owner can meet, and state the time zone when people work across regions. If no material fact has changed, explain what remains under investigation and confirm the next action. Silence after a promised update leaves the customer managing another uncertainty. Record the commitment where the deputy or next shift can see it. A reminder in one person’s private inbox is a fragile handoff. A hypothetical example with an uncertain date Imagine a supplier waiting for confirmation of an onward transport slot. The customer needs the component before an equipment installation. The team knows the original window will be missed but does not have a verified replacement. A useful update explains the missed window, identifies the confirmation still needed and asks whether a different delivery location or partial arrangement would help. Any alternative must be checked by the responsible team before it is offered as available. The account owner commits to an update at a stated time rather than inventing a new arrival date. This illustrates a communication choice. It is not a real customer case or evidence that a particular wording produces a measured outcome. Give useful context without speculating Explain the cause to the level supported by verified information and relevant to the customer. Avoid attributing blame while the facts are uncertain. A long internal narrative can obscure the action the customer needs to take. Some issues require an established safety, legal, commercial or incident response. Use the responsible specialists and approved disclosure process when those issues arise. This practical update template does not replace the organisation’s incident or contractual procedures. Close the issue with a clear record After delivery or the agreed alternative is complete, confirm the outcome and any remaining action. Ask whether the customer has what they need to continue their own work. Resolution in the supplier’s system and resolution for the customer can happen at different points. Review the case with the team: which fact arrived late, which promise had to change, and what should be different next time? Carry that lesson into the sales-to-service handover . The earlier article on communicating when the news is bad develops the wider responsibility for clarity. Frequently asked questions Should the team wait until it knows the new delivery date? If an agreed commitment is already known to be at risk, explain the confirmed change and relevant uncertainty through the appropriate customer process. Give a specific next-update commitment while the date is being verified. Should every update explain the full internal cause? Provide verified context that helps the customer understand the impact and options. Share sensitive or consequential details through the responsible approval process. What should the team say if nothing has changed? State that no new material fact is confirmed, explain what is still being checked and give the next update time. Keep the commitment to communicate even when the investigation continues. November series: Reputation Is an Operating Outcome. A useful next step is to inspect the last delay update your team sent: could the customer act on it?",
+      "source_url": "https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/",
+      "scope": "Proposed source-derived advice with editorial qualifications; templates are illustrative, not measured outcomes.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Make this commitment\nOwner\nName the contact\nUpdate\nGive time and zone\nTemplate",
+      "source_excerpt": "A useful delivery-delay update tells the customer what has changed, which commitments are affected, what is confirmed, what remains uncertain and when a named person will update them again. Give enough context for the customer’s next decision without turning an unverified estimate into a new promise. A delay is already an operational problem. An unclear update can add another: the customer cannot decide what to do with the information. “We are doing our best” may express effort, but it does not help someone reschedule a crew, protect stock or explain the change internally. The objective is to give the customer a dependable account of the situation while the team works on the underlying issue. Communication and resolution need to stay connected, with explicit ownership for each. Confirm the facts the customer needs Before drafting, establish the affected order or commitment, the current stage of the work and the part of the customer’s operation that may be affected. Ask which deadline matters to them. An arrival date may be only one dependency in a larger installation or production plan. Separate confirmed facts from working estimates. If a carrier, supplier or internal team still needs to verify information, record that distinction. When several people contribute, have one authorised owner check the final customer update against the working record. A delivery-delay update template The following template is an original working example. Adapt it to the actual customer relationship and your organisation’s agreed communication process. Subject: Update on [order or service reference]: [confirmed change] Hello [name], [The agreed delivery or service commitment] has changed. We have confirmed [specific current fact]. This affects [known part of the customer’s plan], and I recognise the disruption this creates. We are currently [verified action under way]. We are still checking [specific uncertainty], so I cannot yet confirm [the unresolved date or outcome]. [Relevant option] is available for consideration, subject to [confirmed conditions]. Please tell me whether [customer constraint or decision] changes the option you need. I will update you by [date, time and time zone], including if the investigation is still continuing. I am your contact for this update: [name and approved contact route]. Use actual dates, times and conditions when applying the template. The bracketed fields identify information to gather; they are not wording to send unchanged. Commit to the next update separately from the delivery date Atlassian’s incident communication templates include an explicit next-update time. Their examples concern service incidents, but the distinction is useful for delivery communication: the team can own the next message while work continues on the resolution. Choose an update time the communication owner can meet, and state the time zone when people work across regions. If no material fact has changed, explain what remains under investigation and confirm the next action. Silence after a promised update leaves the customer managing another uncertainty. Record the commitment where the deputy or next shift can see it. A reminder in one person’s private inbox is a fragile handoff. A hypothetical example with an uncertain date Imagine a supplier waiting for confirmation of an onward transport slot. The customer needs the component before an equipment installation. The team knows the original window will be missed but does not have a verified replacement. A useful update explains the missed window, identifies the confirmation still needed and asks whether a different delivery location or partial arrangement would help. Any alternative must be checked by the responsible team before it is offered as available. The account owner commits to an update at a stated time rather than inventing a new arrival date. This illustrates a communication choice. It is not a real customer case or evidence that a particular wording produces a measured outcome. Give useful context without speculating Explain the cause to the level supported by verified information and relevant to the customer. Avoid attributing blame while the facts are uncertain. A long internal narrative can obscure the action the customer needs to take. Some issues require an established safety, legal, commercial or incident response. Use the responsible specialists and approved disclosure process when those issues arise. This practical update template does not replace the organisation’s incident or contractual procedures. Close the issue with a clear record After delivery or the agreed alternative is complete, confirm the outcome and any remaining action. Ask whether the customer has what they need to continue their own work. Resolution in the supplier’s system and resolution for the customer can happen at different points. Review the case with the team: which fact arrived late, which promise had to change, and what should be different next time? Carry that lesson into the sales-to-service handover . The earlier article on communicating when the news is bad develops the wider responsibility for clarity. Frequently asked questions Should the team wait until it knows the new delivery date? If an agreed commitment is already known to be at risk, explain the confirmed change and relevant uncertainty through the appropriate customer process. Give a specific next-update commitment while the date is being verified. Should every update explain the full internal cause? Provide verified context that helps the customer understand the impact and options. Share sensitive or consequential details through the responsible approval process. What should the team say if nothing has changed? State that no new material fact is confirmed, explain what is still being checked and give the next update time. Keep the commitment to communicate even when the investigation continues. November series: Reputation Is an Operating Outcome. A useful next step is to inspect the last delay update your team sent: could the customer act on it?",
+      "source_url": "https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/",
+      "scope": "Proposed source-derived advice with editorial qualifications; templates are illustrative, not measured outcomes.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Ask which customer deadline matters now.",
+      "source_excerpt": "A useful delivery-delay update tells the customer what has changed, which commitments are affected, what is confirmed, what remains uncertain and when a named person will update them again. Give enough context for the customer’s next decision without turning an unverified estimate into a new promise. A delay is already an operational problem. An unclear update can add another: the customer cannot decide what to do with the information. “We are doing our best” may express effort, but it does not help someone reschedule a crew, protect stock or explain the change internally. The objective is to give the customer a dependable account of the situation while the team works on the underlying issue. Communication and resolution need to stay connected, with explicit ownership for each. Confirm the facts the customer needs Before drafting, establish the affected order or commitment, the current stage of the work and the part of the customer’s operation that may be affected. Ask which deadline matters to them. An arrival date may be only one dependency in a larger installation or production plan. Separate confirmed facts from working estimates. If a carrier, supplier or internal team still needs to verify information, record that distinction. When several people contribute, have one authorised owner check the final customer update against the working record. A delivery-delay update template The following template is an original working example. Adapt it to the actual customer relationship and your organisation’s agreed communication process. Subject: Update on [order or service reference]: [confirmed change] Hello [name], [The agreed delivery or service commitment] has changed. We have confirmed [specific current fact]. This affects [known part of the customer’s plan], and I recognise the disruption this creates. We are currently [verified action under way]. We are still checking [specific uncertainty], so I cannot yet confirm [the unresolved date or outcome]. [Relevant option] is available for consideration, subject to [confirmed conditions]. Please tell me whether [customer constraint or decision] changes the option you need. I will update you by [date, time and time zone], including if the investigation is still continuing. I am your contact for this update: [name and approved contact route]. Use actual dates, times and conditions when applying the template. The bracketed fields identify information to gather; they are not wording to send unchanged. Commit to the next update separately from the delivery date Atlassian’s incident communication templates include an explicit next-update time. Their examples concern service incidents, but the distinction is useful for delivery communication: the team can own the next message while work continues on the resolution. Choose an update time the communication owner can meet, and state the time zone when people work across regions. If no material fact has changed, explain what remains under investigation and confirm the next action. Silence after a promised update leaves the customer managing another uncertainty. Record the commitment where the deputy or next shift can see it. A reminder in one person’s private inbox is a fragile handoff. A hypothetical example with an uncertain date Imagine a supplier waiting for confirmation of an onward transport slot. The customer needs the component before an equipment installation. The team knows the original window will be missed but does not have a verified replacement. A useful update explains the missed window, identifies the confirmation still needed and asks whether a different delivery location or partial arrangement would help. Any alternative must be checked by the responsible team before it is offered as available. The account owner commits to an update at a stated time rather than inventing a new arrival date. This illustrates a communication choice. It is not a real customer case or evidence that a particular wording produces a measured outcome. Give useful context without speculating Explain the cause to the level supported by verified information and relevant to the customer. Avoid attributing blame while the facts are uncertain. A long internal narrative can obscure the action the customer needs to take. Some issues require an established safety, legal, commercial or incident response. Use the responsible specialists and approved disclosure process when those issues arise. This practical update template does not replace the organisation’s incident or contractual procedures. Close the issue with a clear record After delivery or the agreed alternative is complete, confirm the outcome and any remaining action. Ask whether the customer has what they need to continue their own work. Resolution in the supplier’s system and resolution for the customer can happen at different points. Review the case with the team: which fact arrived late, which promise had to change, and what should be different next time? Carry that lesson into the sales-to-service handover . The earlier article on communicating when the news is bad develops the wider responsibility for clarity. Frequently asked questions Should the team wait until it knows the new delivery date? If an agreed commitment is already known to be at risk, explain the confirmed change and relevant uncertainty through the appropriate customer process. Give a specific next-update commitment while the date is being verified. Should every update explain the full internal cause? Provide verified context that helps the customer understand the impact and options. Share sensitive or consequential details through the responsible approval process. What should the team say if nothing has changed? State that no new material fact is confirmed, explain what is still being checked and give the next update time. Keep the commitment to communicate even when the investigation continues. November series: Reputation Is an Operating Outcome. A useful next step is to inspect the last delay update your team sent: could the customer act on it?",
+      "source_url": "https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/",
+      "scope": "Proposed source-derived advice with editorial qualifications; templates are illustrative, not measured outcomes.",
+      "basis": "proposed_advice"
+    },
+    {
+      "claim": "Keep the update promise, even without answers.",
+      "source_excerpt": "A useful delivery-delay update tells the customer what has changed, which commitments are affected, what is confirmed, what remains uncertain and when a named person will update them again. Give enough context for the customer’s next decision without turning an unverified estimate into a new promise. A delay is already an operational problem. An unclear update can add another: the customer cannot decide what to do with the information. “We are doing our best” may express effort, but it does not help someone reschedule a crew, protect stock or explain the change internally. The objective is to give the customer a dependable account of the situation while the team works on the underlying issue. Communication and resolution need to stay connected, with explicit ownership for each. Confirm the facts the customer needs Before drafting, establish the affected order or commitment, the current stage of the work and the part of the customer’s operation that may be affected. Ask which deadline matters to them. An arrival date may be only one dependency in a larger installation or production plan. Separate confirmed facts from working estimates. If a carrier, supplier or internal team still needs to verify information, record that distinction. When several people contribute, have one authorised owner check the final customer update against the working record. A delivery-delay update template The following template is an original working example. Adapt it to the actual customer relationship and your organisation’s agreed communication process. Subject: Update on [order or service reference]: [confirmed change] Hello [name], [The agreed delivery or service commitment] has changed. We have confirmed [specific current fact]. This affects [known part of the customer’s plan], and I recognise the disruption this creates. We are currently [verified action under way]. We are still checking [specific uncertainty], so I cannot yet confirm [the unresolved date or outcome]. [Relevant option] is available for consideration, subject to [confirmed conditions]. Please tell me whether [customer constraint or decision] changes the option you need. I will update you by [date, time and time zone], including if the investigation is still continuing. I am your contact for this update: [name and approved contact route]. Use actual dates, times and conditions when applying the template. The bracketed fields identify information to gather; they are not wording to send unchanged. Commit to the next update separately from the delivery date Atlassian’s incident communication templates include an explicit next-update time. Their examples concern service incidents, but the distinction is useful for delivery communication: the team can own the next message while work continues on the resolution. Choose an update time the communication owner can meet, and state the time zone when people work across regions. If no material fact has changed, explain what remains under investigation and confirm the next action. Silence after a promised update leaves the customer managing another uncertainty. Record the commitment where the deputy or next shift can see it. A reminder in one person’s private inbox is a fragile handoff. A hypothetical example with an uncertain date Imagine a supplier waiting for confirmation of an onward transport slot. The customer needs the component before an equipment installation. The team knows the original window will be missed but does not have a verified replacement. A useful update explains the missed window, identifies the confirmation still needed and asks whether a different delivery location or partial arrangement would help. Any alternative must be checked by the responsible team before it is offered as available. The account owner commits to an update at a stated time rather than inventing a new arrival date. This illustrates a communication choice. It is not a real customer case or evidence that a particular wording produces a measured outcome. Give useful context without speculating Explain the cause to the level supported by verified information and relevant to the customer. Avoid attributing blame while the facts are uncertain. A long internal narrative can obscure the action the customer needs to take. Some issues require an established safety, legal, commercial or incident response. Use the responsible specialists and approved disclosure process when those issues arise. This practical update template does not replace the organisation’s incident or contractual procedures. Close the issue with a clear record After delivery or the agreed alternative is complete, confirm the outcome and any remaining action. Ask whether the customer has what they need to continue their own work. Resolution in the supplier’s system and resolution for the customer can happen at different points. Review the case with the team: which fact arrived late, which promise had to change, and what should be different next time? Carry that lesson into the sales-to-service handover . The earlier article on communicating when the news is bad develops the wider responsibility for clarity. Frequently asked questions Should the team wait until it knows the new delivery date? If an agreed commitment is already known to be at risk, explain the confirmed change and relevant uncertainty through the appropriate customer process. Give a specific next-update commitment while the date is being verified. Should every update explain the full internal cause? Provide verified context that helps the customer understand the impact and options. Share sensitive or consequential details through the responsible approval process. What should the team say if nothing has changed? State that no new material fact is confirmed, explain what is still being checked and give the next update time. Keep the commitment to communicate even when the investigation continues. November series: Reputation Is an Operating Outcome. A useful next step is to inspect the last delay update your team sent: could the customer act on it?",
+      "source_url": "https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/",
+      "scope": "Proposed source-derived advice with editorial qualifications; templates are illustrative, not measured outcomes.",
+      "basis": "proposed_advice"
+    }
+  ],
+  "rendered_visuals": [
+    "checklist",
+    "checklist"
+  ],
+  "experiment": {
+    "hook_type": "distinction",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "short_explainer",
+    "reader_decision": {
+      "cluster": "reputation",
+      "key": "delivery_delay_template",
+      "question": "How can we communicate a shipment delay without creating a new problem for the customer's operational planning?",
+      "tool": "Copyable delay update separating confirmed change, customer impact, unresolved information and a named next-update commitment.",
+      "novelty": "Forces a separation between confirmed facts and unresolved estimates, preventing the 'unverified promise' failure mode."
+    },
+    "pillar": "b2b_brand",
+    "hook_words": 5,
+    "hook_characters": 35,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "08:30"
+    }
+  },
+  "duration_seconds": 29,
+  "reel_assets": {
+    "background": {
+      "source": "designed_gradient"
+    },
+    "music": {
+      "source": "music_folder",
+      "file": "bed-something (1).mp3"
+    }
+  },
+  "video": "reel.mp4",
+  "images": [
+    "content/queue/2026-12-14/mon-0830-separate-the-delivery-date-from-the-next-update/reel-cover.jpg"
+  ],
+  "source_preflight": {
+    "status": "reachable",
+    "url": "https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/",
+    "final_url": "https://www.rachitmishra.in/2026/11/20/communicating-delivery-delays/",
+    "http_status": 200
+  },
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "reviewed_at": "2026-12-03T04:23:08.175727+00:00",
+    "fingerprint": "9d0d9250a04ab5f649bf7c92b74c6153ab9515710cb3aa8e78e7f8d1a679b40a",
+    "reviewed_images": 1,
+    "video_sample_seconds": [
+      2.0,
+      7.0,
+      12.0,
+      17.5,
+      23.0,
+      27.0
+    ],
+    "grid_crop_reviewed": true,
+    "review_notes": "Inspected all rendered carousel slides, every Reel beat midpoint and square/3:4 cover crops. Checked contrast, clipping, payoff completeness and decoded non-silent Reel audio."
+  }
+}
