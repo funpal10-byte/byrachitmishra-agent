@@ -1,0 +1,72 @@
+{
+  "mon-08:30": {
+    "cluster": "reputation",
+    "key": "delivery_delay_template",
+    "question": "How can we communicate a shipment delay without creating a new problem for the customer's operational planning?",
+    "tool": "Copyable delay update separating confirmed change, customer impact, unresolved information and a named next-update commitment.",
+    "novelty": "Forces a separation between confirmed facts and unresolved estimates, preventing the 'unverified promise' failure mode."
+  },
+  "tue-19:00": {
+    "cluster": "commercial",
+    "key": "martech_stack_audit",
+    "question": "How do we identify which martech tools to cut without relying solely on feature comparisons?",
+    "tool": "Renewal audit row connecting the supported decision, usage evidence, overlap, business dependency and agreed migration.",
+    "novelty": "Shifts focus from tool features to whether the underlying organizational decision still exists."
+  },
+  "wed-20:00": {
+    "cluster": "leadership",
+    "key": "board_presentation_template",
+    "question": "How do we present marketing spend to a skeptical board without getting stuck in campaign-level detail?",
+    "tool": "Board decision template linking an approval request to its alternative, evidence, underperformance response and checkpoint.",
+    "novelty": "Moves the 'ask' to the first slide and renames brand vs activation spend as a rupee-value allocation, preventing line-item cutting."
+  },
+  "thu-13:00": {
+    "cluster": "customer_experience",
+    "key": "b2b_service_recovery_brief",
+    "question": "How do we manage B2B account failures so they retain the contract rather than just appeasing one unhappy buyer?",
+    "tool": "Stakeholder recovery brief connecting the commercial remedy, process owner, shared record and follow-up evidence.",
+    "novelty": "Replaces single-gesture consumer apologies with a documented sequence designed for multiple buying committee stakeholders."
+  },
+  "sat-10:30": {
+    "cluster": "customer_experience",
+    "key": "internal_comms_fidelity",
+    "question": "How do we ensure brand positioning is consistent at the plant or field level without relying on a failing cascade model?",
+    "tool": "Unprompted message-fidelity interview with verbatim recording, meaning comparison and a targeted briefing repair.",
+    "novelty": "Replaces open-rate tracking with direct verification of whether frontline staff can restate the brand promise accurately."
+  },
+  "mon-19:00": {
+    "cluster": "ai_governance",
+    "key": "ai_prompt_disagreement_test",
+    "question": "How can marketers use AI prompts for real strategic work rather than just generating faster content?",
+    "tool": "Copyable positioning stress-test requiring a buyer objection, disputed wording, missing evidence and human verification.",
+    "novelty": "Optimizes for 'disagreement' and 'objection' instead of output volume, preventing the complacency inherent in standard prompt libraries."
+  },
+  "wed-08:30": {
+    "cluster": "measurement",
+    "key": "attribution_stack_model",
+    "question": "How do we measure marketing performance when multi-touch attribution no longer produces defensible data?",
+    "tool": "Question-to-method map distinguishing allocation modelling, designed incrementality tests and directional search tracking.",
+    "novelty": "Replaces a single, broken attribution model with three distinct layers that use different frequencies and data types."
+  },
+  "fri-08:30": {
+    "cluster": "positioning",
+    "key": "customer_story_permission_brief",
+    "question": "How do we prepare a customer story that can obtain informed publication approval?",
+    "tool": "Customer-story permissions brief specifying contributor, approved facts, attribution, approval route and publication channels.",
+    "novelty": "Adds an early permissions and scope workflow rather than repeating the product-consequence storytelling argument."
+  },
+  "fri-19:00": {
+    "cluster": "ai_governance",
+    "key": "brand_governance_lanes",
+    "question": "How do we scale brand consistency without making the marketing team a bottleneck for routine work?",
+    "tool": "Claim-change routing test that distinguishes approved use, changed context and a new promise, with an exception record.",
+    "novelty": "Automates routine work approvals while establishing a registry for verified claims to prevent drift in complex organizational settings."
+  },
+  "sun-10:30": {
+    "cluster": "positioning",
+    "key": "employer_brand_as_brand_strategy",
+    "question": "How do we solve talent shortages in engineering-led businesses when a careers page rewrite fails?",
+    "tool": "Employer reputation action record connecting recurring review themes to verified evidence, operating ownership and scoped recruitment claims.",
+    "novelty": "Treats employer branding as a downstream operational outcome of the overall corporate reputation, rather than an independent recruitment marketing effort."
+  }
+}
