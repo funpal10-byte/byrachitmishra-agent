@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-03T06:37:43+00:00_
+_Fetched 2026-12-04T07:37:59+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **527**
-- Mean reach per post: **10.5**
+- Total reach: **517**
+- Mean reach per post: **10.3**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **1**
 
@@ -19,15 +19,15 @@ _Fetched 2026-12-03T06:37:43+00:00_
 
 - **1 sends · 0 saves · 10 reach** — Prompts make you faster at being wrong.
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 4 reach** — Silence is read as the worst case.
-- **0 sends · 0 saves · 6 reach** — Awareness scores don't touch purchase moments.
-- **0 sends · 0 saves · 6 reach** — Your attribution model is starving your brand.
+- **0 sends · 0 saves · 0 reach** — Faster drafting just built a bigger queue.
+- **0 sends · 0 saves · 0 reach** — Why your brand budget is an inherited guess.
+- **0 sends · 0 saves · 5 reach** — Silence is read as the worst case.
 
 ## Widest reach
 
 - **26** — Is a 3-point brand lift just noise?
 - **24** — A generic statement doubles crisis damage.
-- **22** — Reputation is insurance against vendor risk.
+- **23** — Reputation is insurance against vendor risk.
 - **22** — Why pay more for identical steel?
 - **20** — 90% of AI risk sits in your vendor contract.
 
@@ -35,7 +35,9 @@ _Fetched 2026-12-03T06:37:43+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-02 | REELS | 4 | 0 | 0 | 2402 | Silence is read as the worst case. |
+| 2026-12-04 | REELS | 0 | 0 | 0 | 0 | Faster drafting just built a bigger queue. |
+| 2026-12-04 | REELS | 0 | 0 | 0 | 0 | Why your brand budget is an inherited guess. |
+| 2026-12-02 | REELS | 5 | 0 | 0 | 3277 | Silence is read as the worst case. |
 | 2026-12-02 | REELS | 6 | 0 | 0 | 1968 | Awareness scores don't touch purchase moments. |
 | 2026-11-30 | FEED | 6 | 0 | 0 | None | Your attribution model is starving your brand. |
 | 2026-11-30 | REELS | 6 | 0 | 0 | 1834 | Your launch is ready. Is support? |
@@ -44,7 +46,7 @@ _Fetched 2026-12-03T06:37:43+00:00_
 | 2026-11-27 | FEED | 8 | 0 | 0 | None | What would make you stop this campaign? |
 | 2026-11-27 | REELS | 9 | 0 | 0 | 2034 | Your journey map forgot the sceptic. |
 | 2026-11-26 | REELS | 26 | 0 | 0 | 1699 | Is a 3-point brand lift just noise? |
-| 2026-11-25 | FEED | 7 | 0 | 0 | None | The ticket closed. Did the account stay? |
+| 2026-11-25 | FEED | 8 | 0 | 0 | None | The ticket closed. Did the account stay? |
 | 2026-11-25 | REELS | 8 | 0 | 0 | 1762 | Your AI mention isn't a citation. |
 | 2026-11-24 | REELS | 8 | 0 | 0 | 9708 | Fast reply. Still no resolution? |
 | 2026-11-23 | FEED | 8 | 0 | 0 | None | New logo. Why change the name? |
@@ -64,9 +66,9 @@ _Fetched 2026-12-03T06:37:43+00:00_
 | 2026-11-09 | FEED | 9 | 0 | 0 | None | A 90-day plan is an expensive activity log. |
 | 2026-11-08 | FEED | 5 | 0 | 0 | None | Reach metrics stop decisions. |
 | 2026-11-06 | REELS | 9 | 0 | 0 | 1412 | AI visibility starts with readable evidence. |
-| 2026-11-05 | REELS | 22 | 0 | 0 | 2031 | Reputation is insurance against vendor risk. |
-| 2026-11-04 | REELS | 8 | 0 | 0 | 2525 | Your supply chain is ruining your ESG trust. |
-| 2026-11-03 | REELS | 8 | 0 | 0 | 775 | Faster drafting creates a slower approval queue. |
+| 2026-11-05 | REELS | 23 | 0 | 0 | 2031 | Reputation is insurance against vendor risk. |
+| 2026-11-04 | REELS | 9 | 0 | 0 | 2525 | Your supply chain is ruining your ESG trust. |
+| 2026-11-03 | REELS | 9 | 0 | 0 | 1924 | Faster drafting creates a slower approval queue. |
 | 2026-11-02 | FEED | 8 | 0 | 0 | None | Fluent writing is not evidence of a true claim. |
 | 2026-10-30 | REELS | 20 | 0 | 0 | 2608 | 90% of AI risk sits in your vendor contract. |
 | 2026-10-29 | REELS | 17 | 0 | 0 | 1659 | Holding back bad news costs B2B trust. |
@@ -83,8 +85,6 @@ _Fetched 2026-12-03T06:37:43+00:00_
 | 2026-10-15 | REELS | 9 | 0 | 0 | 11082 | Your legal team is ruining your crisis response. |
 | 2026-10-14 | REELS | 14 | 0 | 0 | 1870 | Your reputation ledger has no line item. |
 | 2026-10-13 | REELS | 7 | 0 | 0 | 4102 | AI search ignores your marketing blog. |
-| 2026-10-12 | FEED | 6 | 0 | 0 | None | Your brand is changing at every manager's desk. |
-| 2026-10-12 | REELS | 9 | 0 | 0 | 6370 | Spec sheets do not command a premium. |
 
 # Timing experiments
 
