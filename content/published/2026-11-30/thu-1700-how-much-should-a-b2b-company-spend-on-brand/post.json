@@ -183,7 +183,7 @@
     "reviewed_by": "Codex"
   },
   "scheduled_for": "2026-12-03T17:00:00+05:30",
-  "status": "approved",
+  "status": "published",
   "source": "blog",
   "source_url": "https://www.rachitmishra.in/2026/07/30/b2b-brand-marketing-budget-percentage/",
   "source_title": "How Much Should a B2B Company Spend on Brand?",
@@ -243,5 +243,7 @@
     "checklist",
     "checklist"
   ],
-  "warnings": []
+  "warnings": [],
+  "published_at": "2026-12-04T12:28:59.791781+05:30",
+  "media_id": "18101176673442298"
 }
