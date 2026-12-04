@@ -1,0 +1,44 @@
+{
+  "id": "18137346433665102",
+  "posted": "2026-11-27T18:52:30+0000",
+  "type": "FEED",
+  "permalink": "https://www.instagram.com/p/DgQXe6ODx5g/",
+  "hook": "What would make you stop this campaign?",
+  "reach": 8,
+  "views": 23,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "avg_watch_time": null,
+  "total_watch_time": null,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "pillar": "ai_in_practice",
+    "hook_words": 7,
+    "hook_characters": 39,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "19:00"
+    }
+  },
+  "measurement_window": "7d",
+  "age_hours": 169.63,
+  "observed_at": "2026-12-04T20:30:36+00:00"
+}

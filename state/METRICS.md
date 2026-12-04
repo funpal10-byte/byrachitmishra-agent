@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-04T07:37:59+00:00_
+_Fetched 2026-12-04T20:30:36+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **517**
-- Mean reach per post: **10.3**
+- Total reach: **522**
+- Mean reach per post: **10.4**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **1**
 
@@ -19,9 +19,9 @@ _Fetched 2026-12-04T07:37:59+00:00_
 
 - **1 sends · 0 saves · 10 reach** — Prompts make you faster at being wrong.
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 0 reach** — Faster drafting just built a bigger queue.
-- **0 sends · 0 saves · 0 reach** — Why your brand budget is an inherited guess.
-- **0 sends · 0 saves · 5 reach** — Silence is read as the worst case.
+- **0 sends · 0 saves · 3 reach** — Can your buyer defend the recommendation?
+- **0 sends · 0 saves · 3 reach** — Faster drafting just built a bigger queue.
+- **0 sends · 0 saves · 6 reach** — Why your brand budget is an inherited guess.
 
 ## Widest reach
 
@@ -35,8 +35,9 @@ _Fetched 2026-12-04T07:37:59+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-04 | REELS | 0 | 0 | 0 | 0 | Faster drafting just built a bigger queue. |
-| 2026-12-04 | REELS | 0 | 0 | 0 | 0 | Why your brand budget is an inherited guess. |
+| 2026-12-04 | FEED | 3 | 0 | 0 | None | Can your buyer defend the recommendation? |
+| 2026-12-04 | REELS | 3 | 0 | 0 | 608 | Faster drafting just built a bigger queue. |
+| 2026-12-04 | REELS | 6 | 0 | 0 | 992 | Why your brand budget is an inherited guess. |
 | 2026-12-02 | REELS | 5 | 0 | 0 | 3277 | Silence is read as the worst case. |
 | 2026-12-02 | REELS | 6 | 0 | 0 | 1968 | Awareness scores don't touch purchase moments. |
 | 2026-11-30 | FEED | 6 | 0 | 0 | None | Your attribution model is starving your brand. |
@@ -84,7 +85,6 @@ _Fetched 2026-12-04T07:37:59+00:00_
 | 2026-10-16 | REELS | 11 | 0 | 0 | 6708 | Why your AI audit fails procurement. |
 | 2026-10-15 | REELS | 9 | 0 | 0 | 11082 | Your legal team is ruining your crisis response. |
 | 2026-10-14 | REELS | 14 | 0 | 0 | 1870 | Your reputation ledger has no line item. |
-| 2026-10-13 | REELS | 7 | 0 | 0 | 4102 | AI search ignores your marketing blog. |
 
 # Timing experiments
 
