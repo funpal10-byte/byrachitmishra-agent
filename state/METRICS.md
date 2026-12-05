@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-04T20:30:36+00:00_
+_Fetched 2026-12-05T06:45:30+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **522**
-- Mean reach per post: **10.4**
+- Total reach: **523**
+- Mean reach per post: **10.5**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **1**
 
@@ -19,7 +19,7 @@ _Fetched 2026-12-04T20:30:36+00:00_
 
 - **1 sends · 0 saves · 10 reach** — Prompts make you faster at being wrong.
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 3 reach** — Can your buyer defend the recommendation?
+- **0 sends · 0 saves · 4 reach** — Can your buyer defend the recommendation?
 - **0 sends · 0 saves · 3 reach** — Faster drafting just built a bigger queue.
 - **0 sends · 0 saves · 6 reach** — Why your brand budget is an inherited guess.
 
@@ -35,8 +35,8 @@ _Fetched 2026-12-04T20:30:36+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-04 | FEED | 3 | 0 | 0 | None | Can your buyer defend the recommendation? |
-| 2026-12-04 | REELS | 3 | 0 | 0 | 608 | Faster drafting just built a bigger queue. |
+| 2026-12-04 | FEED | 4 | 0 | 0 | None | Can your buyer defend the recommendation? |
+| 2026-12-04 | REELS | 3 | 0 | 0 | 791 | Faster drafting just built a bigger queue. |
 | 2026-12-04 | REELS | 6 | 0 | 0 | 992 | Why your brand budget is an inherited guess. |
 | 2026-12-02 | REELS | 5 | 0 | 0 | 3277 | Silence is read as the worst case. |
 | 2026-12-02 | REELS | 6 | 0 | 0 | 1968 | Awareness scores don't touch purchase moments. |

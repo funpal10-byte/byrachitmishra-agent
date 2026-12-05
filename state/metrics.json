@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T20:30:36+00:00",
+  "fetched_at": "2026-12-05T06:45:30+00:00",
   "count": 50,
   "posts": [
     {
@@ -8,8 +8,8 @@
       "type": "FEED",
       "permalink": "https://www.instagram.com/p/DgiDNnNls3p/",
       "hook": "Can your buyer defend the recommendation?",
-      "reach": 3,
-      "views": 6,
+      "reach": 4,
+      "views": 15,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -50,14 +50,14 @@
       "permalink": "https://www.instagram.com/reel/DghHak2heqY/",
       "hook": "Faster drafting just built a bigger queue.",
       "reach": 3,
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "avg_watch_time": 608,
-      "total_watch_time": 1826,
+      "avg_watch_time": 791,
+      "total_watch_time": 3165,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",

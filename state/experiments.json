@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T20:30:36+00:00",
+  "fetched_at": "2026-12-05T06:45:30+00:00",
   "posts": [
     {
       "id": "17921476245542882",
@@ -19,7 +19,7 @@
           "selected_time": "19:00"
         }
       },
-      "reach": 3,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -45,7 +45,7 @@
       "reach": 3,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 608
+      "avg_watch_time": 791
     },
     {
       "id": "18101176673442298",
