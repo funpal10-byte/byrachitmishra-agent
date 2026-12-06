@@ -497,7 +497,7 @@
     "reviewed_by": "Codex"
   },
   "scheduled_for": "2026-12-05T10:30:00+05:30",
-  "status": "approved",
+  "status": "skipped",
   "source": "blog",
   "source_url": "https://www.rachitmishra.in/2026/07/27/nps-limitations-b2b/",
   "source_title": "The CX Score Trap: What NPS Never Tells You",
@@ -547,5 +547,6 @@
     "comparison",
     "checklist"
   ],
-  "warnings": []
+  "warnings": [],
+  "skipped_reason": "more than 24h past its slot"
 }
