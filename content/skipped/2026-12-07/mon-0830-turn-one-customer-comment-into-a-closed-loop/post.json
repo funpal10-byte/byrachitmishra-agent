@@ -12,7 +12,7 @@
   ],
   "hook_reason": "Names the reader’s concrete situation and delivers the associated tool on the next panel.",
   "content_version": 4,
-  "status": "approved",
+  "status": "skipped",
   "scheduled_for": "2026-12-07T08:30:00+05:30",
   "caption": "The complaint is logged. Who closes it?\n\nB2B customer feedback needs a decision trail.\n\nUse one row: observation | expectation | owner | decision | action evidence | customer follow-up. Confirm the underlying record before treating a comment as the cause of a wider problem.\n\nA reasoned decision not to change still needs an explanation. For a repeated issue, distinguish fixing this customer’s request from changing the process.\n\nSave this row for your next account review.\n\nRead the source: https://www.rachitmishra.in/2026/11/27/b2b-customer-feedback-loop/",
   "alt_text": "Turn one customer comment into a closed loop",
@@ -236,5 +236,6 @@
       "selected_time": "08:30"
     }
   },
-  "warnings": []
+  "warnings": [],
+  "skipped_reason": "more than 24h past its slot"
 }
