@@ -12,7 +12,7 @@
   ],
   "hook_reason": "Names the reader’s concrete situation and delivers the associated tool on the next panel.",
   "content_version": 4,
-  "status": "approved",
+  "status": "skipped",
   "scheduled_for": "2026-12-08T19:00:00+05:30",
   "caption": "Does your support promise include everywhere?\n\nA customer promise audit starts with exact wording.\n\nHypothetical example: a slide says “support everywhere,” but delivery covers named locations with separate arrangements elsewhere. Confirm the current scope with the operational owner before rewriting it.\n\nRecord: claim/version, scope, owner, evidence, delivery path, exceptions, corrective action and review trigger. Check the quote and distributor deck as well as the website.\n\nUse this on one live sales promise before the next launch.\n\nRead the source: https://www.rachitmishra.in/2026/11/24/customer-promise-audit/",
   "alt_text": "Find the missing condition in a customer promise",
@@ -236,5 +236,6 @@
       "selected_time": "19:00"
     }
   },
-  "warnings": []
+  "warnings": [],
+  "skipped_reason": "more than 24h past its slot"
 }
