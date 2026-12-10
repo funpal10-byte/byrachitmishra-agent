@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T06:45:30+00:00",
+  "fetched_at": "2026-12-10T14:41:46+00:00",
   "posts": [
     {
       "id": "17921476245542882",
@@ -19,7 +19,7 @@
           "selected_time": "19:00"
         }
       },
-      "reach": 4,
+      "reach": 5,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -42,10 +42,10 @@
           "selected_time": "08:30"
         }
       },
-      "reach": 3,
+      "reach": 6,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 791
+      "avg_watch_time": 2294
     },
     {
       "id": "18101176673442298",
@@ -70,10 +70,10 @@
           "week_index": 1
         }
       },
-      "reach": 6,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 992
+      "avg_watch_time": 4046
     },
     {
       "id": "18122727389030428",
@@ -93,10 +93,10 @@
           "selected_time": "08:30"
         }
       },
-      "reach": 5,
+      "reach": 6,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 3277
+      "avg_watch_time": 4639
     },
     {
       "id": "18391290715233091",
@@ -116,10 +116,10 @@
           "selected_time": "19:00"
         }
       },
-      "reach": 6,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 1968
+      "avg_watch_time": 1857
     },
     {
       "id": "18118521296163495",
@@ -139,7 +139,7 @@
           "selected_time": "19:00"
         }
       },
-      "reach": 6,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -185,7 +185,7 @@
           "selected_time": "10:30"
         }
       },
-      "reach": 6,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -208,7 +208,7 @@
           "selected_time": "10:30"
         }
       },
-      "reach": 7,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -231,7 +231,7 @@
           "selected_time": "19:00"
         }
       },
-      "reach": 8,
+      "reach": 9,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -257,7 +257,7 @@
       "reach": 9,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 2034
+      "avg_watch_time": 1914
     },
     {
       "id": "18112515883908884",
@@ -285,7 +285,7 @@
       "reach": 26,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 1699
+      "avg_watch_time": 1668
     },
     {
       "id": "18134830981895772",
@@ -331,7 +331,7 @@
       "reach": 8,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 1762
+      "avg_watch_time": 1672
     },
     {
       "id": "18476465746140558",
@@ -374,7 +374,7 @@
           "selected_time": "19:00"
         }
       },
-      "reach": 8,
+      "reach": 9,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -400,7 +400,7 @@
       "reach": 11,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 3706
+      "avg_watch_time": 3466
     },
     {
       "id": "18180210106452185",
@@ -451,7 +451,7 @@
       "reach": 12,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 1110
+      "avg_watch_time": 1182
     },
     {
       "id": "18126745357914988",
@@ -783,7 +783,7 @@
       "reach": 23,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 2031
+      "avg_watch_time": 1999
     },
     {
       "id": "17884253700534494",
