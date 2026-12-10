@@ -12,8 +12,8 @@
   ],
   "hook_reason": "Names the reader’s concrete situation and delivers the associated tool on the next panel.",
   "content_version": 4,
-  "status": "skipped",
-  "scheduled_for": "2026-12-09T08:30:00+05:30",
+  "status": "approved",
+  "scheduled_for": "2026-12-13T19:00:00+05:30",
   "caption": "“Reliable” needs more than a warmer tone.\n\nBrand authenticity is a claim-to-evidence test.\n\nCopy five prominent public claims. Beside each, record the evidence a customer can check and the scope it covers. “Reliable” alone leaves that work to the reader.\n\nUse the on-screen wording as a template, never as an invented result: [metric] for [scope] in [period]. Fill it only with verified information. If evidence is missing, narrow, qualify or pause the claim.\n\nThis is a wording audit; the Tuesday post follows a support promise through delivery. Save this for your homepage review.\n\nRead the source: https://www.rachitmishra.in/2017/04/19/unlock-authenticity-advantage-branding/",
   "alt_text": "Replace one vague brand claim with checkable wording",
   "hashtags": [
@@ -237,5 +237,5 @@
     }
   },
   "warnings": [],
-  "skipped_reason": "more than 24h past its slot"
+  "rescheduled_from": "2026-12-09T08:30:00+05:30"
 }

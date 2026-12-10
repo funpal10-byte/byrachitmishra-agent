@@ -1,6 +1,6 @@
 # Turn one customer comment into a closed loop
 
-**REEL** · b2b_brand · goes live **2026-12-07T08:30:00+05:30**
+**REEL** · b2b_brand · goes live **2026-12-11T13:00:00+05:30**
 
 > Targeting: `B2B customer feedback`
 >

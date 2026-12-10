@@ -1,6 +1,6 @@
 # Map the customer your satisfaction survey misses
 
-**CAROUSEL** · b2b_brand · goes live **2026-12-07T19:00:00+05:30**
+**CAROUSEL** · b2b_brand · goes live **2026-12-12T19:00:00+05:30**
 
 > Targeting: `B2B customer experience`
 >

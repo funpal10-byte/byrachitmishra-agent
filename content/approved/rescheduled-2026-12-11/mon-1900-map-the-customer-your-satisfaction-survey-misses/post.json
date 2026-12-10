@@ -12,8 +12,8 @@
   ],
   "hook_reason": "Names the reader’s concrete situation and delivers the associated tool on the next panel.",
   "content_version": 4,
-  "status": "skipped",
-  "scheduled_for": "2026-12-07T19:00:00+05:30",
+  "status": "approved",
+  "scheduled_for": "2026-12-12T19:00:00+05:30",
   "caption": "Happy users. An unhappy renewal sponsor.\n\nB2B customer experience needs more than one respondent.\n\nThe source describes a programme that helped operational users while missing the executive sponsor’s concerns. Treat that as a case to learn from, not a prediction for every account.\n\nBuild a role map: user → service route; sponsor → progress against the business case; finance, where relevant → cost and usage context. Assign an owner and next conversation to any empty row.\n\nThis does not guarantee renewal. It makes missing perspectives visible. Save it before reviewing your next account score.\n\nRead the source: https://www.rachitmishra.in/2017/04/19/the-art-of-customer-experience-good-to-extraordinary/",
   "alt_text": "Map the customer your satisfaction survey misses",
   "hashtags": [
@@ -266,5 +266,5 @@
     }
   },
   "warnings": [],
-  "skipped_reason": "more than 24h past its slot"
+  "rescheduled_from": "2026-12-07T19:00:00+05:30"
 }

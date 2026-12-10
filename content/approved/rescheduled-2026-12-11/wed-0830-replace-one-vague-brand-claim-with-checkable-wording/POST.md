@@ -1,6 +1,6 @@
 # Replace one vague brand claim with checkable wording
 
-**REEL** · reputation · goes live **2026-12-09T08:30:00+05:30**
+**REEL** · reputation · goes live **2026-12-13T19:00:00+05:30**
 
 > Targeting: `brand authenticity`
 >

@@ -1,6 +1,6 @@
 # Find the missing condition in a customer promise
 
-**REEL** · ai_marketing · goes live **2026-12-08T19:00:00+05:30**
+**REEL** · ai_marketing · goes live **2026-12-13T14:00:00+05:30**
 
 > Targeting: `customer promise audit`
 >
