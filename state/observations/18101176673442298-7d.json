@@ -1,0 +1,51 @@
+{
+  "id": "18101176673442298",
+  "posted": "2026-12-04T06:58:52+0000",
+  "type": "REELS",
+  "permalink": "https://www.instagram.com/reel/DghHTlsT_tZ/",
+  "hook": "Why your brand budget is an inherited guess.",
+  "reach": 8,
+  "views": 9,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "avg_watch_time": 4046,
+  "total_watch_time": 32373,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "ig_reels_avg_watch_time",
+    "ig_reels_video_view_total_time",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "cost",
+    "evidence_type": "source",
+    "format": "reel",
+    "pillar": "reputation",
+    "hook_words": 8,
+    "hook_characters": 44,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "bottleneck",
+    "schedule": {
+      "active": true,
+      "selected_time": "17:00",
+      "candidates": [
+        "13:00",
+        "17:00"
+      ],
+      "week_index": 1
+    }
+  },
+  "measurement_window": "7d",
+  "age_hours": 170.03,
+  "observed_at": "2026-12-11T09:00:25+00:00"
+}

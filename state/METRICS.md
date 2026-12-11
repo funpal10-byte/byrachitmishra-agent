@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-10T14:41:46+00:00_
+_Fetched 2026-12-11T09:00:25+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **539**
-- Mean reach per post: **10.8**
+- Total reach: **520**
+- Mean reach per post: **10.4**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **1**
 
@@ -19,9 +19,9 @@ _Fetched 2026-12-10T14:41:46+00:00_
 
 - **1 sends · 0 saves · 10 reach** — Prompts make you faster at being wrong.
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
+- **0 sends · 0 saves · 2 reach** — Your quarter is full. What will it decide?
+- **0 sends · 0 saves · 2 reach** — Your case study opens with the wrong hero.
 - **0 sends · 0 saves · 5 reach** — Can your buyer defend the recommendation?
-- **0 sends · 0 saves · 6 reach** — Faster drafting just built a bigger queue.
-- **0 sends · 0 saves · 8 reach** — Why your brand budget is an inherited guess.
 
 ## Widest reach
 
@@ -35,6 +35,8 @@ _Fetched 2026-12-10T14:41:46+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
+| 2026-12-11 | REELS | 2 | 0 | 0 | 12754 | Your quarter is full. What will it decide? |
+| 2026-12-11 | REELS | 2 | 0 | 0 | 5788 | Your case study opens with the wrong hero. |
 | 2026-12-04 | FEED | 5 | 0 | 0 | None | Can your buyer defend the recommendation? |
 | 2026-12-04 | REELS | 6 | 0 | 0 | 2294 | Faster drafting just built a bigger queue. |
 | 2026-12-04 | REELS | 8 | 0 | 0 | 4046 | Why your brand budget is an inherited guess. |
@@ -83,8 +85,6 @@ _Fetched 2026-12-10T14:41:46+00:00_
 | 2026-10-19 | REELS | 22 | 0 | 0 | 4564 | Why pay more for identical steel? |
 | 2026-10-16 | FEED | 10 | 0 | 1 | None | Prompts make you faster at being wrong. |
 | 2026-10-16 | REELS | 11 | 0 | 0 | 6708 | Why your AI audit fails procurement. |
-| 2026-10-15 | REELS | 9 | 0 | 0 | 11082 | Your legal team is ruining your crisis response. |
-| 2026-10-14 | REELS | 14 | 0 | 0 | 1870 | Your reputation ledger has no line item. |
 
 # Timing experiments
 
