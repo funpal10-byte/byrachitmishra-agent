@@ -185,7 +185,7 @@
     "method": "Interactive review of all ten posts against the saved full blog sources; not a successful hosted Gemini review."
   },
   "scheduled_for": "2026-12-09T20:00:00+05:30",
-  "status": "approved",
+  "status": "skipped",
   "source": "blog",
   "source_url": "https://www.rachitmishra.in/2017/04/19/personal-branding-authentic-voice/",
   "source_title": "Personal Branding for Marketers: What Actually Transfers to a Career",
@@ -247,5 +247,6 @@
     "grid_crop_reviewed": true,
     "fingerprint": "6e120b3b380d51e7e5772fd4af6a9e2ab86919172f52b6f586832c2c3d73a8f4"
   },
-  "warnings": []
+  "warnings": [],
+  "skipped_reason": "more than 24h past its slot"
 }
