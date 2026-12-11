@@ -175,7 +175,7 @@
     "method": "Interactive review of all ten posts against the saved full blog sources; not a successful hosted Gemini review."
   },
   "scheduled_for": "2026-12-11T19:00:00+05:30",
-  "status": "approved",
+  "status": "published",
   "source": "blog",
   "source_url": "https://www.rachitmishra.in/2026/10/27/ai-content-review-checklist/",
   "source_title": "AI Content Review Checklist: What a Human Must Verify Before Publishing",
@@ -237,5 +237,7 @@
     "grid_crop_reviewed": true,
     "fingerprint": "31c583def413cdd1f7fea92402863e964135e9bffd9696659032c7b9fcb6b187"
   },
-  "warnings": []
+  "warnings": [],
+  "published_at": "2026-12-12T00:45:26.486343+05:30",
+  "media_id": "17911821270601044"
 }
