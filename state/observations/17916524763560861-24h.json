@@ -1,0 +1,54 @@
+{
+  "id": "17916524763560861",
+  "posted": "2026-12-11T03:01:19+0000",
+  "type": "REELS",
+  "permalink": "https://www.instagram.com/reel/DgytvAVBJyd/",
+  "hook": "Your quarter is full. What will it decide?",
+  "reach": 3,
+  "views": 7,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "avg_watch_time": 7430,
+  "total_watch_time": 37152,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "ig_reels_avg_watch_time",
+    "ig_reels_video_view_total_time",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "standard_explainer",
+    "reader_decision": {
+      "cluster": "commercial",
+      "key": "ninety_day_plan_decision_template",
+      "question": "How should a B2B marketing team structure a quarterly plan around buyer decision friction rather than an activity calendar?",
+      "tool": "Three-phase quarterly plan with a decision gate, baseline and limits for each test.",
+      "novelty": "Provides a phased quarterly decision-gate template to test small interventions, contrasting with activity-focused campaign calendars."
+    },
+    "pillar": "ai_marketing",
+    "hook_words": 8,
+    "hook_characters": 42,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "08:30"
+    }
+  },
+  "measurement_window": "24h",
+  "age_hours": 26.45,
+  "observed_at": "2026-12-12T05:28:20+00:00"
+}

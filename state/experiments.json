@@ -1,6 +1,68 @@
 {
-  "fetched_at": "2026-12-11T09:00:25+00:00",
+  "fetched_at": "2026-12-12T05:28:20+00:00",
   "posts": [
+    {
+      "id": "17911821270601044",
+      "posted": "2026-12-11T19:15:23+0000",
+      "hook": "AI copy passes grammar checks but invents facts.",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "cluster": "ai_governance",
+          "key": "ai_content_review_checklist",
+          "question": "What concrete steps must an editor follow to verify facts, permissions, and operational claims in AI-generated copy before publishing?",
+          "tool": "Claim-ledger verification table paired with a 3-part source test (existence, fit, currency) and consequence-based approval thresholds.",
+          "novelty": "Establishes a claim ledger and a 3-part source test for factual verification, whereas previous AI governance posts focused on prompt boundaries or compliance legal gates."
+        },
+        "pillar": "ai_in_practice",
+        "hook_words": 8,
+        "hook_characters": 48,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "19:00"
+        }
+      },
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": null
+    },
+    {
+      "id": "18473240806143889",
+      "posted": "2026-12-11T19:14:43+0000",
+      "hook": "The complaint is logged. Who closes it?",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "reel",
+        "reel_variant": "short_explainer",
+        "reader_decision": {
+          "cluster": "customer_experience",
+          "key": "customer_feedback_decision_loop",
+          "question": "How do we ensure customer feedback leads to operational process changes rather than sitting unused in a satisfaction dashboard?",
+          "tool": "One-row feedback record connecting the reported gap, named decision owner, action check and response.",
+          "novelty": "Focuses on connecting open-ended feedback directly to accountable operational decisions and verification steps, whereas previous CX posts focused on multi-stakeholder churn or NPS limitations."
+        },
+        "pillar": "b2b_brand",
+        "hook_words": 7,
+        "hook_characters": 39,
+        "visual_treatment": "visual_explainer",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "08:30"
+        }
+      },
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": 0
+    },
     {
       "id": "17916524763560861",
       "posted": "2026-12-11T03:01:19+0000",
@@ -27,10 +89,10 @@
           "selected_time": "08:30"
         }
       },
-      "reach": 2,
+      "reach": 3,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 12754
+      "avg_watch_time": 7430
     },
     {
       "id": "18020357465970076",
@@ -58,10 +120,10 @@
           "selected_time": "13:00"
         }
       },
-      "reach": 2,
+      "reach": 3,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 5788
+      "avg_watch_time": 4063
     },
     {
       "id": "17921476245542882",
@@ -1155,52 +1217,6 @@
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 4564
-    },
-    {
-      "id": "18232041556325181",
-      "posted": "2026-10-16T17:21:10+0000",
-      "hook": "Prompts make you faster at being wrong.",
-      "experiment": {
-        "hook_type": "correction",
-        "evidence_type": "source",
-        "format": "carousel",
-        "pillar": "ai_in_practice",
-        "hook_words": 7,
-        "hook_characters": 39,
-        "visual_treatment": "carousel",
-        "cover_visual": "",
-        "schedule": {
-          "active": false,
-          "selected_time": "19:00"
-        }
-      },
-      "reach": 10,
-      "saved": 0,
-      "shares": 1,
-      "avg_watch_time": null
-    },
-    {
-      "id": "18108041858361673",
-      "posted": "2026-10-16T07:04:05+0000",
-      "hook": "Why your AI audit fails procurement.",
-      "experiment": {
-        "hook_type": "correction",
-        "evidence_type": "practitioner_observation",
-        "format": "reel",
-        "pillar": "ai_marketing",
-        "hook_words": 6,
-        "hook_characters": 36,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "checklist",
-        "schedule": {
-          "active": false,
-          "selected_time": "08:30"
-        }
-      },
-      "reach": 11,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": 6708
     }
   ]
 }

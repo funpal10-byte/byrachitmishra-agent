@@ -1,0 +1,54 @@
+{
+  "id": "18020357465970076",
+  "posted": "2026-12-11T03:00:44+0000",
+  "type": "REELS",
+  "permalink": "https://www.instagram.com/reel/DgytqDXhhcP/",
+  "hook": "Your case study opens with the wrong hero.",
+  "reach": 3,
+  "views": 5,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "avg_watch_time": 4063,
+  "total_watch_time": 16253,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "ig_reels_avg_watch_time",
+    "ig_reels_video_view_total_time",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "correction",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "standard_explainer",
+    "reader_decision": {
+      "cluster": "positioning",
+      "key": "b2b_story_structure_audit",
+      "question": "How do we audit technical B2B case studies to ensure they tell a real story with structural tension rather than copy disguised as a story?",
+      "tool": "Before/after opening and protagonist\u2013obstacle\u2013stakes\u2013resolution writing template.",
+      "novelty": "Focuses on narrative tension, technical precision, and moving brand claims out of opening sentences, differing from previous positioning posts on category entry points."
+    },
+    "pillar": "reputation",
+    "hook_words": 8,
+    "hook_characters": 42,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "13:00"
+    }
+  },
+  "measurement_window": "24h",
+  "age_hours": 26.46,
+  "observed_at": "2026-12-12T05:28:20+00:00"
+}

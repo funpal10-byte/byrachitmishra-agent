@@ -1,13 +1,13 @@
 # Metrics
 
-_Fetched 2026-12-11T09:00:25+00:00_
+_Fetched 2026-12-12T05:28:20+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **520**
-- Mean reach per post: **10.4**
+- Total reach: **502**
+- Mean reach per post: **10.0**
 - Best single post: **26**
-- Total saves: **1**  ·  sends: **1**
+- Total saves: **1**  ·  sends: **0**
 
 > **Read this before drawing conclusions.** At this volume and
 > reach, the gap between the best and worst post here is noise,
@@ -17,11 +17,11 @@ _Fetched 2026-12-11T09:00:25+00:00_
 
 ## Most sent and saved
 
-- **1 sends · 0 saves · 10 reach** — Prompts make you faster at being wrong.
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 2 reach** — Your quarter is full. What will it decide?
-- **0 sends · 0 saves · 2 reach** — Your case study opens with the wrong hero.
-- **0 sends · 0 saves · 5 reach** — Can your buyer defend the recommendation?
+- **0 sends · 0 saves · 1 reach** — AI copy passes grammar checks but invents facts.
+- **0 sends · 0 saves · 0 reach** — The complaint is logged. Who closes it?
+- **0 sends · 0 saves · 3 reach** — Your quarter is full. What will it decide?
+- **0 sends · 0 saves · 3 reach** — Your case study opens with the wrong hero.
 
 ## Widest reach
 
@@ -35,8 +35,10 @@ _Fetched 2026-12-11T09:00:25+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-11 | REELS | 2 | 0 | 0 | 12754 | Your quarter is full. What will it decide? |
-| 2026-12-11 | REELS | 2 | 0 | 0 | 5788 | Your case study opens with the wrong hero. |
+| 2026-12-11 | FEED | 1 | 0 | 0 | None | AI copy passes grammar checks but invents facts. |
+| 2026-12-11 | REELS | 0 | 0 | 0 | 0 | The complaint is logged. Who closes it? |
+| 2026-12-11 | REELS | 3 | 0 | 0 | 7430 | Your quarter is full. What will it decide? |
+| 2026-12-11 | REELS | 3 | 0 | 0 | 4063 | Your case study opens with the wrong hero. |
 | 2026-12-04 | FEED | 5 | 0 | 0 | None | Can your buyer defend the recommendation? |
 | 2026-12-04 | REELS | 6 | 0 | 0 | 2294 | Faster drafting just built a bigger queue. |
 | 2026-12-04 | REELS | 8 | 0 | 0 | 4046 | Why your brand budget is an inherited guess. |
@@ -83,8 +85,6 @@ _Fetched 2026-12-11T09:00:25+00:00_
 | 2026-10-22 | REELS | 12 | 0 | 0 | 2893 | ESG reporting will not protect your reputation. |
 | 2026-10-20 | REELS | 12 | 0 | 0 | 2476 | Prompt libraries will not protect your brand. |
 | 2026-10-19 | REELS | 22 | 0 | 0 | 4564 | Why pay more for identical steel? |
-| 2026-10-16 | FEED | 10 | 0 | 1 | None | Prompts make you faster at being wrong. |
-| 2026-10-16 | REELS | 11 | 0 | 0 | 6708 | Why your AI audit fails procurement. |
 
 # Timing experiments
 
