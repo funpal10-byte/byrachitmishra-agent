@@ -1,6 +1,39 @@
 {
-  "fetched_at": "2026-12-12T05:28:20+00:00",
+  "fetched_at": "2026-12-12T15:28:31+00:00",
   "posts": [
+    {
+      "id": "18508167322104336",
+      "posted": "2026-12-12T10:14:41+0000",
+      "hook": "A big audience can still miss your buyers.",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "cluster": "commercial",
+          "key": "b2b_influencer_advocacy_framework",
+          "question": "How do we build a B2B influencer strategy around trust and credibility without wasting budget on consumer-style paid social posts?",
+          "tool": "Credibility vs reach comparison table paired with a 3-tier B2B influencer identification framework (analysts, practitioners, employee advocates).",
+          "novelty": "Focuses on employee advocacy programs and un-scripted analyst co-creation, whereas previous commercial posts focused on budget allocation and margin defense."
+        },
+        "pillar": "inside_the_org",
+        "hook_words": 8,
+        "hook_characters": 42,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "10:30"
+        },
+        "duration_seconds": null,
+        "early_payoff": false
+      },
+      "reach": 4,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": null
+    },
     {
       "id": "17911821270601044",
       "posted": "2026-12-11T19:15:23+0000",
@@ -25,9 +58,11 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
-      "reach": 1,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -56,12 +91,14 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": 28,
+        "early_payoff": false
       },
-      "reach": 0,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 0
+      "avg_watch_time": 2911
     },
     {
       "id": "17916524763560861",
@@ -87,7 +124,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": 42,
+        "early_payoff": false
       },
       "reach": 3,
       "saved": 0,
@@ -118,7 +157,9 @@
         "schedule": {
           "active": false,
           "selected_time": "13:00"
-        }
+        },
+        "duration_seconds": 41,
+        "early_payoff": false
       },
       "reach": 3,
       "saved": 0,
@@ -141,7 +182,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 5,
       "saved": 0,
@@ -164,7 +207,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 6,
       "saved": 0,
@@ -192,7 +237,9 @@
             "17:00"
           ],
           "week_index": 1
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -215,7 +262,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 6,
       "saved": 0,
@@ -238,7 +287,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -261,7 +312,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -284,7 +337,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 6,
       "saved": 0,
@@ -307,7 +362,9 @@
         "schedule": {
           "active": false,
           "selected_time": "10:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -330,7 +387,9 @@
         "schedule": {
           "active": false,
           "selected_time": "10:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -353,7 +412,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 9,
       "saved": 0,
@@ -376,7 +437,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 9,
       "saved": 0,
@@ -404,7 +467,9 @@
             "17:00"
           ],
           "week_index": 0
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 26,
       "saved": 0,
@@ -427,7 +492,9 @@
         "schedule": {
           "active": false,
           "selected_time": "20:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -450,7 +517,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -473,7 +542,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -496,7 +567,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 9,
       "saved": 0,
@@ -519,7 +592,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 11,
       "saved": 0,
@@ -542,7 +617,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 14,
       "saved": 0,
@@ -570,7 +647,9 @@
             "17:00"
           ],
           "week_index": 1
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 12,
       "saved": 0,
@@ -593,7 +672,9 @@
         "schedule": {
           "active": false,
           "selected_time": "20:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 7,
       "saved": 0,
@@ -616,7 +697,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 7,
       "saved": 0,
@@ -639,7 +722,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 13,
       "saved": 0,
@@ -662,7 +747,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -685,7 +772,9 @@
         "schedule": {
           "active": false,
           "selected_time": "10:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 10,
       "saved": 0,
@@ -708,7 +797,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 7,
       "saved": 0,
@@ -731,7 +822,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -759,7 +852,9 @@
             "17:00"
           ],
           "week_index": 0
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 24,
       "saved": 1,
@@ -782,7 +877,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 11,
       "saved": 0,
@@ -805,7 +902,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -828,7 +927,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 9,
       "saved": 0,
@@ -851,7 +952,9 @@
         "schedule": {
           "active": false,
           "selected_time": "10:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 5,
       "saved": 0,
@@ -874,7 +977,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 9,
       "saved": 0,
@@ -902,7 +1007,9 @@
             "17:00"
           ],
           "week_index": 1
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 23,
       "saved": 0,
@@ -925,7 +1032,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 9,
       "saved": 0,
@@ -948,7 +1057,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 9,
       "saved": 0,
@@ -971,7 +1082,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -994,7 +1107,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 20,
       "saved": 0,
@@ -1022,7 +1137,9 @@
             "17:00"
           ],
           "week_index": 0
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 17,
       "saved": 0,
@@ -1045,7 +1162,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 16,
       "saved": 0,
@@ -1068,7 +1187,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 12,
       "saved": 0,
@@ -1091,7 +1212,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -1114,7 +1237,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 8,
       "saved": 0,
@@ -1137,7 +1262,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 16,
       "saved": 0,
@@ -1165,7 +1292,9 @@
             "17:00"
           ],
           "week_index": 1
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 12,
       "saved": 0,
@@ -1188,35 +1317,14 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       },
       "reach": 12,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 2476
-    },
-    {
-      "id": "17879099064631986",
-      "posted": "2026-10-19T07:40:44+0000",
-      "hook": "Why pay more for identical steel?",
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "reel",
-        "pillar": "b2b_brand",
-        "hook_words": 6,
-        "hook_characters": 33,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "comparison",
-        "schedule": {
-          "active": false,
-          "selected_time": "08:30"
-        }
-      },
-      "reach": 22,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": 4564
     }
   ]
 }

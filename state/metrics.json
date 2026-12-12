@@ -1,26 +1,85 @@
 {
-  "fetched_at": "2026-12-12T05:28:20+00:00",
+  "fetched_at": "2026-12-12T15:28:31+00:00",
   "count": 50,
   "posts": [
+    {
+      "id": "18508167322104336",
+      "posted": "2026-12-12T10:14:41+0000",
+      "type": "FEED",
+      "permalink": "https://www.instagram.com/p/Dg2EJb2ESD7/",
+      "hook": "A big audience can still miss your buyers.",
+      "reach": 4,
+      "views": 13,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
+      "avg_watch_time": null,
+      "total_watch_time": null,
+      "watch_time_unit": "milliseconds",
+      "available_metrics": [
+        "comments",
+        "follows",
+        "likes",
+        "profile_visits",
+        "reach",
+        "saved",
+        "shares",
+        "total_interactions",
+        "views"
+      ],
+      "distribution": "unknown",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "cluster": "commercial",
+          "key": "b2b_influencer_advocacy_framework",
+          "question": "How do we build a B2B influencer strategy around trust and credibility without wasting budget on consumer-style paid social posts?",
+          "tool": "Credibility vs reach comparison table paired with a 3-tier B2B influencer identification framework (analysts, practitioners, employee advocates).",
+          "novelty": "Focuses on employee advocacy programs and un-scripted analyst co-creation, whereas previous commercial posts focused on budget allocation and margin defense."
+        },
+        "pillar": "inside_the_org",
+        "hook_words": 8,
+        "hook_characters": 42,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "10:30"
+        },
+        "duration_seconds": null,
+        "early_payoff": false
+      }
+    },
     {
       "id": "17911821270601044",
       "posted": "2026-12-11T19:15:23+0000",
       "type": "FEED",
       "permalink": "https://www.instagram.com/p/Dg0dO3tlDR9/",
       "hook": "AI copy passes grammar checks but invents facts.",
-      "reach": 1,
-      "views": 2,
+      "reach": 4,
+      "views": 12,
       "likes": 0,
       "comments": 0,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -48,7 +107,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -57,15 +118,17 @@
       "type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dg0dIDlB0kI/",
       "hook": "The complaint is logged. Who closes it?",
-      "reach": 0,
-      "views": 1,
-      "likes": 0,
+      "reach": 4,
+      "views": 5,
+      "likes": 1,
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0,
-      "avg_watch_time": 0,
-      "total_watch_time": 0,
+      "total_interactions": 1,
+      "profile_visits": null,
+      "follows": null,
+      "avg_watch_time": 2911,
+      "total_watch_time": 11644,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
@@ -99,7 +162,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": 28,
+        "early_payoff": false
       }
     },
     {
@@ -115,6 +180,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 7430,
       "total_watch_time": 37152,
       "watch_time_unit": "milliseconds",
@@ -150,7 +217,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": 42,
+        "early_payoff": false
       }
     },
     {
@@ -166,6 +235,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 4063,
       "total_watch_time": 16253,
       "watch_time_unit": "milliseconds",
@@ -201,7 +272,9 @@
         "schedule": {
           "active": false,
           "selected_time": "13:00"
-        }
+        },
+        "duration_seconds": 41,
+        "early_payoff": false
       }
     },
     {
@@ -217,12 +290,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -242,7 +319,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -258,6 +337,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 2294,
       "total_watch_time": 13767,
       "watch_time_unit": "milliseconds",
@@ -285,7 +366,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -301,6 +384,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 4046,
       "total_watch_time": 32373,
       "watch_time_unit": "milliseconds",
@@ -333,7 +418,9 @@
             "17:00"
           ],
           "week_index": 1
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -349,6 +436,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 4639,
       "total_watch_time": 27839,
       "watch_time_unit": "milliseconds",
@@ -376,7 +465,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -392,6 +483,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1857,
       "total_watch_time": 14856,
       "watch_time_unit": "milliseconds",
@@ -419,7 +512,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -435,12 +530,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -460,7 +559,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -476,6 +577,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1834,
       "total_watch_time": 9170,
       "watch_time_unit": "milliseconds",
@@ -503,7 +606,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -519,12 +624,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -544,7 +653,9 @@
         "schedule": {
           "active": false,
           "selected_time": "10:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -560,12 +671,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -585,7 +700,9 @@
         "schedule": {
           "active": false,
           "selected_time": "10:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -601,12 +718,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -626,7 +747,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -642,6 +765,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1914,
       "total_watch_time": 17231,
       "watch_time_unit": "milliseconds",
@@ -669,7 +794,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -685,6 +812,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1668,
       "total_watch_time": 46729,
       "watch_time_unit": "milliseconds",
@@ -717,7 +846,9 @@
             "17:00"
           ],
           "week_index": 0
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -733,12 +864,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -758,7 +893,9 @@
         "schedule": {
           "active": false,
           "selected_time": "20:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -774,6 +911,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1672,
       "total_watch_time": 13383,
       "watch_time_unit": "milliseconds",
@@ -801,7 +940,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -817,6 +958,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 9708,
       "total_watch_time": 97086,
       "watch_time_unit": "milliseconds",
@@ -844,7 +987,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -860,12 +1005,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -885,7 +1034,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -901,6 +1052,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 3466,
       "total_watch_time": 41593,
       "watch_time_unit": "milliseconds",
@@ -928,7 +1081,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -944,6 +1099,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 7203,
       "total_watch_time": 100854,
       "watch_time_unit": "milliseconds",
@@ -971,7 +1128,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -987,6 +1146,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1182,
       "total_watch_time": 15375,
       "watch_time_unit": "milliseconds",
@@ -1019,7 +1180,9 @@
             "17:00"
           ],
           "week_index": 1
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1035,12 +1198,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -1060,7 +1227,9 @@
         "schedule": {
           "active": false,
           "selected_time": "20:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1076,6 +1245,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 2395,
       "total_watch_time": 14374,
       "watch_time_unit": "milliseconds",
@@ -1103,7 +1274,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1119,6 +1292,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 2185,
       "total_watch_time": 30597,
       "watch_time_unit": "milliseconds",
@@ -1146,7 +1321,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1162,12 +1339,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -1187,7 +1368,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1203,12 +1386,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -1228,7 +1415,9 @@
         "schedule": {
           "active": false,
           "selected_time": "10:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1244,12 +1433,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -1269,7 +1462,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1285,6 +1480,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 2530,
       "total_watch_time": 15182,
       "watch_time_unit": "milliseconds",
@@ -1312,7 +1509,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1328,6 +1527,8 @@
       "saved": 1,
       "shares": 0,
       "total_interactions": 1,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 2324,
       "total_watch_time": 55787,
       "watch_time_unit": "milliseconds",
@@ -1360,7 +1561,9 @@
             "17:00"
           ],
           "week_index": 0
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1376,6 +1579,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1796,
       "total_watch_time": 21560,
       "watch_time_unit": "milliseconds",
@@ -1403,7 +1608,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1419,6 +1626,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1590,
       "total_watch_time": 15907,
       "watch_time_unit": "milliseconds",
@@ -1446,7 +1655,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1462,12 +1673,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -1487,7 +1702,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1503,12 +1720,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -1528,7 +1749,9 @@
         "schedule": {
           "active": false,
           "selected_time": "10:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1544,6 +1767,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1412,
       "total_watch_time": 15533,
       "watch_time_unit": "milliseconds",
@@ -1571,7 +1796,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1587,6 +1814,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1999,
       "total_watch_time": 45996,
       "watch_time_unit": "milliseconds",
@@ -1619,7 +1848,9 @@
             "17:00"
           ],
           "week_index": 1
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1635,6 +1866,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 2525,
       "total_watch_time": 20203,
       "watch_time_unit": "milliseconds",
@@ -1662,7 +1895,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1678,6 +1913,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1924,
       "total_watch_time": 15393,
       "watch_time_unit": "milliseconds",
@@ -1705,7 +1942,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1721,12 +1960,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -1746,7 +1989,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1762,6 +2007,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 2608,
       "total_watch_time": 49560,
       "watch_time_unit": "milliseconds",
@@ -1789,7 +2036,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1805,6 +2054,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1659,
       "total_watch_time": 28211,
       "watch_time_unit": "milliseconds",
@@ -1837,7 +2088,9 @@
             "17:00"
           ],
           "week_index": 0
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1853,6 +2106,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 2668,
       "total_watch_time": 42690,
       "watch_time_unit": "milliseconds",
@@ -1880,7 +2135,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1896,6 +2153,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 3220,
       "total_watch_time": 38651,
       "watch_time_unit": "milliseconds",
@@ -1923,7 +2182,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1939,12 +2200,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -1964,7 +2229,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -1980,12 +2247,16 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
       "avg_watch_time": null,
       "total_watch_time": null,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
+        "follows",
         "likes",
+        "profile_visits",
         "reach",
         "saved",
         "shares",
@@ -2005,7 +2276,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -2021,6 +2294,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 1539,
       "total_watch_time": 23091,
       "watch_time_unit": "milliseconds",
@@ -2048,7 +2323,9 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -2064,6 +2341,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 2893,
       "total_watch_time": 31831,
       "watch_time_unit": "milliseconds",
@@ -2096,7 +2375,9 @@
             "17:00"
           ],
           "week_index": 1
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     },
     {
@@ -2112,6 +2393,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
       "avg_watch_time": 2476,
       "total_watch_time": 29720,
       "watch_time_unit": "milliseconds",
@@ -2139,50 +2422,9 @@
         "schedule": {
           "active": false,
           "selected_time": "19:00"
-        }
-      }
-    },
-    {
-      "id": "17879099064631986",
-      "posted": "2026-10-19T07:40:44+0000",
-      "type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Deqvkz0Dewx/",
-      "hook": "Why pay more for identical steel?",
-      "reach": 22,
-      "views": 33,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0,
-      "avg_watch_time": 4564,
-      "total_watch_time": 104983,
-      "watch_time_unit": "milliseconds",
-      "available_metrics": [
-        "comments",
-        "ig_reels_avg_watch_time",
-        "ig_reels_video_view_total_time",
-        "likes",
-        "reach",
-        "saved",
-        "shares",
-        "total_interactions",
-        "views"
-      ],
-      "distribution": "unknown",
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "reel",
-        "pillar": "b2b_brand",
-        "hook_words": 6,
-        "hook_characters": 33,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "comparison",
-        "schedule": {
-          "active": false,
-          "selected_time": "08:30"
-        }
+        },
+        "duration_seconds": null,
+        "early_payoff": false
       }
     }
   ],
