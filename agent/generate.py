@@ -364,6 +364,9 @@ def generate_post(
     if strategy and fmt == 'reel':
         schema['properties']['reel_cover']['required'].remove('visual')
         schema['properties']['reel_cover']['properties'].pop('visual', None)
+        if source_article.get('_reel_variant') == 'first_frame_test':
+            schema['properties']['reel_script'].update(
+                description='Exactly 3–4 beats for a 12–20 second Reel.', minItems=3, maxItems=4)
     user = USER_TEMPLATE.format(
         pillar_name=(f"Source adaptation: {source_article['title']}" if source_article else pillar.name),
         fmt=fmt,
@@ -410,6 +413,19 @@ def generate_post(
                 'Six beats with 8,14,14,8,8,8 words need 34 seconds. '
                 'Put the first useful check on beat two. Preserve complete meaning and source caveats; '
                 'choose a narrower tool if needed, never speed up dense text.')
+    if strategy and source_article.get('_early_payoff'):
+        if fmt == 'carousel':
+            system_prompt += ('\nSlide two must show a copyable worksheet row, worked example, or actionable decision rule. '
+                              'Move the background explanation later. Quote the working item exactly in visible_steps.')
+        if fmt == 'reel':
+            system_prompt += ('\nThe first Reel frame must show a usable instruction or example, as the '
+                              'hook text or inside its infographic. Quote it exactly in visible_steps.')
+            if source_article.get('_reel_variant') == 'first_frame_test':
+                system_prompt += ('\nFINAL FORMAT OVERRIDE: 3–4 beats, 12–20 seconds. Use one compact checklist '
+                                  'with two actionable entries anywhere in the Reel, including the opener if useful. '
+                                  'Other beats have one short line each. Target 10 visible words on the checklist '
+                                  'beat and six per other beat. The renderer sets reading time. Narrow the tool '
+                                  'to a single decision. Label hypothetical examples where they appear.')
     messages = [{"role": "user", "content": user}]
     post: dict = {}
 
@@ -433,6 +449,8 @@ def generate_post(
         post["content_version"] = 4 if strategy else 3
         if strategy:
             post['reader_decision'] = strategy
+            if source_article.get('_early_payoff'):
+                post['early_payoff'] = True
             if fmt == 'reel':
                 post['reel_variant'] = source_article.get('_reel_variant', 'standard_explainer')
                 if isinstance(post.get('reel_cover'), dict):
@@ -443,6 +461,21 @@ def generate_post(
         post = _repair_takeaway_quotes(post)
         if strategy:
             post = _repair_evidence_quotes(post, source_article)
+        if post.get('reel_variant') == 'first_frame_test':
+            from .video import VideoError, beat_durations
+            beats = post.get('reel_script')
+            if isinstance(beats, list) and 3 <= len(beats) <= 4 and all(isinstance(b, dict) for b in beats):
+                try:
+                    durations = beat_durations([{**b, 'timecode': ''} for b in beats], readable=True)
+                except VideoError:
+                    pass  # The duration gate below reports the copy that needs repair.
+                else:
+                    durations[-1] += max(0, 12 - sum(durations))
+                    elapsed = 0
+                    for beat, duration in zip(beats, durations):
+                        end = elapsed + int(duration)
+                        beat['timecode'] = f'0:{elapsed:02d}-0:{end:02d}'
+                        elapsed = end
 
         problems = validate(post) + check_voice(post, brand.voice.get("banned_phrases", []))
         problems += editorial.duplicate_problems(post, previous)

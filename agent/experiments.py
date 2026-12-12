@@ -110,7 +110,9 @@ def published_metadata(content_root: Path) -> tuple[dict[str, dict], dict[str, d
             continue
         if post.get('media_id') == 'recovered-duplicate':
             continue  # legacy placeholders are not real publication identities
-        metadata = post.get("experiment") or post_metadata(post)
+        metadata = {**(post.get("experiment") or post_metadata(post)),
+                    "duration_seconds": post.get("duration_seconds"),
+                    "early_payoff": post.get("early_payoff", False)}
         if media_id := str(post.get("media_id") or ""):
             by_id[media_id] = metadata
         caption = post.get("caption") or ""

@@ -82,7 +82,7 @@ class DailyGenerationTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 content_strategy.decision_plan(Path(folder), {'new':article(0)}, [], reserved={'old':old})
 
-    def test_seven_daily_runs_make_fifteen_posts_without_premature_approval(self):
+    def test_seven_daily_runs_make_ten_posts_without_premature_approval(self):
         real_datetime = dt.datetime
         clock = {'day':dt.date(2026,12,7)}
         class FixedDatetime(real_datetime):
@@ -137,13 +137,13 @@ class DailyGenerationTests(unittest.TestCase):
                     clock['day'] = dt.date(2026,12,7) + dt.timedelta(days=day)
                     output.write_text('')
                     self.assertEqual(run_batch.main(), 0)
-                    expected = min(15, 2*(day+1) + (1 if day == 6 else 0))
+                    expected = min(10, 2*(day+1))
                     self.assertEqual(len(list(queue.rglob('post.json'))), expected)
                     self.assertIn(f'ready={str(day == 6).lower()}', output.read_text())
                     before = len(calls)
                     self.assertEqual(run_batch.main(), 0)
                     self.assertEqual(len(calls), before)
                 posts = [json.loads(p.read_text()) for p in queue.rglob('post.json')]
-                self.assertEqual(len({p['source_url'] for p in posts}), 15)
+                self.assertEqual(len({p['source_url'] for p in posts}), 10)
                 self.assertEqual(sum(p['source'] == 'blog' for p in posts), 5)
-                self.assertEqual(music_indices, [0,1,2,3,4,5,6])
+                self.assertEqual(music_indices, [0,1,2,3,4])

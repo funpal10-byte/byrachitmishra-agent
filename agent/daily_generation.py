@@ -28,6 +28,8 @@ class DailyDraft:
         if 'schedule' not in self.state:
             if (folder/'SOURCE_PLAN.json').exists():
                 # Migrate checkpoints created before schedule snapshots existed.
+                if len(read(folder/'SOURCE_PLAN.json', {})) > len(brand.slots):
+                    schedule['weekly_max'] = 15
                 for slot in schedule.get('optional_slots', []):
                     slot.pop('time_candidates', None)
                     slot['format'] = 'carousel'
@@ -77,7 +79,7 @@ class DailyDraft:
             blogs = None
             counts = Counter(content_strategy.topic_cluster(a) for a in self.plan.values())
             for slot in unassigned:
-                if not capacity or len(self.plan) >= 15:
+                if not capacity or len(self.plan) >= len(slots):
                     break
                 key = f"{slot['day']}-{slot['time']}"
                 chosen = None

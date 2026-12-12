@@ -242,7 +242,8 @@ def main() -> int:
             plan = blog_pool.week_plan(batch_dir, automated_slots, pillars, memory)
             from .content_strategy import decision_plan
             decisions = decision_plan(batch_dir, plan, memory)
-        automated_slots = [s for s in automated_slots + brand.optional_slots
+        extras = brand.optional_slots if daily else brand.raw['schedule'].get('optional_slots', [])
+        automated_slots = [s for s in automated_slots + extras
                            if f"{s['day']}-{s['time']}" in plan]
         print(f"[sources] {len(plan)} distinct sources planned; retries reuse SOURCE_PLAN.json")
     except QuotaDeferred as exc:
@@ -290,6 +291,10 @@ def main() -> int:
         article['_editorial_plan'] = decisions[f"{slot['day']}-{slot['time']}"]
         article['_reel_variant'] = ('short_explainer' if f"{slot['day']}-{slot['time']}" in reel_slots[:2]
                                     else 'standard_explainer')
+        if brand.raw['schedule'].get('early_payoff_test'):
+            article['_early_payoff'] = True
+            if article['_reel_variant'] == 'short_explainer':
+                article['_reel_variant'] = 'first_frame_test'
         repair_path = batch_dir / f'{prefix}REPAIR.txt'
         slot_brief = blog_pool.article_brief(article)
         if repair_path.exists():

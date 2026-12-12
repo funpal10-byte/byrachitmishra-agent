@@ -54,11 +54,13 @@ class ResearchLedPlanTests(unittest.TestCase):
 
     def test_seven_strong_developments_make_twelve_posts_and_keep_five_blogs(self):
         brand = config.load_brand()
+        brand.raw['schedule']['weekly_max'] = 15
         news = [dict(article(i+10), source='recent_development', research_angle={}) for i in range(7)]
         with tempfile.TemporaryDirectory() as folder:
             batch = Path(folder)/'2026-12-14'
             batch.mkdir()
-            with patch.object(blog_pool, 'available_articles', return_value=[article(i) for i in range(10)]), \
+            with patch.object(config, 'load_brand', return_value=brand), \
+                 patch.object(blog_pool, 'available_articles', return_value=[article(i) for i in range(10)]), \
                  patch.object(research, 'select', return_value=news):
                 plan = blog_pool.week_plan(batch, brand.slots, brand.pillars, [])
             self.assertEqual(len(plan), 12)
@@ -122,6 +124,7 @@ class ResearchLedPlanTests(unittest.TestCase):
 
     def test_fifteen_distinct_slots_stay_in_the_green_theme(self):
         brand = config.load_brand()
+        brand.raw['schedule']['weekly_max'] = 15
         slots = brand.slots + brand.optional_slots
         self.assertEqual(len(slots), 15)
         self.assertEqual(len({(s['day'], s['time']) for s in slots}), 15)

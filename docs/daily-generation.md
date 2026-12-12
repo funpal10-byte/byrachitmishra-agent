@@ -11,14 +11,13 @@ Monday through Sunday build the following Monday–Sunday publication calendar.
 Only the next daily allowance receives source assignments and editorial
 decisions. Unassigned slots remain open to newer research on subsequent days.
 Started work stays fixed so retries reuse paid-for progress. Five base slots
-remain blog-led; five base and five optional slots can use verified developments
-and cases. Extra slots require strong research, and the ceiling remains fifteen.
+remain blog-led; the other five can use verified developments and cases.
+Optional slots are retained for older checkpointed schedules.
 The green theme, music folder, evidence checks and rendered-media review remain.
 Asset rotation follows the weekly slot order across daily runs.
 
-A new batch opens one approval PR on Sunday only when all assigned posts are
-complete and there are ten to fifteen posts. Fifteen complete posts can be
-offered earlier. Daily partial progress never opens an approval PR. Existing
+A new batch opens one approval PR on Sunday only when all ten posts are
+complete. Daily partial progress never opens an approval PR. Existing
 saved full-week plans retain their sources and can finish under the daily cap;
 they become reviewable when complete, without waiting for another Sunday.
 Merging remains the approval step; nothing is force-published.
@@ -37,6 +36,15 @@ force-published or silently described as ready.
 The daily mode is enabled in the GitHub workflow. Local recovery also recognises
 an existing DAILY_GENERATION.json checkpoint. The legacy full-batch path remains
 available for explicit local use when no daily checkpoint exists.
+
+From the December 21 batch, the active weekly cap is ten: five Reels and five
+carousels. The first two Reel slots test three or four beats at a readable
+12–20 seconds; the other three keep the standard duration for comparison.
+Reels give a useful example or instruction on the first frame. Carousels
+show a copyable item on slide two. Older approved batches are unchanged.
+The Metrics workflow captures the first available observation in the 24–36h
+and 168–180h windows after actual publication. The report includes age, reach,
+saves, shares, Reel watch time versus runtime and available feed conversion.
 
 Tests simulate seven daily runs, same-day retries, a quota interruption followed
 by recovery, Sunday approval, a quiet ten-post week, immutable reserved decisions,

@@ -222,6 +222,8 @@ class ContentPipelineTests(unittest.TestCase):
 
     def _exercise_batch_resume(self, failure, first_status, researched=0):
         brand = config.load_brand()
+        if researched > 5:
+            brand.raw['schedule']['weekly_max'] = 15
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             queue = root / 'queue'
@@ -244,6 +246,7 @@ class ContentPipelineTests(unittest.TestCase):
                 return True
             with patch.multiple(config, ROOT=root, QUEUE_DIR=queue, APPROVED_DIR=root/'approved', PUBLISHED_DIR=root/'published'), \
                  patch.object(config, 'api_key', return_value='test-only'), \
+                 patch.object(config, 'load_brand', return_value=brand), \
                  patch.object(blog_pool, 'available_articles', return_value=[article(i) for i in range(10)]), \
                  patch('agent.daily_research.select', return_value=[dict(article(i+10), source='recent_development',
                      research_angle={'event_key':f'event-{i}'}) for i in range(researched)]), \

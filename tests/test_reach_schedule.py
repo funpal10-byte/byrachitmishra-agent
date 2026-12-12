@@ -12,7 +12,7 @@ class ReachScheduleTests(unittest.TestCase):
         brand = config.load_brand()
         self.assertEqual(Counter(s['format'] for s in brand.slots), {'reel':5, 'carousel':5})
         slots = brand.slots + brand.optional_slots
-        self.assertEqual(Counter(s['format'] for s in slots), {'reel':7, 'carousel':8})
+        self.assertEqual(Counter(s['format'] for s in slots), {'reel':5, 'carousel':5})
         for i, a in enumerate(slots):
             for b in slots[i+1:]:
                 if a['day'] != b['day']:
@@ -40,8 +40,10 @@ class ReachScheduleTests(unittest.TestCase):
     def test_legacy_optional_slots_keep_old_format_and_time(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            daily_generation.write(root/'SOURCE_PLAN.json', {'sat-19:00':{}})
+            plan = {f"{s['day']}-{s['time']}": {} for s in config.load_brand().slots}
+            daily_generation.write(root/'SOURCE_PLAN.json', {**plan, 'sat-19:00': {}})
             saved = daily_generation.DailyDraft(root, config.load_brand(), dt.date(2026,12,7))
+            self.assertEqual(len(saved.brand.optional_slots), 5)
             self.assertTrue(all(s['format']=='carousel' and 'time_candidates' not in s
                                 for s in saved.brand.optional_slots))
 

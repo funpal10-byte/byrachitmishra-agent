@@ -120,6 +120,9 @@ def week_plan(batch_dir, slots, pillars, previous):
     allowed = keys + [f"{s['day']}-{s['time']}" for s in extras]
     if path.exists():
         plan = json.loads(path.read_text(encoding="utf-8"))
+        # An older saved plan can still finish after the cap is reduced.
+        allowed = keys + [f"{s['day']}-{s['time']}"
+                          for s in brand.raw['schedule'].get('optional_slots', [])]
     else:
         # Research leads the mix; preserve at least five blog slots. Additional
         # slots are earned by verified developments, not filled to hit a quota.

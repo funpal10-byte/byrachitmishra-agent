@@ -118,7 +118,7 @@ def insights(media_id: str) -> dict:
         for row in data.get("data", []):
             values = row.get("values") or []
             if values and isinstance(values[0], dict):
-                out[row["name"]] = values[0].get("value", 0)
+                out[row["name"]] = values[0].get("value")
         if out:
             return out
     return {}
@@ -142,8 +142,22 @@ def reel_insights(media_id: str) -> dict:
         for row in data.get("data", []):
             values = row.get("values") or []
             if values and isinstance(values[0], dict):
-                out[row["name"]] = values[0].get("value", 0)
+                out[row["name"]] = values[0].get("value")
     return out
+
+
+def feed_conversion(media_id: str) -> dict:
+    """Optional, per-media conversion metrics. Unsupported values stay null."""
+    try:
+        data = _get(f'{media_id}/insights', {'metric': 'profile_visits,follows'})
+    except RuntimeError as exc:
+        message = str(exc).lower()
+        if '400' in message and 'metric' in message and '190' not in message:
+            return {}
+        raise
+    return {row['name']: ((row.get('values') or [{}])[0].get('value')
+                         if row.get('values') else (row.get('total_value') or {}).get('value'))
+            for row in data.get('data', [])}
 
 
 def collect(limit: int = 50) -> dict:
@@ -158,6 +172,8 @@ def collect(limit: int = 50) -> dict:
         product_type = m.get("media_product_type") or m.get("media_type") or ""
         if "REEL" in product_type.upper():
             stats.update(reel_insights(m["id"]))
+        elif product_type == 'FEED':
+            stats.update(feed_conversion(m['id']))
         rows.append(
             {
                 "id": m["id"],
@@ -167,7 +183,7 @@ def collect(limit: int = 50) -> dict:
                 "hook": first_line,
                 **{k: stats.get(k) for k in
                    ("reach", "views", "likes", "comments", "saved", "shares",
-                    "total_interactions")},
+                    "total_interactions", "profile_visits", "follows")},
                 "avg_watch_time": stats.get("ig_reels_avg_watch_time"),
                 "total_watch_time": stats.get("ig_reels_video_view_total_time"),
                 "watch_time_unit": "milliseconds",
@@ -279,6 +295,29 @@ def summarise(data: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def age_matched_report(observations):
+    lines = ['## 24-hour and seven-day snapshots', '',
+             'First available reads at 24–36h or 168–180h after actual publication. '
+             'Missing samples are absent. A dash means Instagram did not return that metric. '
+             'Watch time can exceed duration when a Reel loops.', '',
+             '| Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |',
+             '|---|---:|---|---|---:|---:|---:|---|---:|---:|']
+    for row in sorted(observations, key=lambda r: r.get('posted') or '', reverse=True)[:100]:
+        meta = row.get('experiment') or {}
+        variant = (meta.get('reel_variant') if row.get('type') == 'REELS'
+                   else 'slide-two payoff' if meta.get('early_payoff') else row.get('type'))
+        watch, duration = row.get('avg_watch_time'), meta.get('duration_seconds')
+        retention = f'{watch / 1000:.1f}s / {duration:g}s' if watch is not None and duration else '—'
+        values = [row.get(k) for k in ('reach', 'saved', 'shares')]
+        values += [retention, row.get('profile_visits'), row.get('follows')]
+        hook = str(row.get('hook') or '').replace('|', '/')
+        cells = [row.get('measurement_window'), row.get('age_hours'), hook, variant, *values]
+        lines.append('| ' + ' | '.join(str(v) if v is not None else '—' for v in cells) + ' |')
+    if not observations:
+        lines += ['', 'No measured posts have reached either window yet.']
+    return '\n'.join(lines) + '\n'
+
+
 def brief_context(max_examples: int = 5) -> str:
     """Report evidence limits without feeding old winning hooks back as templates."""
     if not JSON_PATH.exists():
@@ -312,6 +351,8 @@ def main() -> int:
         observations = save_observations(data, STATE/'observations')
         data['timing'] = experiments.timing_recommendations(observations)
     md = summarise(data)
+    if not args.dry_run:
+        md += '\n' + age_matched_report(observations)
 
     if args.dry_run:
         print("\n" + md)

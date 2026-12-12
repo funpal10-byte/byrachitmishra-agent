@@ -314,15 +314,18 @@ def validate(post: dict, require_visuals: bool = True) -> list[str]:
             problems.append("reel cover headline repeats the opening hook — package a different tension")
         if cover.get("layout") and cover.get("layout") not in {"signal", "split", "stamp"}:
             problems.append("reel cover layout must be signal, split or stamp")
-        if not 6 <= len(beats) <= 10:
-            problems.append(f"reel has {len(beats)} beats, expected 6-10")
+        compact = post.get('reel_variant') == 'first_frame_test'
+        minimum, maximum = (3, 4) if compact else (6, 10)
+        if not minimum <= len(beats) <= maximum:
+            problems.append(f"reel has {len(beats)} beats, expected {minimum}-{maximum}")
         for i, b in enumerate(beats):
             too_long(f"beat {i + 1} onscreen", b.get("onscreen", ""), LIMITS["onscreen"])
             if b.get("visual"):
                 problems.extend(validate_visual(b["visual"], f"beat {i + 1}"))
-        visuals = [b.get("visual") for b in beats[1:] if isinstance(b.get("visual"), dict)]
-        if require_visuals and len(visuals) < 2:
-            problems.append("Reel needs at least two visual beats after its opener")
+        visuals = [b["visual"] for b in (beats if compact else beats[1:]) if isinstance(b.get("visual"), dict)]
+        if require_visuals and len(visuals) < (1 if compact else 2):
+            problems.append("Short Reel needs one infographic" if compact else
+                            "Reel needs at least two visual beats after its opener")
         if require_visuals and not any(v.get("kind") == "checklist" for v in visuals):
             problems.append("Reel needs a usable checklist visual")
         if beats:

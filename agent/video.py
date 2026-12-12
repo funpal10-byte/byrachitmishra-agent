@@ -457,6 +457,8 @@ def build_reel(post: dict, brand, folder: Path, index: int = 0) -> Path | None:
         durations = beat_durations(beats, readable=post.get('content_version', 0) >= 3)
         if post.get('reel_variant') == 'short_explainer' and not 20 <= sum(durations) <= 35:
             raise VideoError('Short Reel must remain 20–35 seconds at readable speed')
+        if post.get('reel_variant') == 'first_frame_test' and not 12 <= sum(durations) <= 20:
+            raise VideoError('First-frame Reel must remain 12–20 seconds at readable speed')
         post['duration_seconds'] = sum(durations)
         if post.get('content_version', 0) >= 3:
             elapsed = 0

@@ -132,7 +132,9 @@ class Brand:
 
     @property
     def optional_slots(self) -> list[dict[str, Any]]:
-        return self.raw['schedule'].get('optional_slots', [])
+        schedule = self.raw['schedule']
+        capacity = max(0, schedule.get('weekly_max', 15) - len(self.slots))
+        return schedule.get('optional_slots', [])[:capacity]
 
     @property
     def pillars(self) -> dict[str, Pillar]:

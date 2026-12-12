@@ -146,11 +146,24 @@ def evidence_problems(post, source):
         errors.append('Persist three distinct hook_candidates and choose one verbatim')
     if not isinstance(post.get('hook_reason'),str) or len(post['hook_reason'].strip()) < 20:
         errors.append('Explain why the selected hook promises this specific payoff')
-    if post.get('format') == 'reel' and post.get('reel_variant') == 'short_explainer':
+    if post.get('early_payoff'):
+        panels = editorial.visible_panels(post)
+        position = 1 if post.get('format') == 'carousel' else 0
+        takeaway = post.get('useful_takeaway')
+        steps = takeaway.get('visible_steps') or [] if isinstance(takeaway, dict) else []
+        early = editorial.normalise(panels[position]) if len(panels) > position else ''
+        if not any(isinstance(step, str) and editorial.normalise(step)
+                   and editorial.normalise(step) in early for step in steps):
+            target = 'slide two' if position else 'the first Reel frame'
+            errors.append(f'Put a copyable example or concrete instruction on {target} and quote it in visible_steps.')
+    if post.get('format') == 'reel' and post.get('reel_variant') in ('short_explainer', 'first_frame_test'):
         from .video import beat_durations, VideoError
         try:
             duration = sum(beat_durations(post.get('reel_script') or [], readable=True))
-            if not 20 <= duration <= 35:
+            if post['reel_variant'] == 'first_frame_test':
+                if not 12 <= duration <= 20:
+                    errors.append(f'First-frame Reel needs {duration}s at readable speed; simplify it to 12–20s.')
+            elif not 20 <= duration <= 35:
                 errors.append(f'Short Reel needs {duration}s at readable speed; rewrite to 20–35s, never accelerate text')
                 counts = [len(p.split()) for p in editorial.visible_panels(post)]
                 errors.append(f'Visible words per beat (includes diagrams and notes): {counts}. '
