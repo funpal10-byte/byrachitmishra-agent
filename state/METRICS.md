@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-12T15:28:31+00:00_
+_Fetched 2026-12-13T06:29:48+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **491**
-- Mean reach per post: **9.8**
+- Total reach: **485**
+- Mean reach per post: **9.7**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,10 +18,10 @@ _Fetched 2026-12-12T15:28:31+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
+- **0 sends · 0 saves · 4 reach** — Happy users. An unhappy renewal sponsor.
 - **0 sends · 0 saves · 4 reach** — A big audience can still miss your buyers.
 - **0 sends · 0 saves · 4 reach** — AI copy passes grammar checks but invents facts.
-- **0 sends · 0 saves · 4 reach** — The complaint is logged. Who closes it?
-- **0 sends · 0 saves · 3 reach** — Your quarter is full. What will it decide?
+- **0 sends · 0 saves · 6 reach** — The complaint is logged. Who closes it?
 
 ## Widest reach
 
@@ -35,9 +35,10 @@ _Fetched 2026-12-12T15:28:31+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
+| 2026-12-13 | FEED | 4 | 0 | 0 | None | Happy users. An unhappy renewal sponsor. |
 | 2026-12-12 | FEED | 4 | 0 | 0 | None | A big audience can still miss your buyers. |
 | 2026-12-11 | FEED | 4 | 0 | 0 | None | AI copy passes grammar checks but invents facts. |
-| 2026-12-11 | REELS | 4 | 0 | 0 | 2911 | The complaint is logged. Who closes it? |
+| 2026-12-11 | REELS | 6 | 0 | 0 | 2779 | The complaint is logged. Who closes it? |
 | 2026-12-11 | REELS | 3 | 0 | 0 | 7430 | Your quarter is full. What will it decide? |
 | 2026-12-11 | REELS | 3 | 0 | 0 | 4063 | Your case study opens with the wrong hero. |
 | 2026-12-04 | FEED | 5 | 0 | 0 | None | Can your buyer defend the recommendation? |
@@ -84,7 +85,6 @@ _Fetched 2026-12-12T15:28:31+00:00_
 | 2026-10-23 | FEED | 8 | 0 | 0 | None | AI drafts faster than your legal team can read. |
 | 2026-10-23 | REELS | 16 | 0 | 0 | 1539 | AI generated copy fails every procurement audit. |
 | 2026-10-22 | REELS | 12 | 0 | 0 | 2893 | ESG reporting will not protect your reputation. |
-| 2026-10-20 | REELS | 12 | 0 | 0 | 2476 | Prompt libraries will not protect your brand. |
 
 # Timing experiments
 
@@ -96,6 +96,8 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 35.24 | AI copy passes grammar checks but invents facts. | FEED | 4 | 0 | 0 | — | 0 | 0 |
+| 24h | 35.25 | The complaint is logged. Who closes it? | short_explainer | 6 | 0 | 0 | 2.8s / 28s | — | — |
 | 24h | 26.45 | Your quarter is full. What will it decide? | standard_explainer | 3 | 0 | 0 | — | — | — |
 | 24h | 26.46 | Your case study opens with the wrong hero. | standard_explainer | 3 | 0 | 0 | — | — | — |
 | 7d | 170.01 | Faster drafting just built a bigger queue. | — | 6 | 0 | 0 | — | — | — |
