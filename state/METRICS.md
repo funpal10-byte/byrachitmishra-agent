@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-13T06:29:48+00:00_
+_Fetched 2026-12-13T23:53:41+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **485**
-- Mean reach per post: **9.7**
+- Total reach: **464**
+- Mean reach per post: **9.3**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,10 +18,10 @@ _Fetched 2026-12-13T06:29:48+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
+- **0 sends · 0 saves · 3 reach** — Does your support promise include everywhere?
+- **0 sends · 0 saves · 3 reach** — An empty calendar needs a better interview.
 - **0 sends · 0 saves · 4 reach** — Happy users. An unhappy renewal sponsor.
 - **0 sends · 0 saves · 4 reach** — A big audience can still miss your buyers.
-- **0 sends · 0 saves · 4 reach** — AI copy passes grammar checks but invents facts.
-- **0 sends · 0 saves · 6 reach** — The complaint is logged. Who closes it?
 
 ## Widest reach
 
@@ -35,6 +35,8 @@ _Fetched 2026-12-13T06:29:48+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
+| 2026-12-13 | REELS | 3 | 0 | 0 | 1445 | Does your support promise include everywhere? |
+| 2026-12-13 | FEED | 3 | 0 | 0 | None | An empty calendar needs a better interview. |
 | 2026-12-13 | FEED | 4 | 0 | 0 | None | Happy users. An unhappy renewal sponsor. |
 | 2026-12-12 | FEED | 4 | 0 | 0 | None | A big audience can still miss your buyers. |
 | 2026-12-11 | FEED | 4 | 0 | 0 | None | AI copy passes grammar checks but invents facts. |
@@ -46,7 +48,7 @@ _Fetched 2026-12-13T06:29:48+00:00_
 | 2026-12-04 | REELS | 8 | 0 | 0 | 4046 | Why your brand budget is an inherited guess. |
 | 2026-12-02 | REELS | 6 | 0 | 0 | 4639 | Silence is read as the worst case. |
 | 2026-12-02 | REELS | 8 | 0 | 0 | 1857 | Awareness scores don't touch purchase moments. |
-| 2026-11-30 | FEED | 8 | 0 | 0 | None | Your attribution model is starving your brand. |
+| 2026-11-30 | FEED | 9 | 0 | 0 | None | Your attribution model is starving your brand. |
 | 2026-11-30 | REELS | 6 | 0 | 0 | 1834 | Your launch is ready. Is support? |
 | 2026-11-29 | FEED | 8 | 0 | 0 | None | Two logos. Which name does the buyer trust? |
 | 2026-11-28 | FEED | 8 | 0 | 0 | None | Who publishes when the approver is asleep? |
@@ -83,8 +85,6 @@ _Fetched 2026-12-13T06:29:48+00:00_
 | 2026-10-27 | REELS | 12 | 0 | 0 | 3220 | AI search ignores your ad copy. |
 | 2026-10-26 | FEED | 8 | 0 | 0 | None | Ninety-five percent of buyers are not shopping. |
 | 2026-10-23 | FEED | 8 | 0 | 0 | None | AI drafts faster than your legal team can read. |
-| 2026-10-23 | REELS | 16 | 0 | 0 | 1539 | AI generated copy fails every procurement audit. |
-| 2026-10-22 | REELS | 12 | 0 | 0 | 2893 | ESG reporting will not protect your reputation. |
 
 # Timing experiments
 

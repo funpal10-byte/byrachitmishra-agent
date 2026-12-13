@@ -1,6 +1,72 @@
 {
-  "fetched_at": "2026-12-13T06:29:48+00:00",
+  "fetched_at": "2026-12-13T23:53:41+00:00",
   "posts": [
+    {
+      "id": "18082052399725963",
+      "posted": "2026-12-13T16:24:02+0000",
+      "hook": "Does your support promise include everywhere?",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "reel",
+        "reel_variant": "short_explainer",
+        "reader_decision": {
+          "cluster": "reputation",
+          "key": "customer_promise_audit_worksheet",
+          "question": "How do we systematically find and fix gaps between public marketing claims and actual operational delivery before a launch?",
+          "tool": "Worked support-coverage example: match one promise to verified locations, exceptions, owner and review trigger.",
+          "novelty": "Traces specific sales deck and website claim wordings directly through the operational delivery chain, whereas previous posts focused on crisis communication or procurement audits."
+        },
+        "pillar": "ai_marketing",
+        "hook_words": 6,
+        "hook_characters": 45,
+        "visual_treatment": "visual_explainer",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "19:00"
+        },
+        "duration_seconds": 28,
+        "early_payoff": false
+      },
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": 1445
+    },
+    {
+      "id": "18101190929129525",
+      "posted": "2026-12-13T16:23:35+0000",
+      "hook": "An empty calendar needs a better interview.",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "cluster": "leadership",
+          "key": "executive_linkedin_governance",
+          "question": "How can an executive maintain a useful LinkedIn presence without spending hours writing daily posts or resorting to ghostwritten filler?",
+          "tool": "Interview question set and drafting sequence separating leader meaning from sensitive-fact review.",
+          "novelty": "Details an interview-based drafting workflow and evergreen content territory selection, building upon basic executive governance boundaries."
+        },
+        "pillar": "inside_the_org",
+        "hook_words": 7,
+        "hook_characters": 43,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "10:30"
+        },
+        "duration_seconds": null,
+        "early_payoff": false
+      },
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": null
+    },
     {
       "id": "18223831972355700",
       "posted": "2026-12-13T02:10:12+0000",
@@ -349,7 +415,7 @@
         "duration_seconds": null,
         "early_payoff": false
       },
-      "reach": 8,
+      "reach": 9,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -1278,61 +1344,6 @@
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
-    },
-    {
-      "id": "18016584680958018",
-      "posted": "2026-10-23T04:36:57+0000",
-      "hook": "AI generated copy fails every procurement audit.",
-      "experiment": {
-        "hook_type": "correction",
-        "evidence_type": "practitioner_observation",
-        "format": "reel",
-        "pillar": "ai_marketing",
-        "hook_words": 7,
-        "hook_characters": 48,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "bottleneck",
-        "schedule": {
-          "active": false,
-          "selected_time": "08:30"
-        },
-        "duration_seconds": null,
-        "early_payoff": false
-      },
-      "reach": 16,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": 1539
-    },
-    {
-      "id": "18109680179217119",
-      "posted": "2026-10-22T15:11:07+0000",
-      "hook": "ESG reporting will not protect your reputation.",
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "reel",
-        "pillar": "reputation",
-        "hook_words": 7,
-        "hook_characters": 47,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "comparison",
-        "schedule": {
-          "active": true,
-          "selected_time": "17:00",
-          "candidates": [
-            "13:00",
-            "17:00"
-          ],
-          "week_index": 1
-        },
-        "duration_seconds": null,
-        "early_payoff": false
-      },
-      "reach": 12,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": 2893
     }
   ]
 }
