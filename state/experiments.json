@@ -1,6 +1,39 @@
 {
-  "fetched_at": "2026-12-14T14:20:53+00:00",
+  "fetched_at": "2026-12-15T12:46:38+00:00",
   "posts": [
+    {
+      "id": "17906786235371713",
+      "posted": "2026-12-15T03:05:09+0000",
+      "hook": "Your AI agrees. What did you learn?",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "cluster": "ai_governance",
+          "key": "ai_prompt_disagreement_test",
+          "question": "How can marketers use AI prompts for real strategic work rather than just generating faster content?",
+          "tool": "Copyable positioning stress-test requiring a buyer objection, disputed wording, missing evidence and human verification.",
+          "novelty": "Optimizes for 'disagreement' and 'objection' instead of output volume, preventing the complacency inherent in standard prompt libraries."
+        },
+        "pillar": "b2b_brand",
+        "hook_words": 7,
+        "hook_characters": 35,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "19:00"
+        },
+        "duration_seconds": null,
+        "early_payoff": false
+      },
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": null
+    },
     {
       "id": "17918141670488439",
       "posted": "2026-12-14T06:38:26+0000",
@@ -29,10 +62,10 @@
         "duration_seconds": 36,
         "early_payoff": false
       },
-      "reach": 2,
+      "reach": 5,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 3897
+      "avg_watch_time": 2221
     },
     {
       "id": "18082052399725963",
@@ -62,10 +95,10 @@
         "duration_seconds": 28,
         "early_payoff": false
       },
-      "reach": 7,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 2079
+      "avg_watch_time": 1935
     },
     {
       "id": "18101190929129525",
@@ -260,7 +293,7 @@
         "duration_seconds": 42,
         "early_payoff": false
       },
-      "reach": 3,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 7430
@@ -1327,31 +1360,6 @@
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 3220
-    },
-    {
-      "id": "17894801010440079",
-      "posted": "2026-10-26T19:11:50+0000",
-      "hook": "Ninety-five percent of buyers are not shopping.",
-      "experiment": {
-        "hook_type": "distinction",
-        "evidence_type": "source",
-        "format": "carousel",
-        "pillar": "b2b_brand",
-        "hook_words": 7,
-        "hook_characters": 47,
-        "visual_treatment": "carousel",
-        "cover_visual": "",
-        "schedule": {
-          "active": false,
-          "selected_time": "19:00"
-        },
-        "duration_seconds": null,
-        "early_payoff": false
-      },
-      "reach": 8,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": null
     }
   ]
 }

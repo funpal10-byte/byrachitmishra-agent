@@ -1,10 +1,10 @@
 # Metrics
 
-_Fetched 2026-12-14T14:20:53+00:00_
+_Fetched 2026-12-15T12:46:38+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **465**
+- Total reach: **467**
 - Mean reach per post: **9.3**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
@@ -18,10 +18,10 @@ _Fetched 2026-12-14T14:20:53+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 2 reach** — “Reliable” needs more than a warmer tone.
-- **0 sends · 0 saves · 7 reach** — Does your support promise include everywhere?
+- **0 sends · 0 saves · 5 reach** — Your AI agrees. What did you learn?
+- **0 sends · 0 saves · 5 reach** — “Reliable” needs more than a warmer tone.
+- **0 sends · 0 saves · 8 reach** — Does your support promise include everywhere?
 - **0 sends · 0 saves · 6 reach** — An empty calendar needs a better interview.
-- **0 sends · 0 saves · 4 reach** — Happy users. An unhappy renewal sponsor.
 
 ## Widest reach
 
@@ -35,14 +35,15 @@ _Fetched 2026-12-14T14:20:53+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-14 | REELS | 2 | 0 | 0 | 3897 | “Reliable” needs more than a warmer tone. |
-| 2026-12-13 | REELS | 7 | 0 | 0 | 2079 | Does your support promise include everywhere? |
+| 2026-12-15 | FEED | 5 | 0 | 0 | None | Your AI agrees. What did you learn? |
+| 2026-12-14 | REELS | 5 | 0 | 0 | 2221 | “Reliable” needs more than a warmer tone. |
+| 2026-12-13 | REELS | 8 | 0 | 0 | 1935 | Does your support promise include everywhere? |
 | 2026-12-13 | FEED | 6 | 0 | 0 | None | An empty calendar needs a better interview. |
 | 2026-12-13 | FEED | 4 | 0 | 0 | None | Happy users. An unhappy renewal sponsor. |
 | 2026-12-12 | FEED | 4 | 0 | 0 | None | A big audience can still miss your buyers. |
 | 2026-12-11 | FEED | 4 | 0 | 0 | None | AI copy passes grammar checks but invents facts. |
 | 2026-12-11 | REELS | 6 | 0 | 0 | 2779 | The complaint is logged. Who closes it? |
-| 2026-12-11 | REELS | 3 | 0 | 0 | 7430 | Your quarter is full. What will it decide? |
+| 2026-12-11 | REELS | 4 | 0 | 0 | 7430 | Your quarter is full. What will it decide? |
 | 2026-12-11 | REELS | 3 | 0 | 0 | 4063 | Your case study opens with the wrong hero. |
 | 2026-12-04 | FEED | 5 | 0 | 0 | None | Can your buyer defend the recommendation? |
 | 2026-12-04 | REELS | 6 | 0 | 0 | 2294 | Faster drafting just built a bigger queue. |
@@ -84,7 +85,6 @@ _Fetched 2026-12-14T14:20:53+00:00_
 | 2026-10-29 | REELS | 17 | 0 | 0 | 1659 | Holding back bad news costs B2B trust. |
 | 2026-10-28 | REELS | 16 | 0 | 0 | 2668 | ESG claims fail without trade-offs. |
 | 2026-10-27 | REELS | 12 | 0 | 0 | 3220 | AI search ignores your ad copy. |
-| 2026-10-26 | FEED | 8 | 0 | 0 | None | Ninety-five percent of buyers are not shopping. |
 
 # Timing experiments
 
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 30.14 | “Reliable” needs more than a warmer tone. | standard_explainer | 5 | 0 | 0 | 2.2s / 36s | — | — |
 | 24h | 35.24 | AI copy passes grammar checks but invents facts. | FEED | 4 | 0 | 0 | — | 0 | 0 |
 | 24h | 35.25 | The complaint is logged. Who closes it? | short_explainer | 6 | 0 | 0 | 2.8s / 28s | — | — |
 | 24h | 26.45 | Your quarter is full. What will it decide? | standard_explainer | 3 | 0 | 0 | — | — | — |
