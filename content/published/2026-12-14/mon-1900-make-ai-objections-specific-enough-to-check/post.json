@@ -12,7 +12,7 @@
   ],
   "hook_reason": "Connects a concrete reader situation to the complete visible working tool, without an unsupported outcome promise.",
   "content_version": 4,
-  "status": "approved",
+  "status": "published",
   "scheduled_for": "2026-12-14T19:00:00+05:30",
   "caption": "Your AI agrees. What did you learn?\n\nAI prompts for marketers can do more than produce another draft. Ask the model to identify a specific weakness, then require a way to check it.\n\nThe slides contain a copyable positioning stress-test adapted from the blog. Keep the objection, the exact wording and the missing evidence together.\n\nA model can invent criticism as easily as praise. Verify its objections before changing strategy, and use only information your organisation permits you to share.\n\nRead the source: https://www.rachitmishra.in/2026/09/28/ai-prompts-for-marketers/",
   "alt_text": "Make AI objections specific enough to check; a visual working guide.",
@@ -264,5 +264,7 @@
     "video_sample_seconds": [],
     "grid_crop_reviewed": true,
     "review_notes": "Inspected all rendered carousel slides, every Reel beat midpoint and square/3:4 cover crops. Checked contrast, clipping, payoff completeness and decoded non-silent Reel audio."
-  }
+  },
+  "published_at": "2026-12-15T08:35:14.140463+05:30",
+  "media_id": "17906786235371713"
 }
