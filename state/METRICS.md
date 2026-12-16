@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-16T07:43:38+00:00_
+_Fetched 2026-12-16T18:59:09+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **460**
-- Mean reach per post: **9.2**
+- Total reach: **453**
+- Mean reach per post: **9.1**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,10 +18,10 @@ _Fetched 2026-12-16T07:43:38+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
+- **0 sends · 0 saves · 9 reach** — One dashboard. Three different questions.
 - **0 sends · 0 saves · 3 reach** — Nobody uses it. Why renew it?
 - **0 sends · 0 saves · 7 reach** — Your AI agrees. What did you learn?
 - **0 sends · 0 saves · 5 reach** — “Reliable” needs more than a warmer tone.
-- **0 sends · 0 saves · 8 reach** — Does your support promise include everywhere?
 
 ## Widest reach
 
@@ -35,6 +35,7 @@ _Fetched 2026-12-16T07:43:38+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
+| 2026-12-16 | REELS | 9 | 0 | 0 | 3570 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 3 | 0 | 0 | 2009 | Nobody uses it. Why renew it? |
 | 2026-12-15 | FEED | 7 | 0 | 0 | None | Your AI agrees. What did you learn? |
 | 2026-12-14 | REELS | 5 | 0 | 0 | 2221 | “Reliable” needs more than a warmer tone. |
@@ -84,11 +85,10 @@ _Fetched 2026-12-16T07:43:38+00:00_
 | 2026-11-02 | FEED | 8 | 0 | 0 | None | Fluent writing is not evidence of a true claim. |
 | 2026-10-30 | REELS | 20 | 0 | 0 | 2608 | 90% of AI risk sits in your vendor contract. |
 | 2026-10-29 | REELS | 17 | 0 | 0 | 1659 | Holding back bad news costs B2B trust. |
-| 2026-10-28 | REELS | 16 | 0 | 0 | 2668 | ESG claims fail without trade-offs. |
 
 # Timing experiments
 
-Not enough comparable posts yet. The agent will report a window only after it has at least three observations.
+Not enough comparable posts yet. The agent will report a window only after it has at least three observations from posts published within 30 minutes of their planned slot.
 
 ## 24-hour and seven-day snapshots
 
@@ -100,8 +100,8 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 30.14 | “Reliable” needs more than a warmer tone. | standard_explainer | 5 | 0 | 0 | 2.2s / 36s | — | — |
 | 24h | 35.24 | AI copy passes grammar checks but invents facts. | FEED | 4 | 0 | 0 | — | 0 | 0 |
 | 24h | 35.25 | The complaint is logged. Who closes it? | short_explainer | 6 | 0 | 0 | 2.8s / 28s | — | — |
-| 24h | 26.45 | Your quarter is full. What will it decide? | standard_explainer | 3 | 0 | 0 | — | — | — |
-| 24h | 26.46 | Your case study opens with the wrong hero. | standard_explainer | 3 | 0 | 0 | — | — | — |
+| 24h | 26.45 | Your quarter is full. What will it decide? | standard_explainer | 3 | 0 | 0 | 7.4s / 42s | — | — |
+| 24h | 26.46 | Your case study opens with the wrong hero. | standard_explainer | 3 | 0 | 0 | 4.1s / 41s | — | — |
 | 7d | 170.01 | Faster drafting just built a bigger queue. | — | 6 | 0 | 0 | — | — | — |
 | 7d | 170.03 | Why your brand budget is an inherited guess. | — | 8 | 0 | 0 | — | — | — |
 | 24h | 28.4 | Your attribution model is starving your brand. | FEED | 5 | 0 | 0 | — | — | — |

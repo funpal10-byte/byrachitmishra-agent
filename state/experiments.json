@@ -1,6 +1,40 @@
 {
-  "fetched_at": "2026-12-16T07:43:38+00:00",
+  "fetched_at": "2026-12-16T18:59:09+00:00",
   "posts": [
+    {
+      "id": "18348230818256888",
+      "posted": "2026-12-16T10:46:12+0000",
+      "hook": "One dashboard. Three different questions.",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "reel",
+        "reel_variant": "standard_explainer",
+        "reader_decision": {
+          "cluster": "measurement",
+          "key": "attribution_stack_model",
+          "question": "How do we measure marketing performance when multi-touch attribution no longer produces defensible data?",
+          "tool": "Question-to-method map distinguishing allocation modelling, designed incrementality tests and directional search tracking.",
+          "novelty": "Replaces a single, broken attribution model with three distinct layers that use different frequencies and data types."
+        },
+        "pillar": "reputation",
+        "hook_words": 5,
+        "hook_characters": 41,
+        "visual_treatment": "visual_explainer",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "08:30"
+        },
+        "duration_seconds": 37,
+        "early_payoff": false,
+        "scheduled_for": "2026-12-16T08:30:00+05:30"
+      },
+      "reach": 9,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": 3570
+    },
     {
       "id": "18118283369131534",
       "posted": "2026-12-15T23:36:04+0000",
@@ -27,7 +61,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": 30,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-15T19:00:00+05:30"
       },
       "reach": 3,
       "saved": 0,
@@ -60,7 +95,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-14T19:00:00+05:30"
       },
       "reach": 7,
       "saved": 0,
@@ -93,7 +129,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": 36,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-13T19:00:00+05:30"
       },
       "reach": 5,
       "saved": 0,
@@ -126,7 +163,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": 28,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-13T14:00:00+05:30"
       },
       "reach": 8,
       "saved": 0,
@@ -159,7 +197,8 @@
           "selected_time": "10:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-13T10:30:00+05:30"
       },
       "reach": 6,
       "saved": 0,
@@ -192,7 +231,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-12T19:00:00+05:30"
       },
       "reach": 4,
       "saved": 0,
@@ -225,7 +265,8 @@
           "selected_time": "10:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-12T10:30:00+05:30"
       },
       "reach": 4,
       "saved": 0,
@@ -258,7 +299,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-11T19:00:00+05:30"
       },
       "reach": 4,
       "saved": 0,
@@ -291,7 +333,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": 28,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-11T13:00:00+05:30"
       },
       "reach": 6,
       "saved": 0,
@@ -324,7 +367,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": 42,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-11T08:30:00+05:30"
       },
       "reach": 4,
       "saved": 0,
@@ -357,7 +401,8 @@
           "selected_time": "13:00"
         },
         "duration_seconds": 41,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-10T13:00:00+05:30"
       },
       "reach": 3,
       "saved": 0,
@@ -382,7 +427,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-04T19:00:00+05:30"
       },
       "reach": 5,
       "saved": 0,
@@ -407,7 +453,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-04T08:30:00+05:30"
       },
       "reach": 6,
       "saved": 0,
@@ -437,7 +484,8 @@
           "week_index": 1
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-03T17:00:00+05:30"
       },
       "reach": 8,
       "saved": 0,
@@ -462,7 +510,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-02T08:30:00+05:30"
       },
       "reach": 6,
       "saved": 0,
@@ -487,7 +536,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-12-01T19:00:00+05:30"
       },
       "reach": 8,
       "saved": 0,
@@ -512,7 +562,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-30T19:00:00+05:30"
       },
       "reach": 9,
       "saved": 0,
@@ -537,7 +588,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-30T08:30:00+05:30"
       },
       "reach": 6,
       "saved": 0,
@@ -562,7 +614,8 @@
           "selected_time": "10:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-29T10:30:00+05:30"
       },
       "reach": 8,
       "saved": 0,
@@ -587,7 +640,8 @@
           "selected_time": "10:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-28T10:30:00+05:30"
       },
       "reach": 8,
       "saved": 0,
@@ -612,7 +666,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-27T19:00:00+05:30"
       },
       "reach": 9,
       "saved": 0,
@@ -637,7 +692,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-27T08:30:00+05:30"
       },
       "reach": 9,
       "saved": 0,
@@ -667,7 +723,8 @@
           "week_index": 0
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-26T13:00:00+05:30"
       },
       "reach": 26,
       "saved": 0,
@@ -692,7 +749,8 @@
           "selected_time": "20:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-25T20:00:00+05:30"
       },
       "reach": 8,
       "saved": 0,
@@ -717,7 +775,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-25T08:30:00+05:30"
       },
       "reach": 8,
       "saved": 0,
@@ -742,7 +801,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-24T19:00:00+05:30"
       },
       "reach": 8,
       "saved": 0,
@@ -767,7 +827,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-23T19:00:00+05:30"
       },
       "reach": 9,
       "saved": 0,
@@ -792,7 +853,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-23T08:30:00+05:30"
       },
       "reach": 11,
       "saved": 0,
@@ -817,7 +879,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-20T08:30:00+05:30"
       },
       "reach": 14,
       "saved": 0,
@@ -847,7 +910,8 @@
           "week_index": 1
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-19T17:00:00+05:30"
       },
       "reach": 12,
       "saved": 0,
@@ -872,7 +936,8 @@
           "selected_time": "20:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-18T20:00:00+05:30"
       },
       "reach": 7,
       "saved": 0,
@@ -897,7 +962,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-18T08:30:00+05:30"
       },
       "reach": 7,
       "saved": 0,
@@ -922,7 +988,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-17T19:00:00+05:30"
       },
       "reach": 13,
       "saved": 0,
@@ -947,7 +1014,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-16T19:00:00+05:30"
       },
       "reach": 8,
       "saved": 0,
@@ -972,7 +1040,8 @@
           "selected_time": "10:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-15T10:30:00+05:30"
       },
       "reach": 10,
       "saved": 0,
@@ -997,7 +1066,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-13T19:00:00+05:30"
       },
       "reach": 7,
       "saved": 0,
@@ -1022,7 +1092,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-13T08:30:00+05:30"
       },
       "reach": 8,
       "saved": 0,
@@ -1052,7 +1123,8 @@
           "week_index": 0
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-12T13:00:00+05:30"
       },
       "reach": 24,
       "saved": 1,
@@ -1077,7 +1149,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-11T08:30:00+05:30"
       },
       "reach": 11,
       "saved": 0,
@@ -1102,7 +1175,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-10T19:00:00+05:30"
       },
       "reach": 8,
       "saved": 0,
@@ -1127,7 +1201,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-09T19:00:00+05:30"
       },
       "reach": 9,
       "saved": 0,
@@ -1152,7 +1227,8 @@
           "selected_time": "10:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-08T10:30:00+05:30"
       },
       "reach": 5,
       "saved": 0,
@@ -1177,7 +1253,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-06T08:30:00+05:30"
       },
       "reach": 9,
       "saved": 0,
@@ -1207,7 +1284,8 @@
           "week_index": 1
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-05T17:00:00+05:30"
       },
       "reach": 23,
       "saved": 0,
@@ -1232,7 +1310,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-04T08:30:00+05:30"
       },
       "reach": 9,
       "saved": 0,
@@ -1257,7 +1336,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-03T19:00:00+05:30"
       },
       "reach": 9,
       "saved": 0,
@@ -1282,7 +1362,8 @@
           "selected_time": "19:00"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-11-02T19:00:00+05:30"
       },
       "reach": 8,
       "saved": 0,
@@ -1307,7 +1388,8 @@
           "selected_time": "08:30"
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-10-30T08:30:00+05:30"
       },
       "reach": 20,
       "saved": 0,
@@ -1337,37 +1419,13 @@
           "week_index": 0
         },
         "duration_seconds": null,
-        "early_payoff": false
+        "early_payoff": false,
+        "scheduled_for": "2026-10-29T13:00:00+05:30"
       },
       "reach": 17,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 1659
-    },
-    {
-      "id": "17959095666255367",
-      "posted": "2026-10-28T08:19:13+0000",
-      "hook": "ESG claims fail without trade-offs.",
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "reel",
-        "pillar": "reputation",
-        "hook_words": 5,
-        "hook_characters": 35,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "checklist",
-        "schedule": {
-          "active": false,
-          "selected_time": "08:30"
-        },
-        "duration_seconds": null,
-        "early_payoff": false
-      },
-      "reach": 16,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": 2668
     }
   ]
 }
