@@ -1,15 +1,70 @@
 {
-  "fetched_at": "2026-12-15T12:46:38+00:00",
+  "fetched_at": "2026-12-16T07:43:38+00:00",
   "count": 50,
   "posts": [
+    {
+      "id": "18118283369131534",
+      "posted": "2026-12-15T23:36:04+0000",
+      "type": "REELS",
+      "permalink": "https://www.instagram.com/reel/Dg_ONvtqSEf/",
+      "hook": "Nobody uses it. Why renew it?",
+      "reach": 3,
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "profile_visits": null,
+      "follows": null,
+      "avg_watch_time": 2009,
+      "total_watch_time": 8037,
+      "watch_time_unit": "milliseconds",
+      "available_metrics": [
+        "comments",
+        "ig_reels_avg_watch_time",
+        "ig_reels_video_view_total_time",
+        "likes",
+        "reach",
+        "saved",
+        "shares",
+        "total_interactions",
+        "views"
+      ],
+      "distribution": "unknown",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "reel",
+        "reel_variant": "short_explainer",
+        "reader_decision": {
+          "cluster": "commercial",
+          "key": "martech_stack_audit",
+          "question": "How do we identify which martech tools to cut without relying solely on feature comparisons?",
+          "tool": "Renewal audit row connecting the supported decision, usage evidence, overlap, business dependency and agreed migration.",
+          "novelty": "Shifts focus from tool features to whether the underlying organizational decision still exists."
+        },
+        "pillar": "ai_marketing",
+        "hook_words": 6,
+        "hook_characters": 29,
+        "visual_treatment": "visual_explainer",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "19:00"
+        },
+        "duration_seconds": 30,
+        "early_payoff": false
+      }
+    },
     {
       "id": "17906786235371713",
       "posted": "2026-12-15T03:05:09+0000",
       "type": "FEED",
       "permalink": "https://www.instagram.com/p/Dg9BYv-EYKW/",
       "hook": "Your AI agrees. What did you learn?",
-      "reach": 5,
-      "views": 13,
+      "reach": 7,
+      "views": 18,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -2410,53 +2465,6 @@
         "schedule": {
           "active": false,
           "selected_time": "08:30"
-        },
-        "duration_seconds": null,
-        "early_payoff": false
-      }
-    },
-    {
-      "id": "17988210486080746",
-      "posted": "2026-10-27T16:28:28+0000",
-      "type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DfASTmuE8Rp/",
-      "hook": "AI search ignores your ad copy.",
-      "reach": 12,
-      "views": 15,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0,
-      "profile_visits": null,
-      "follows": null,
-      "avg_watch_time": 3220,
-      "total_watch_time": 38651,
-      "watch_time_unit": "milliseconds",
-      "available_metrics": [
-        "comments",
-        "ig_reels_avg_watch_time",
-        "ig_reels_video_view_total_time",
-        "likes",
-        "reach",
-        "saved",
-        "shares",
-        "total_interactions",
-        "views"
-      ],
-      "distribution": "unknown",
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "reel",
-        "pillar": "ai_marketing",
-        "hook_words": 6,
-        "hook_characters": 31,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "comparison",
-        "schedule": {
-          "active": false,
-          "selected_time": "19:00"
         },
         "duration_seconds": null,
         "early_payoff": false

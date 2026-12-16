@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-15T12:46:38+00:00_
+_Fetched 2026-12-16T07:43:38+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **467**
-- Mean reach per post: **9.3**
+- Total reach: **460**
+- Mean reach per post: **9.2**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,10 +18,10 @@ _Fetched 2026-12-15T12:46:38+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 5 reach** — Your AI agrees. What did you learn?
+- **0 sends · 0 saves · 3 reach** — Nobody uses it. Why renew it?
+- **0 sends · 0 saves · 7 reach** — Your AI agrees. What did you learn?
 - **0 sends · 0 saves · 5 reach** — “Reliable” needs more than a warmer tone.
 - **0 sends · 0 saves · 8 reach** — Does your support promise include everywhere?
-- **0 sends · 0 saves · 6 reach** — An empty calendar needs a better interview.
 
 ## Widest reach
 
@@ -35,7 +35,8 @@ _Fetched 2026-12-15T12:46:38+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-15 | FEED | 5 | 0 | 0 | None | Your AI agrees. What did you learn? |
+| 2026-12-15 | REELS | 3 | 0 | 0 | 2009 | Nobody uses it. Why renew it? |
+| 2026-12-15 | FEED | 7 | 0 | 0 | None | Your AI agrees. What did you learn? |
 | 2026-12-14 | REELS | 5 | 0 | 0 | 2221 | “Reliable” needs more than a warmer tone. |
 | 2026-12-13 | REELS | 8 | 0 | 0 | 1935 | Does your support promise include everywhere? |
 | 2026-12-13 | FEED | 6 | 0 | 0 | None | An empty calendar needs a better interview. |
@@ -84,7 +85,6 @@ _Fetched 2026-12-15T12:46:38+00:00_
 | 2026-10-30 | REELS | 20 | 0 | 0 | 2608 | 90% of AI risk sits in your vendor contract. |
 | 2026-10-29 | REELS | 17 | 0 | 0 | 1659 | Holding back bad news costs B2B trust. |
 | 2026-10-28 | REELS | 16 | 0 | 0 | 2668 | ESG claims fail without trade-offs. |
-| 2026-10-27 | REELS | 12 | 0 | 0 | 3220 | AI search ignores your ad copy. |
 
 # Timing experiments
 
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 28.64 | Your AI agrees. What did you learn? | FEED | 7 | 0 | 0 | — | 0 | 0 |
 | 24h | 30.14 | “Reliable” needs more than a warmer tone. | standard_explainer | 5 | 0 | 0 | 2.2s / 36s | — | — |
 | 24h | 35.24 | AI copy passes grammar checks but invents facts. | FEED | 4 | 0 | 0 | — | 0 | 0 |
 | 24h | 35.25 | The complaint is logged. Who closes it? | short_explainer | 6 | 0 | 0 | 2.8s / 28s | — | — |
