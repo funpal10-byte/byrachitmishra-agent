@@ -36,10 +36,18 @@ def _url(path: str) -> str:
 
 def _post(path: str, params: dict) -> dict:
     params = {**params, "access_token": config.IG_ACCESS_TOKEN}
-    r = requests.post(_url(path), data=params, timeout=TIMEOUT)
-    if r.status_code >= 400:
-        raise PublishError(f"{r.status_code} on {path}: {r.text}")
-    return r.json()
+    # Retrying container creation can leave an unused container, but cannot
+    # publish a duplicate. A failed media_publish must be reconciled first.
+    waits = (5, 15, None) if path.endswith('/media') else (None,)
+    for wait in waits:
+        response = requests.post(_url(path), data=params, timeout=TIMEOUT)
+        if response.status_code < 400:
+            return response.json()
+        if wait is not None and response.status_code in {500, 502, 503, 504}:
+            print(f"[publish] Instagram container creation returned {response.status_code}; retrying in {wait}s")
+            time.sleep(wait)
+            continue
+        raise PublishError(f"{response.status_code} on {path}: {response.text}")
 
 
 def _get(path: str, params: dict) -> dict:

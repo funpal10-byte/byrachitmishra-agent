@@ -1,6 +1,6 @@
 name: Publish what's due
 
-# Every half hour. Each run checks content/approved for posts whose scheduled time has
+# Every 15 minutes, offset from the hour. Each run checks content/approved for posts whose scheduled time has
 # passed and publishes them. Harmless when nothing is due.
 #
 # Until you set the PUBLISH_ENABLED repository variable to "true", this is a
@@ -8,7 +8,7 @@ name: Publish what's due
 # that way for a couple of weeks.
 on:
   schedule:
-    - cron: "0,30 * * * *"
+    - cron: "3,18,33,48 * * * *"
   workflow_dispatch:
     inputs:
       force:

@@ -349,6 +349,13 @@ def main() -> int:
     data = collect(args.limit)
     if not args.dry_run:
         observations = save_observations(data, STATE/'observations')
+        # Restore schedule metadata for older snapshots in memory. Keep the
+        # original measured values and observation files intact.
+        schedules, _ = experiments.published_metadata(ROOT / "content" / "published")
+        for row in observations:
+            match = schedules.get(str(row.get("id") or ""))
+            if match and match.get("scheduled_for"):
+                row['experiment'] = {**(row.get('experiment') or {}), **match}
         data['timing'] = experiments.timing_recommendations(observations)
     md = summarise(data)
     if not args.dry_run:

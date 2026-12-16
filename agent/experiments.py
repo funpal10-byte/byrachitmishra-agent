@@ -114,7 +114,7 @@ def published_metadata(content_root: Path) -> tuple[dict[str, dict], dict[str, d
                     "duration_seconds": post.get("duration_seconds"),
                     "early_payoff": post.get("early_payoff", False)}
         if media_id := str(post.get("media_id") or ""):
-            by_id[media_id] = metadata
+            by_id[media_id] = {**metadata, "scheduled_for": post.get("scheduled_for")}
         caption = post.get("caption") or ""
         if first_line := normalise(caption.splitlines()[0] if caption else post.get("hook", "")):
             by_hook[first_line] = metadata
@@ -146,16 +146,22 @@ def timing_recommendations(rows: list[dict], min_samples: int = 3) -> list[dict]
     for row in rows:
         if any(row.get(k) is None for k in ('reach','saved','shares')) or not row.get('reach'):
             continue
+        metadata = row.get("experiment")
+        metadata = metadata if isinstance(metadata, dict) else {}
+        if row.get('measurement_window') not in {'24h', '7d'}:
+            continue
         try:
             posted = datetime.fromisoformat(str(row.get("posted") or "").replace("Z", "+00:00"))
+            scheduled = datetime.fromisoformat(str(metadata.get("scheduled_for") or "").replace("Z", "+00:00"))
         except ValueError:
+            continue
+        if posted.utcoffset() is None or scheduled.utcoffset() is None:
+            continue
+        if not timedelta(0) <= posted - scheduled <= timedelta(minutes=30):
             continue
         # India has no daylight-saving changes, so a fixed offset is both
         # correct and portable to minimal Windows/Python installations.
-        posted = posted.astimezone(IST)
-        metadata = row.get("experiment")
-        metadata = metadata if isinstance(metadata, dict) else {}
-        label = posted.strftime("%a %H:00")
+        label = scheduled.astimezone(IST).strftime("%a %H:%M")
         label += f" · {row.get('measurement_window','unknown age')} / {row.get('distribution','unknown')} distribution"
         if metadata.get("pillar") and metadata.get("format"):
             label += f" · {metadata['pillar']}/{metadata['format']}"
@@ -185,13 +191,14 @@ def timing_markdown(recommendations: list[dict]) -> str:
         return (
             "# Timing experiments\n\n"
             "Not enough comparable posts yet. The agent will report a window only "
-            "after it has at least three observations.\n"
+            "after it has at least three observations from posts published within 30 minutes of their planned slot.\n"
         )
     lines = [
         "# Timing experiments",
         "",
         "These are descriptive results, not automatic schedule changes. Compare "
-        "windows only after enough like-for-like posts exist.",
+        "windows only after enough like-for-like posts exist. Posts published before their "
+        "slot or over 30 minutes late are excluded.",
         "",
         "| IST window | Posts | Median saves + shares / 1,000 reach | Mean Reel watch time (ms) |",
         "|---|---:|---:|---:|",
