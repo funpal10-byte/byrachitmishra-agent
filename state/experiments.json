@@ -1,6 +1,45 @@
 {
-  "fetched_at": "2026-12-17T11:01:05+00:00",
+  "fetched_at": "2026-12-17T17:57:34+00:00",
   "posts": [
+    {
+      "id": "17981202399153621",
+      "posted": "2026-12-17T16:54:33+0000",
+      "hook": "The credit note closed. Did the issue?",
+      "experiment": {
+        "hook_type": "distinction",
+        "evidence_type": "source",
+        "format": "reel",
+        "reel_variant": "standard_explainer",
+        "reader_decision": {
+          "cluster": "customer_experience",
+          "key": "b2b_service_recovery_brief",
+          "question": "How do we manage B2B account failures so they retain the contract rather than just appeasing one unhappy buyer?",
+          "tool": "Stakeholder recovery brief connecting the commercial remedy, process owner, shared record and follow-up evidence.",
+          "novelty": "Replaces single-gesture consumer apologies with a documented sequence designed for multiple buying committee stakeholders."
+        },
+        "pillar": "reputation",
+        "hook_words": 7,
+        "hook_characters": 38,
+        "visual_treatment": "visual_explainer",
+        "cover_visual": "",
+        "schedule": {
+          "active": true,
+          "selected_time": "17:00",
+          "candidates": [
+            "13:00",
+            "17:00"
+          ],
+          "week_index": 1
+        },
+        "duration_seconds": 43,
+        "early_payoff": false,
+        "scheduled_for": "2026-12-17T17:00:00+05:30"
+      },
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": 0
+    },
     {
       "id": "18120506261275519",
       "posted": "2026-12-16T23:25:41+0000",
@@ -30,7 +69,7 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-16T20:00:00+05:30"
       },
-      "reach": 3,
+      "reach": 5,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -1403,32 +1442,6 @@
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
-    },
-    {
-      "id": "18453413956133973",
-      "posted": "2026-10-30T07:01:08+0000",
-      "hook": "90% of AI risk sits in your vendor contract.",
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "reel",
-        "pillar": "ai_marketing",
-        "hook_words": 9,
-        "hook_characters": 44,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "checklist",
-        "schedule": {
-          "active": false,
-          "selected_time": "08:30"
-        },
-        "duration_seconds": null,
-        "early_payoff": false,
-        "scheduled_for": "2026-10-30T08:30:00+05:30"
-      },
-      "reach": 20,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": 2608
     }
   ]
 }

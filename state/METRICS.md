@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-17T11:01:05+00:00_
+_Fetched 2026-12-17T17:57:34+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **442**
-- Mean reach per post: **8.8**
+- Total reach: **424**
+- Mean reach per post: **8.5**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,24 +18,25 @@ _Fetched 2026-12-17T11:01:05+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 3 reach** — Slide ten finally asks for the money.
+- **0 sends · 0 saves · 0 reach** — The credit note closed. Did the issue?
+- **0 sends · 0 saves · 5 reach** — Slide ten finally asks for the money.
 - **0 sends · 0 saves · 12 reach** — One dashboard. Three different questions.
 - **0 sends · 0 saves · 3 reach** — Nobody uses it. Why renew it?
-- **0 sends · 0 saves · 7 reach** — Your AI agrees. What did you learn?
 
 ## Widest reach
 
 - **26** — Is a 3-point brand lift just noise?
 - **24** — A generic statement doubles crisis damage.
 - **23** — Reputation is insurance against vendor risk.
-- **20** — 90% of AI risk sits in your vendor contract.
 - **14** — Deploying AI without redlines is a liability.
+- **13** — AI search ignores your official website.
 
 ## Every post
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-16 | FEED | 3 | 0 | 0 | None | Slide ten finally asks for the money. |
+| 2026-12-17 | REELS | 0 | 0 | 0 | 0 | The credit note closed. Did the issue? |
+| 2026-12-16 | FEED | 5 | 0 | 0 | None | Slide ten finally asks for the money. |
 | 2026-12-16 | REELS | 12 | 0 | 0 | 2965 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 3 | 0 | 0 | 2009 | Nobody uses it. Why renew it? |
 | 2026-12-15 | FEED | 7 | 0 | 0 | None | Your AI agrees. What did you learn? |
@@ -84,7 +85,6 @@ _Fetched 2026-12-17T11:01:05+00:00_
 | 2026-11-04 | REELS | 9 | 0 | 0 | 2525 | Your supply chain is ruining your ESG trust. |
 | 2026-11-03 | REELS | 9 | 0 | 0 | 1924 | Faster drafting creates a slower approval queue. |
 | 2026-11-02 | FEED | 8 | 0 | 0 | None | Fluent writing is not evidence of a true claim. |
-| 2026-10-30 | REELS | 20 | 0 | 0 | 2608 | 90% of AI risk sits in your vendor contract. |
 
 # Timing experiments
 
