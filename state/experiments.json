@@ -1,6 +1,40 @@
 {
-  "fetched_at": "2026-12-16T18:59:09+00:00",
+  "fetched_at": "2026-12-17T01:27:20+00:00",
   "posts": [
+    {
+      "id": "18120506261275519",
+      "posted": "2026-12-16T23:25:41+0000",
+      "hook": "Slide ten finally asks for the money.",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "cluster": "leadership",
+          "key": "board_presentation_template",
+          "question": "How do we present marketing spend to a skeptical board without getting stuck in campaign-level detail?",
+          "tool": "Board decision template linking an approval request to its alternative, evidence, underperformance response and checkpoint.",
+          "novelty": "Moves the 'ask' to the first slide and renames brand vs activation spend as a rupee-value allocation, preventing line-item cutting."
+        },
+        "pillar": "ai_in_practice",
+        "hook_words": 7,
+        "hook_characters": 37,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "20:00"
+        },
+        "duration_seconds": null,
+        "early_payoff": false,
+        "scheduled_for": "2026-12-16T20:00:00+05:30"
+      },
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": null
+    },
     {
       "id": "18348230818256888",
       "posted": "2026-12-16T10:46:12+0000",
@@ -1395,37 +1429,6 @@
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 2608
-    },
-    {
-      "id": "18136473676759509",
-      "posted": "2026-10-29T14:09:23+0000",
-      "hook": "Holding back bad news costs B2B trust.",
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "reel",
-        "pillar": "reputation",
-        "hook_words": 7,
-        "hook_characters": 38,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "checklist",
-        "schedule": {
-          "active": true,
-          "selected_time": "13:00",
-          "candidates": [
-            "13:00",
-            "17:00"
-          ],
-          "week_index": 0
-        },
-        "duration_seconds": null,
-        "early_payoff": false,
-        "scheduled_for": "2026-10-29T13:00:00+05:30"
-      },
-      "reach": 17,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": 1659
     }
   ]
 }
