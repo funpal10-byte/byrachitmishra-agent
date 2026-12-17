@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-17T01:27:20+00:00_
+_Fetched 2026-12-17T11:01:05+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **436**
-- Mean reach per post: **8.7**
+- Total reach: **442**
+- Mean reach per post: **8.8**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,8 +18,8 @@ _Fetched 2026-12-17T01:27:20+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 0 reach** — Slide ten finally asks for the money.
-- **0 sends · 0 saves · 9 reach** — One dashboard. Three different questions.
+- **0 sends · 0 saves · 3 reach** — Slide ten finally asks for the money.
+- **0 sends · 0 saves · 12 reach** — One dashboard. Three different questions.
 - **0 sends · 0 saves · 3 reach** — Nobody uses it. Why renew it?
 - **0 sends · 0 saves · 7 reach** — Your AI agrees. What did you learn?
 
@@ -35,8 +35,8 @@ _Fetched 2026-12-17T01:27:20+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-16 | FEED | 0 | 0 | 0 | None | Slide ten finally asks for the money. |
-| 2026-12-16 | REELS | 9 | 0 | 0 | 3570 | One dashboard. Three different questions. |
+| 2026-12-16 | FEED | 3 | 0 | 0 | None | Slide ten finally asks for the money. |
+| 2026-12-16 | REELS | 12 | 0 | 0 | 2965 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 3 | 0 | 0 | 2009 | Nobody uses it. Why renew it? |
 | 2026-12-15 | FEED | 7 | 0 | 0 | None | Your AI agrees. What did you learn? |
 | 2026-12-14 | REELS | 5 | 0 | 0 | 2221 | “Reliable” needs more than a warmer tone. |
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 24.25 | One dashboard. Three different questions. | standard_explainer | 12 | 0 | 0 | 3.0s / 37s | — | — |
 | 24h | 25.85 | Nobody uses it. Why renew it? | short_explainer | 3 | 0 | 0 | 2.0s / 30s | — | — |
 | 24h | 28.64 | Your AI agrees. What did you learn? | FEED | 7 | 0 | 0 | — | 0 | 0 |
 | 24h | 30.14 | “Reliable” needs more than a warmer tone. | standard_explainer | 5 | 0 | 0 | 2.2s / 36s | — | — |
