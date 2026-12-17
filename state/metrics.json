@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T17:57:34+00:00",
+  "fetched_at": "2026-12-17T23:41:12+00:00",
   "count": 50,
   "posts": [
     {
@@ -8,8 +8,8 @@
       "type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhDpzbwR_wR/",
       "hook": "The credit note closed. Did the issue?",
-      "reach": 0,
-      "views": 0,
+      "reach": 3,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -17,8 +17,8 @@
       "total_interactions": 0,
       "profile_visits": null,
       "follows": null,
-      "avg_watch_time": 0,
-      "total_watch_time": 0,
+      "avg_watch_time": 1157,
+      "total_watch_time": 3473,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
