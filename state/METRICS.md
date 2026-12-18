@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-17T23:41:12+00:00_
+_Fetched 2026-12-18T05:31:50+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **427**
-- Mean reach per post: **8.5**
+- Total reach: **429**
+- Mean reach per post: **8.6**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,7 +18,7 @@ _Fetched 2026-12-17T23:41:12+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 3 reach** — The credit note closed. Did the issue?
+- **0 sends · 0 saves · 5 reach** — The credit note closed. Did the issue?
 - **0 sends · 0 saves · 5 reach** — Slide ten finally asks for the money.
 - **0 sends · 0 saves · 12 reach** — One dashboard. Three different questions.
 - **0 sends · 0 saves · 3 reach** — Nobody uses it. Why renew it?
@@ -35,7 +35,7 @@ _Fetched 2026-12-17T23:41:12+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-17 | REELS | 3 | 0 | 0 | 1157 | The credit note closed. Did the issue? |
+| 2026-12-17 | REELS | 5 | 0 | 0 | 1157 | The credit note closed. Did the issue? |
 | 2026-12-16 | FEED | 5 | 0 | 0 | None | Slide ten finally asks for the money. |
 | 2026-12-16 | REELS | 12 | 0 | 0 | 2965 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 3 | 0 | 0 | 2009 | Nobody uses it. Why renew it? |
@@ -104,7 +104,9 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 35.24 | AI copy passes grammar checks but invents facts. | FEED | 4 | 0 | 0 | — | 0 | 0 |
 | 24h | 35.25 | The complaint is logged. Who closes it? | short_explainer | 6 | 0 | 0 | 2.8s / 28s | — | — |
 | 24h | 26.45 | Your quarter is full. What will it decide? | standard_explainer | 3 | 0 | 0 | 7.4s / 42s | — | — |
+| 7d | 170.51 | Your quarter is full. What will it decide? | standard_explainer | 4 | 0 | 0 | 7.4s / 42s | — | — |
 | 24h | 26.46 | Your case study opens with the wrong hero. | standard_explainer | 3 | 0 | 0 | 4.1s / 41s | — | — |
+| 7d | 170.52 | Your case study opens with the wrong hero. | standard_explainer | 3 | 0 | 0 | 4.1s / 41s | — | — |
 | 7d | 170.01 | Faster drafting just built a bigger queue. | — | 6 | 0 | 0 | — | — | — |
 | 7d | 170.03 | Why your brand budget is an inherited guess. | — | 8 | 0 | 0 | — | — | — |
 | 24h | 28.4 | Your attribution model is starving your brand. | FEED | 5 | 0 | 0 | — | — | — |
