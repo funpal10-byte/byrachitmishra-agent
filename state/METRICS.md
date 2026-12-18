@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-18T05:31:50+00:00_
+_Fetched 2026-12-18T15:05:35+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **429**
-- Mean reach per post: **8.6**
+- Total reach: **426**
+- Mean reach per post: **8.5**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,10 +18,10 @@ _Fetched 2026-12-18T05:31:50+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
+- **0 sends · 0 saves · 5 reach** — Great customer story. No permission to post.
 - **0 sends · 0 saves · 5 reach** — The credit note closed. Did the issue?
 - **0 sends · 0 saves · 5 reach** — Slide ten finally asks for the money.
 - **0 sends · 0 saves · 12 reach** — One dashboard. Three different questions.
-- **0 sends · 0 saves · 3 reach** — Nobody uses it. Why renew it?
 
 ## Widest reach
 
@@ -35,6 +35,7 @@ _Fetched 2026-12-18T05:31:50+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
+| 2026-12-18 | REELS | 5 | 0 | 0 | 1836 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1157 | The credit note closed. Did the issue? |
 | 2026-12-16 | FEED | 5 | 0 | 0 | None | Slide ten finally asks for the money. |
 | 2026-12-16 | REELS | 12 | 0 | 0 | 2965 | One dashboard. Three different questions. |
@@ -84,7 +85,6 @@ _Fetched 2026-12-18T05:31:50+00:00_
 | 2026-11-05 | REELS | 23 | 0 | 0 | 1999 | Reputation is insurance against vendor risk. |
 | 2026-11-04 | REELS | 9 | 0 | 0 | 2525 | Your supply chain is ruining your ESG trust. |
 | 2026-11-03 | REELS | 9 | 0 | 0 | 1924 | Faster drafting creates a slower approval queue. |
-| 2026-11-02 | FEED | 8 | 0 | 0 | None | Fluent writing is not evidence of a true claim. |
 
 # Timing experiments
 
