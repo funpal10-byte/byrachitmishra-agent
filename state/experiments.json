@@ -1,6 +1,40 @@
 {
-  "fetched_at": "2026-12-18T15:05:35+00:00",
+  "fetched_at": "2026-12-18T20:36:09+00:00",
   "posts": [
+    {
+      "id": "18291550099288469",
+      "posted": "2026-12-18T17:53:23+0000",
+      "hook": "Same template. A new promise slipped in.",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "cluster": "ai_governance",
+          "key": "brand_governance_lanes",
+          "question": "How do we scale brand consistency without making the marketing team a bottleneck for routine work?",
+          "tool": "Claim-change routing test that distinguishes approved use, changed context and a new promise, with an exception record.",
+          "novelty": "Automates routine work approvals while establishing a registry for verified claims to prevent drift in complex organizational settings."
+        },
+        "pillar": "ai_in_practice",
+        "hook_words": 7,
+        "hook_characters": 40,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "19:00"
+        },
+        "duration_seconds": null,
+        "early_payoff": false,
+        "scheduled_for": "2026-12-18T19:00:00+05:30"
+      },
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": null
+    },
     {
       "id": "17956818273321259",
       "posted": "2026-12-18T05:59:59+0000",
@@ -1424,32 +1458,6 @@
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 2525
-    },
-    {
-      "id": "18077476376468649",
-      "posted": "2026-11-03T15:00:31+0000",
-      "hook": "Faster drafting creates a slower approval queue.",
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "reel",
-        "pillar": "ai_marketing",
-        "hook_words": 7,
-        "hook_characters": 48,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "bottleneck",
-        "schedule": {
-          "active": false,
-          "selected_time": "19:00"
-        },
-        "duration_seconds": null,
-        "early_payoff": false,
-        "scheduled_for": "2026-11-03T19:00:00+05:30"
-      },
-      "reach": 9,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": 1924
     }
   ]
 }

@@ -1,0 +1,59 @@
+{
+  "id": "18473240806143889",
+  "posted": "2026-12-11T19:14:43+0000",
+  "type": "REELS",
+  "permalink": "https://www.instagram.com/reel/Dg0dIDlB0kI/",
+  "hook": "The complaint is logged. Who closes it?",
+  "reach": 6,
+  "views": 6,
+  "likes": 1,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 1,
+  "profile_visits": null,
+  "follows": null,
+  "avg_watch_time": 2779,
+  "total_watch_time": 13896,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "ig_reels_avg_watch_time",
+    "ig_reels_video_view_total_time",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "short_explainer",
+    "reader_decision": {
+      "cluster": "customer_experience",
+      "key": "customer_feedback_decision_loop",
+      "question": "How do we ensure customer feedback leads to operational process changes rather than sitting unused in a satisfaction dashboard?",
+      "tool": "One-row feedback record connecting the reported gap, named decision owner, action check and response.",
+      "novelty": "Focuses on connecting open-ended feedback directly to accountable operational decisions and verification steps, whereas previous CX posts focused on multi-stakeholder churn or NPS limitations."
+    },
+    "pillar": "b2b_brand",
+    "hook_words": 7,
+    "hook_characters": 39,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "08:30"
+    },
+    "duration_seconds": 28,
+    "early_payoff": false,
+    "scheduled_for": "2026-12-11T13:00:00+05:30"
+  },
+  "measurement_window": "7d",
+  "age_hours": 169.36,
+  "observed_at": "2026-12-18T20:36:09+00:00"
+}

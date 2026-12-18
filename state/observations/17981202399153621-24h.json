@@ -1,0 +1,64 @@
+{
+  "id": "17981202399153621",
+  "posted": "2026-12-17T16:54:33+0000",
+  "type": "REELS",
+  "permalink": "https://www.instagram.com/reel/DhDpzbwR_wR/",
+  "hook": "The credit note closed. Did the issue?",
+  "reach": 5,
+  "views": 3,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "profile_visits": null,
+  "follows": null,
+  "avg_watch_time": 1157,
+  "total_watch_time": 3473,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "ig_reels_avg_watch_time",
+    "ig_reels_video_view_total_time",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "distinction",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "standard_explainer",
+    "reader_decision": {
+      "cluster": "customer_experience",
+      "key": "b2b_service_recovery_brief",
+      "question": "How do we manage B2B account failures so they retain the contract rather than just appeasing one unhappy buyer?",
+      "tool": "Stakeholder recovery brief connecting the commercial remedy, process owner, shared record and follow-up evidence.",
+      "novelty": "Replaces single-gesture consumer apologies with a documented sequence designed for multiple buying committee stakeholders."
+    },
+    "pillar": "reputation",
+    "hook_words": 7,
+    "hook_characters": 38,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": true,
+      "selected_time": "17:00",
+      "candidates": [
+        "13:00",
+        "17:00"
+      ],
+      "week_index": 1
+    },
+    "duration_seconds": 43,
+    "early_payoff": false,
+    "scheduled_for": "2026-12-17T17:00:00+05:30"
+  },
+  "measurement_window": "24h",
+  "age_hours": 27.69,
+  "observed_at": "2026-12-18T20:36:09+00:00"
+}
