@@ -1,10 +1,10 @@
 # Metrics
 
-_Fetched 2026-12-18T20:36:09+00:00_
+_Fetched 2026-12-19T05:22:41+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **418**
+- Total reach: **420**
 - Mean reach per post: **8.4**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
@@ -18,7 +18,7 @@ _Fetched 2026-12-18T20:36:09+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 1 reach** — Same template. A new promise slipped in.
+- **0 sends · 0 saves · 2 reach** — Same template. A new promise slipped in.
 - **0 sends · 0 saves · 5 reach** — Great customer story. No permission to post.
 - **0 sends · 0 saves · 5 reach** — The credit note closed. Did the issue?
 - **0 sends · 0 saves · 5 reach** — Slide ten finally asks for the money.
@@ -29,17 +29,17 @@ _Fetched 2026-12-18T20:36:09+00:00_
 - **24** — A generic statement doubles crisis damage.
 - **23** — Reputation is insurance against vendor risk.
 - **14** — Deploying AI without redlines is a liability.
-- **13** — AI search ignores your official website.
+- **13** — One dashboard. Three different questions.
 
 ## Every post
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-18 | FEED | 1 | 0 | 0 | None | Same template. A new promise slipped in. |
+| 2026-12-18 | FEED | 2 | 0 | 0 | None | Same template. A new promise slipped in. |
 | 2026-12-18 | REELS | 5 | 0 | 0 | 1836 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1157 | The credit note closed. Did the issue? |
 | 2026-12-16 | FEED | 5 | 0 | 0 | None | Slide ten finally asks for the money. |
-| 2026-12-16 | REELS | 12 | 0 | 0 | 2965 | One dashboard. Three different questions. |
+| 2026-12-16 | REELS | 13 | 0 | 0 | 3754 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 3 | 0 | 0 | 2009 | Nobody uses it. Why renew it? |
 | 2026-12-15 | FEED | 7 | 0 | 0 | None | Your AI agrees. What did you learn? |
 | 2026-12-14 | REELS | 5 | 0 | 0 | 2221 | “Reliable” needs more than a warmer tone. |

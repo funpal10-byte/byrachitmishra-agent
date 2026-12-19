@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T20:36:09+00:00",
+  "fetched_at": "2026-12-19T05:22:41+00:00",
   "count": 50,
   "posts": [
     {
@@ -8,8 +8,8 @@
       "type": "FEED",
       "permalink": "https://www.instagram.com/p/DhGVaVxoXS1/",
       "hook": "Same template. A new promise slipped in.",
-      "reach": 1,
-      "views": 4,
+      "reach": 2,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -237,8 +237,8 @@
       "type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhAa5_-hX6Z/",
       "hook": "One dashboard. Three different questions.",
-      "reach": 12,
-      "views": 13,
+      "reach": 13,
+      "views": 16,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -246,8 +246,8 @@
       "total_interactions": 0,
       "profile_visits": null,
       "follows": null,
-      "avg_watch_time": 2965,
-      "total_watch_time": 38551,
+      "avg_watch_time": 3754,
+      "total_watch_time": 52563,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
