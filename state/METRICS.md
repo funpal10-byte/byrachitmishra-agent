@@ -1,6 +1,6 @@
 # Metrics
 
-_Fetched 2026-12-19T19:52:24+00:00_
+_Fetched 2026-12-19T23:08:21+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
