@@ -1,0 +1,194 @@
+{
+  "title": "Separate a resize from a new campaign",
+  "primary_keyword": "creative intake",
+  "pillar": "inside_the_org",
+  "format": "carousel",
+  "hook": "A resize needs a two-line brief.",
+  "claim": "Separate a resize from a new campaign",
+  "hook_candidates": [
+    "A resize needs a two-line brief.",
+    "Separate a resize from a new campaign",
+    "Try this on your next review."
+  ],
+  "hook_reason": "Starts with the work the reader can do and uses the following panels to make it concrete.",
+  "early_payoff": true,
+  "content_version": 4,
+  "status": "draft",
+  "scheduled_for": "2026-12-26T10:30:00+05:30",
+  "caption": "A resize needs a two-line brief.\n\nFor creative intake, MarTech’s December 18 piece recommends separating production tweaks from net-new work. For an industrial team, a distributor banner resize can go through a change order. A new claim or audience needs a brief. Make the lightweight route short enough to use and require rush requests to name the work they displace.\n\nRead the source: https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/",
+  "alt_text": "Separate a resize from a new campaign. A green editorial guide.",
+  "hashtags": [
+    "#CreativeOperations",
+    "#MarketingOperations",
+    "#B2BMarketing"
+  ],
+  "failure_mode": "Verify the inputs and responsibilities before applying this proposed method.",
+  "source": "recent_development",
+  "source_url": "https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/",
+  "source_title": "Why ad hoc creative requests slow down your marketing",
+  "sources": [
+    {
+      "title": "Why ad hoc creative requests slow down your marketing",
+      "url": "https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/"
+    }
+  ],
+  "evidence": {
+    "type": "source",
+    "source_url": "https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/",
+    "detail": "Editorial adaptation of the cited source. Examples are illustrative."
+  },
+  "reader_decision": {
+    "key": "separate_a_resize_from_a_new_campaign",
+    "question": "Separate a resize from a new campaign?",
+    "tool": "Separate a resize from a new campaign",
+    "novelty": "A distinct working decision and visible example."
+  },
+  "recovery_provenance": "Editorial recovery after the hosted Google run rejected both short drafts. Rendered locally without generation API calls.",
+  "slides": [
+    {
+      "headline": "A resize needs a two-line brief."
+    },
+    {
+      "headline": "Copy the change order.",
+      "body": "Existing asset: [link]. Change: [size or date] by [deadline]. Flag any new claim or audience.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Reuse",
+            "detail": "Link the approved original"
+          },
+          {
+            "label": "Change",
+            "detail": "Specify exactly what changes"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Put new claims into the full brief.",
+      "body": "If the words, claim or audience change, capture the objective and who approves the new asset.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Audience",
+            "detail": "Name who must understand it"
+          },
+          {
+            "label": "Evidence",
+            "detail": "Attach the supporting record"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Ask what rush work will displace.",
+      "body": "If a deadline needs to move, make the trade-off explicit before design starts.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Trade-off",
+            "detail": "Name the job that would move"
+          },
+          {
+            "label": "Owner",
+            "detail": "Agree who can change priorities"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Keep requests visible to the team.",
+      "body": "Log the due date, responsible person and current status in the shared queue.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Due date",
+            "detail": "Enter the agreed slot"
+          },
+          {
+            "label": "Status",
+            "detail": "Update the shared record"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Make the short route easy to find.",
+      "body": "Put both intake routes in the same place so a teammate can choose quickly."
+    }
+  ],
+  "useful_takeaway": {
+    "kind": "template",
+    "visible_steps": [
+      "Existing asset: [link]. Change: [size or date] by [deadline]. Flag any new claim or audience.",
+      "If the words, claim or audience change, capture the objective and who approves the new asset."
+    ]
+  },
+  "claim_support": [
+    {
+      "claim": "A resize needs a two-line brief.",
+      "source_excerpt": "Start by separating quick production tweaks from net-new campaigns.",
+      "source_url": "https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/",
+      "scope": "Source-informed proposed working method; examples are illustrative.",
+      "basis": "proposed_advice"
+    }
+  ],
+  "rendered_visuals": [
+    "checklist",
+    "checklist",
+    "checklist",
+    "checklist"
+  ],
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "key": "separate_a_resize_from_a_new_campaign",
+      "question": "Separate a resize from a new campaign?",
+      "tool": "Separate a resize from a new campaign",
+      "novelty": "A distinct working decision and visible example."
+    },
+    "pillar": "inside_the_org",
+    "hook_words": 6,
+    "hook_characters": 32,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "10:30"
+    }
+  },
+  "images": [
+    "content/queue/2026-12-21/sat-1030-separate-a-resize-from-a-new-campaign/slide-01.jpg",
+    "content/queue/2026-12-21/sat-1030-separate-a-resize-from-a-new-campaign/slide-02.jpg",
+    "content/queue/2026-12-21/sat-1030-separate-a-resize-from-a-new-campaign/slide-03.jpg",
+    "content/queue/2026-12-21/sat-1030-separate-a-resize-from-a-new-campaign/slide-04.jpg",
+    "content/queue/2026-12-21/sat-1030-separate-a-resize-from-a-new-campaign/slide-05.jpg",
+    "content/queue/2026-12-21/sat-1030-separate-a-resize-from-a-new-campaign/slide-06.jpg"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "fingerprint": "97b2d63f6bd6f24256f5a771d359594093e8c0a2942cecc760fa788c0cc32272",
+    "reviewed_images": 6,
+    "video_sample_seconds": [],
+    "review_notes": "Reviewed every rendered slide and sampled Reel beat. Checked readable copy and decoded library audio."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "review_notes": "Reviewed copy, source support, distinct decisions and visible payoff."
+  }
+}

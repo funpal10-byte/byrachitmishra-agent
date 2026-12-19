@@ -1,0 +1,196 @@
+{
+  "title": "Rehearse the missing approver",
+  "primary_keyword": "crisis communication",
+  "pillar": "reputation",
+  "format": "reel",
+  "hook": "Name the deputy before the drill.",
+  "claim": "Rehearse the missing approver",
+  "hook_candidates": [
+    "Name the deputy before the drill.",
+    "Rehearse the missing approver",
+    "Try this on your next review."
+  ],
+  "hook_reason": "Starts with the work the reader can do and uses the following panels to make it concrete.",
+  "early_payoff": true,
+  "content_version": 4,
+  "status": "draft",
+  "scheduled_for": "2026-12-23T08:30:00+05:30",
+  "caption": "Name the deputy before the drill.\n\nIn a crisis communication exercise, take the usual approver out of the room. Give the deputy an unverified incident report and ask them to show where their authority is written down. Record whether they could approve a holding line, whom they consulted and what remained unconfirmed. Agree the authority in advance with the people responsible for incident response.\n\nRead the source: https://www.rachitmishra.in/2026/09/02/crisis-communication-plan/",
+  "alt_text": "Rehearse the missing approver. A green editorial guide.",
+  "hashtags": [
+    "#CrisisCommunication",
+    "#Reputation",
+    "#CorporateCommunication"
+  ],
+  "failure_mode": "Verify the inputs and responsibilities before applying this proposed method.",
+  "source": "blog",
+  "source_url": "https://www.rachitmishra.in/2026/09/02/crisis-communication-plan/",
+  "source_title": "Crisis Communication Plan: The First 60 Minutes",
+  "sources": [
+    {
+      "title": "Crisis Communication Plan: The First 60 Minutes",
+      "url": "https://www.rachitmishra.in/2026/09/02/crisis-communication-plan/"
+    }
+  ],
+  "evidence": {
+    "type": "source",
+    "source_url": "https://www.rachitmishra.in/2026/09/02/crisis-communication-plan/",
+    "detail": "Editorial adaptation of the cited source. Examples are illustrative."
+  },
+  "reader_decision": {
+    "key": "rehearse_the_missing_approver",
+    "question": "Rehearse the missing approver?",
+    "tool": "Rehearse the missing approver",
+    "novelty": "A distinct working decision and visible example."
+  },
+  "recovery_provenance": "Editorial recovery after the hosted Google run rejected both short drafts. Rendered locally without generation API calls.",
+  "reel_cover": {
+    "headline": "Approver unavailable?",
+    "signal": "Run this rehearsal",
+    "layout": "signal"
+  },
+  "reel_variant": "standard_explainer",
+  "reel_script": [
+    {
+      "onscreen": "Name the deputy before the drill.",
+      "voiceover": "Name the deputy before the drill.",
+      "direction": "Readable green-accent typography.",
+      "timecode": "0:00-0:04"
+    },
+    {
+      "onscreen": "Set the scenario",
+      "voiceover": "Set the scenario",
+      "direction": "Readable green-accent typography.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Primary",
+            "detail": "Assume they are offline"
+          },
+          {
+            "label": "Input",
+            "detail": "Give an unverified report"
+          }
+        ],
+        "note": "Working check"
+      },
+      "timecode": "0:04-0:11"
+    },
+    {
+      "onscreen": "Ask the deputy to show their authority.",
+      "voiceover": "Ask the deputy to show their authority.",
+      "direction": "Readable green-accent typography.",
+      "timecode": "0:11-0:15"
+    },
+    {
+      "onscreen": "Test the release",
+      "voiceover": "Test the release",
+      "direction": "Readable green-accent typography.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Draft",
+            "detail": "Acknowledge the report"
+          },
+          {
+            "label": "Limits",
+            "detail": "Omit unverified details"
+          }
+        ],
+        "note": "Working check"
+      },
+      "timecode": "0:15-0:22"
+    },
+    {
+      "onscreen": "Record any decision they could not make.",
+      "voiceover": "Record any decision they could not make.",
+      "direction": "Readable green-accent typography.",
+      "timecode": "0:22-0:26"
+    },
+    {
+      "onscreen": "Fix the delegation before the next drill.",
+      "voiceover": "Fix the delegation before the next drill.",
+      "direction": "Readable green-accent typography.",
+      "timecode": "0:26-0:30"
+    }
+  ],
+  "useful_takeaway": {
+    "kind": "template",
+    "visible_steps": [
+      "Name the deputy before the drill.",
+      "Primary Assume they are offline"
+    ]
+  },
+  "claim_support": [
+    {
+      "claim": "Name the deputy before the drill.",
+      "source_excerpt": "nobody in that room had authority to say anything until the facts were confirmed",
+      "source_url": "https://www.rachitmishra.in/2026/09/02/crisis-communication-plan/",
+      "scope": "Source-informed proposed working method; examples are illustrative.",
+      "basis": "proposed_advice"
+    }
+  ],
+  "rendered_visuals": [
+    "checklist",
+    "checklist"
+  ],
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "standard_explainer",
+    "reader_decision": {
+      "key": "rehearse_the_missing_approver",
+      "question": "Rehearse the missing approver?",
+      "tool": "Rehearse the missing approver",
+      "novelty": "A distinct working decision and visible example."
+    },
+    "pillar": "reputation",
+    "hook_words": 6,
+    "hook_characters": 33,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "08:30"
+    }
+  },
+  "duration_seconds": 30,
+  "reel_assets": {
+    "background": {
+      "source": "designed_gradient"
+    },
+    "music": {
+      "source": "music_folder",
+      "file": "bed-something (11).mp3"
+    }
+  },
+  "video": "reel.mp4",
+  "images": [
+    "content/queue/2026-12-21/wed-0830-rehearse-the-missing-approver/reel-cover.jpg"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "fingerprint": "02416e004804d6ce26490ea0b68fc60f18ff789eadd60bc02262a817a41fd4e0",
+    "reviewed_images": 1,
+    "video_sample_seconds": [
+      2.0,
+      7.5,
+      13.0,
+      18.5,
+      24.0,
+      28.0
+    ],
+    "review_notes": "Reviewed every rendered slide and sampled Reel beat. Checked readable copy and decoded library audio."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "review_notes": "Reviewed copy, source support, distinct decisions and visible payoff."
+  }
+}

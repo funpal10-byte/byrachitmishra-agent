@@ -1,0 +1,194 @@
+{
+  "title": "Add an explicit bad-fit line",
+  "primary_keyword": "B2B positioning",
+  "pillar": "b2b_brand",
+  "format": "carousel",
+  "hook": "Write down who you would turn away.",
+  "claim": "Add an explicit bad-fit line",
+  "hook_candidates": [
+    "Write down who you would turn away.",
+    "Add an explicit bad-fit line",
+    "Try this on your next review."
+  ],
+  "hook_reason": "Starts with the work the reader can do and uses the following panels to make it concrete.",
+  "early_payoff": true,
+  "content_version": 4,
+  "status": "draft",
+  "scheduled_for": "2026-12-21T19:00:00+05:30",
+  "caption": "Write down who you would turn away.\n\nA B2B positioning statement should help sales qualify a buyer. Add a line for the work you would turn down: “Poor fit when [requirement] exceeds [verified limit]. Ask about [dependency] before quoting.” The distinction belongs in your sales brief even if it never becomes headline copy. Set the boundary with delivery.\n\nRead the source: https://www.rachitmishra.in/2026/10/16/b2b-positioning-statement-template/",
+  "alt_text": "Add an explicit bad-fit line. A green editorial guide.",
+  "hashtags": [
+    "#B2BPositioning",
+    "#SalesEnablement",
+    "#BrandStrategy"
+  ],
+  "failure_mode": "Verify the inputs and responsibilities before applying this proposed method.",
+  "source": "blog",
+  "source_url": "https://www.rachitmishra.in/2026/10/16/b2b-positioning-statement-template/",
+  "source_title": "B2B Positioning Statement: A One-Page Template That Sales Can Use",
+  "sources": [
+    {
+      "title": "B2B Positioning Statement: A One-Page Template That Sales Can Use",
+      "url": "https://www.rachitmishra.in/2026/10/16/b2b-positioning-statement-template/"
+    }
+  ],
+  "evidence": {
+    "type": "source",
+    "source_url": "https://www.rachitmishra.in/2026/10/16/b2b-positioning-statement-template/",
+    "detail": "Editorial adaptation of the cited source. Examples are illustrative."
+  },
+  "reader_decision": {
+    "key": "add_an_explicit_bad_fit_line",
+    "question": "Add an explicit bad-fit line?",
+    "tool": "Add an explicit bad-fit line",
+    "novelty": "A distinct working decision and visible example."
+  },
+  "recovery_provenance": "Editorial recovery after the hosted Google run rejected both short drafts. Rendered locally without generation API calls.",
+  "slides": [
+    {
+      "headline": "Write down who you would turn away."
+    },
+    {
+      "headline": "Copy the bad-fit line.",
+      "body": "Poor fit when [requirement] exceeds [verified limit]. Ask about [dependency] before quoting.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Requirement",
+            "detail": "Name what the buyer needs"
+          },
+          {
+            "label": "Boundary",
+            "detail": "Use a verified operating limit"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Start with a decision sales faces.",
+      "body": "Choose an enquiry that looks attractive but needs more than you can deliver.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Situation",
+            "detail": "Name the buying trigger"
+          },
+          {
+            "label": "Constraint",
+            "detail": "Identify where delivery could fail"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Ask delivery for the operating limit.",
+      "body": "Tie the boundary to a specific application, location or capacity constraint.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Owner",
+            "detail": "Confirm it with delivery"
+          },
+          {
+            "label": "Evidence",
+            "detail": "Note where the limit is documented"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Turn the limit into a sales question.",
+      "body": "Ask about the dependency before a proposal makes the promise.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Question",
+            "detail": "Which site needs coverage?"
+          },
+          {
+            "label": "Next step",
+            "detail": "Check fit before quoting"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Put that line in the sales brief.",
+      "body": "Review it when the service or operating limit changes."
+    }
+  ],
+  "useful_takeaway": {
+    "kind": "template",
+    "visible_steps": [
+      "Poor fit when [requirement] exceeds [verified limit]. Ask about [dependency] before quoting.",
+      "Choose an enquiry that looks attractive but needs more than you can deliver."
+    ]
+  },
+  "claim_support": [
+    {
+      "claim": "Write down who you would turn away.",
+      "source_excerpt": "When is the offer a poor fit?",
+      "source_url": "https://www.rachitmishra.in/2026/10/16/b2b-positioning-statement-template/",
+      "scope": "Source-informed proposed working method; examples are illustrative.",
+      "basis": "proposed_advice"
+    }
+  ],
+  "rendered_visuals": [
+    "checklist",
+    "checklist",
+    "checklist",
+    "checklist"
+  ],
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "key": "add_an_explicit_bad_fit_line",
+      "question": "Add an explicit bad-fit line?",
+      "tool": "Add an explicit bad-fit line",
+      "novelty": "A distinct working decision and visible example."
+    },
+    "pillar": "b2b_brand",
+    "hook_words": 7,
+    "hook_characters": 35,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "19:00"
+    }
+  },
+  "images": [
+    "content/queue/2026-12-21/mon-1900-add-an-explicit-bad-fit-line/slide-01.jpg",
+    "content/queue/2026-12-21/mon-1900-add-an-explicit-bad-fit-line/slide-02.jpg",
+    "content/queue/2026-12-21/mon-1900-add-an-explicit-bad-fit-line/slide-03.jpg",
+    "content/queue/2026-12-21/mon-1900-add-an-explicit-bad-fit-line/slide-04.jpg",
+    "content/queue/2026-12-21/mon-1900-add-an-explicit-bad-fit-line/slide-05.jpg",
+    "content/queue/2026-12-21/mon-1900-add-an-explicit-bad-fit-line/slide-06.jpg"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "fingerprint": "cda28c11df57eff58ff305973595afa6d591bbb53e268b57c3e0fd927a5572b8",
+    "reviewed_images": 6,
+    "video_sample_seconds": [],
+    "review_notes": "Reviewed every rendered slide and sampled Reel beat. Checked readable copy and decoded library audio."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "review_notes": "Reviewed copy, source support, distinct decisions and visible payoff."
+  }
+}
