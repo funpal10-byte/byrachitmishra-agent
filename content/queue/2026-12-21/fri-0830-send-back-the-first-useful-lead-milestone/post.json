@@ -1,0 +1,196 @@
+{
+  "title": "Send back the first useful lead milestone",
+  "primary_keyword": "lead quality",
+  "pillar": "ai_marketing",
+  "format": "reel",
+  "hook": "Define what makes a site visit qualified.",
+  "claim": "Send back the first useful lead milestone",
+  "hook_candidates": [
+    "Define what makes a site visit qualified.",
+    "Send back the first useful lead milestone",
+    "Try this on your next review."
+  ],
+  "hook_reason": "Starts with the work the reader can do and uses the following panels to make it concrete.",
+  "early_payoff": true,
+  "content_version": 4,
+  "status": "draft",
+  "scheduled_for": "2026-12-25T08:30:00+05:30",
+  "caption": "Define what makes a site visit qualified.\n\nLead quality starts with a definition sales can apply. On December 16, Google discussed balancing lead volume and lead quality in Ads Decoded. Before changing a campaign, sales and marketing can agree on one downstream event they can record consistently. For example, define a qualified site visit as a booked visit with the site and project confirmed. Compare a sample with sales before using that event to guide optimisation.\n\nRead the source: https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+  "alt_text": "Send back the first useful lead milestone. A green editorial guide.",
+  "hashtags": [
+    "#LeadQuality",
+    "#B2BMarketing",
+    "#MarketingMeasurement"
+  ],
+  "failure_mode": "Verify the inputs and responsibilities before applying this proposed method.",
+  "source": "recent_development",
+  "source_url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+  "source_title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+  "sources": [
+    {
+      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/"
+    }
+  ],
+  "evidence": {
+    "type": "source",
+    "source_url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+    "detail": "Editorial adaptation of the cited source. Examples are illustrative."
+  },
+  "reader_decision": {
+    "key": "send_back_the_first_useful_lead_milestone",
+    "question": "Send back the first useful lead milestone?",
+    "tool": "Send back the first useful lead milestone",
+    "novelty": "A distinct working decision and visible example."
+  },
+  "recovery_provenance": "Editorial recovery after the hosted Google run rejected both short drafts. Rendered locally without generation API calls.",
+  "reel_cover": {
+    "headline": "Which enquiry counts?",
+    "signal": "Write a quality rule",
+    "layout": "signal"
+  },
+  "reel_variant": "standard_explainer",
+  "reel_script": [
+    {
+      "onscreen": "Define what makes a site visit qualified.",
+      "voiceover": "Define what makes a site visit qualified.",
+      "direction": "Readable green-accent typography.",
+      "timecode": "0:00-0:04"
+    },
+    {
+      "onscreen": "Proposed rule",
+      "voiceover": "Proposed rule",
+      "direction": "Readable green-accent typography.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Site",
+            "detail": "Confirm the location"
+          },
+          {
+            "label": "Project",
+            "detail": "Record the stated need"
+          }
+        ],
+        "note": "Working check"
+      },
+      "timecode": "0:04-0:11"
+    },
+    {
+      "onscreen": "Ask sales to check a sample against it.",
+      "voiceover": "Ask sales to check a sample against it.",
+      "direction": "Readable green-accent typography.",
+      "timecode": "0:11-0:16"
+    },
+    {
+      "onscreen": "Audit disagreement",
+      "voiceover": "Audit disagreement",
+      "direction": "Readable green-accent typography.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Accepted",
+            "detail": "Record why the lead fits"
+          },
+          {
+            "label": "Rejected",
+            "detail": "Record the missing condition"
+          }
+        ],
+        "note": "Working check"
+      },
+      "timecode": "0:16-0:23"
+    },
+    {
+      "onscreen": "Agree which event to send back.",
+      "voiceover": "Agree which event to send back.",
+      "direction": "Readable green-accent typography.",
+      "timecode": "0:23-0:27"
+    },
+    {
+      "onscreen": "Review volume as well as quality.",
+      "voiceover": "Review volume as well as quality.",
+      "direction": "Readable green-accent typography.",
+      "timecode": "0:27-0:31"
+    }
+  ],
+  "useful_takeaway": {
+    "kind": "template",
+    "visible_steps": [
+      "Define what makes a site visit qualified.",
+      "Site Confirm the location"
+    ]
+  },
+  "claim_support": [
+    {
+      "claim": "Define what makes a site visit qualified.",
+      "source_excerpt": "Feeding offline conversions and CRM data back to Smart Bidding.",
+      "source_url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+      "scope": "Source-informed proposed working method; examples are illustrative.",
+      "basis": "proposed_advice"
+    }
+  ],
+  "rendered_visuals": [
+    "checklist",
+    "checklist"
+  ],
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "standard_explainer",
+    "reader_decision": {
+      "key": "send_back_the_first_useful_lead_milestone",
+      "question": "Send back the first useful lead milestone?",
+      "tool": "Send back the first useful lead milestone",
+      "novelty": "A distinct working decision and visible example."
+    },
+    "pillar": "ai_marketing",
+    "hook_words": 7,
+    "hook_characters": 41,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "08:30"
+    }
+  },
+  "duration_seconds": 31,
+  "reel_assets": {
+    "background": {
+      "source": "designed_gradient"
+    },
+    "music": {
+      "source": "music_folder",
+      "file": "bed-something (13).mp3"
+    }
+  },
+  "video": "reel.mp4",
+  "images": [
+    "content/queue/2026-12-21/fri-0830-send-back-the-first-useful-lead-milestone/reel-cover.jpg"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "fingerprint": "d1dbb10b77c5e8cd5534fae47b8c1dad9fb27c7a946e4dee51001025165ad479",
+    "reviewed_images": 1,
+    "video_sample_seconds": [
+      2.0,
+      7.5,
+      13.5,
+      19.5,
+      25.0,
+      29.0
+    ],
+    "review_notes": "Reviewed every rendered slide and sampled Reel beat. Checked readable copy and decoded library audio."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "review_notes": "Reviewed copy, source support, distinct decisions and visible payoff."
+  }
+}

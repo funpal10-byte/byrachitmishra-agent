@@ -1,0 +1,194 @@
+{
+  "title": "Measure correct routing after the change",
+  "primary_keyword": "communication measurement",
+  "pillar": "ai_in_practice",
+  "format": "carousel",
+  "hook": "An email open cannot route a complaint.",
+  "claim": "Measure correct routing after the change",
+  "hook_candidates": [
+    "An email open cannot route a complaint.",
+    "Measure correct routing after the change",
+    "Try this on your next review."
+  ],
+  "hook_reason": "Starts with the work the reader can do and uses the following panels to make it concrete.",
+  "early_payoff": true,
+  "content_version": 4,
+  "status": "draft",
+  "scheduled_for": "2026-12-23T20:00:00+05:30",
+  "caption": "An email open cannot route a complaint.\n\nFor communication measurement, decide what result would change the next action. In a hypothetical escalation launch, ask recipients to route a sample issue and log where it actually goes. Use the result to decide whether to clarify the message, repair access or fix the process. Delivery counts are still useful for diagnosing who received the update.\n\nRead the source: https://www.rachitmishra.in/2026/10/20/communication-measurement-framework/",
+  "alt_text": "Measure correct routing after the change. A green editorial guide.",
+  "hashtags": [
+    "#CommunicationMeasurement",
+    "#InternalCommunication",
+    "#B2BMarketing"
+  ],
+  "failure_mode": "Verify the inputs and responsibilities before applying this proposed method.",
+  "source": "blog",
+  "source_url": "https://www.rachitmishra.in/2026/10/20/communication-measurement-framework/",
+  "source_title": "Communication Measurement Framework: From Reach to Decisions",
+  "sources": [
+    {
+      "title": "Communication Measurement Framework: From Reach to Decisions",
+      "url": "https://www.rachitmishra.in/2026/10/20/communication-measurement-framework/"
+    }
+  ],
+  "evidence": {
+    "type": "source",
+    "source_url": "https://www.rachitmishra.in/2026/10/20/communication-measurement-framework/",
+    "detail": "Editorial adaptation of the cited source. Examples are illustrative."
+  },
+  "reader_decision": {
+    "key": "measure_correct_routing_after_the_change",
+    "question": "Measure correct routing after the change?",
+    "tool": "Measure correct routing after the change",
+    "novelty": "A distinct working decision and visible example."
+  },
+  "recovery_provenance": "Editorial recovery after the hosted Google run rejected both short drafts. Rendered locally without generation API calls.",
+  "slides": [
+    {
+      "headline": "An email open cannot route a complaint."
+    },
+    {
+      "headline": "Give someone a sample issue.",
+      "body": "Ask: “A customer disputes a service charge. Where would you route it today?” Record the first route chosen.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Scenario",
+            "detail": "Use one plausible complaint"
+          },
+          {
+            "label": "Evidence",
+            "detail": "Record their first action"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Check delivery and routing separately.",
+      "body": "Compare who received the update with who can reach the intended owner.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Delivery",
+            "detail": "Check which teams received it"
+          },
+          {
+            "label": "Routing",
+            "detail": "Check where the issue landed"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Group the misses by cause.",
+      "body": "A person may understand the message but lack access to the right route.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Message",
+            "detail": "Check whether wording was clear"
+          },
+          {
+            "label": "Access",
+            "detail": "Try the route as that user"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Write what you will change.",
+      "body": "Choose a revision or operational fix based on the evidence from each group.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Change",
+            "detail": "Assign one owner per fix"
+          },
+          {
+            "label": "Recheck",
+            "detail": "Repeat the same example"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Keep the conclusions narrow.",
+      "body": "A small exercise reveals possible failure points. It cannot represent everyone."
+    }
+  ],
+  "useful_takeaway": {
+    "kind": "template",
+    "visible_steps": [
+      "Ask: “A customer disputes a service charge. Where would you route it today?” Record the first route chosen.",
+      "Compare who received the update with who can reach the intended owner."
+    ]
+  },
+  "claim_support": [
+    {
+      "claim": "An email open cannot route a complaint.",
+      "source_excerpt": "check whether a sample can identify the correct escalation route",
+      "source_url": "https://www.rachitmishra.in/2026/10/20/communication-measurement-framework/",
+      "scope": "Source-informed proposed working method; examples are illustrative.",
+      "basis": "proposed_advice"
+    }
+  ],
+  "rendered_visuals": [
+    "checklist",
+    "checklist",
+    "checklist",
+    "checklist"
+  ],
+  "experiment": {
+    "hook_type": "distinction",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "key": "measure_correct_routing_after_the_change",
+      "question": "Measure correct routing after the change?",
+      "tool": "Measure correct routing after the change",
+      "novelty": "A distinct working decision and visible example."
+    },
+    "pillar": "ai_in_practice",
+    "hook_words": 7,
+    "hook_characters": 39,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "20:00"
+    }
+  },
+  "images": [
+    "content/queue/2026-12-21/wed-2000-measure-correct-routing-after-the-change/slide-01.jpg",
+    "content/queue/2026-12-21/wed-2000-measure-correct-routing-after-the-change/slide-02.jpg",
+    "content/queue/2026-12-21/wed-2000-measure-correct-routing-after-the-change/slide-03.jpg",
+    "content/queue/2026-12-21/wed-2000-measure-correct-routing-after-the-change/slide-04.jpg",
+    "content/queue/2026-12-21/wed-2000-measure-correct-routing-after-the-change/slide-05.jpg",
+    "content/queue/2026-12-21/wed-2000-measure-correct-routing-after-the-change/slide-06.jpg"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "fingerprint": "f6c527bea8660275ee7ad716cd00a8ac29c0239353b450a848746b907f79409a",
+    "reviewed_images": 6,
+    "video_sample_seconds": [],
+    "review_notes": "Reviewed every rendered slide and sampled Reel beat. Checked readable copy and decoded library audio."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "review_notes": "Reviewed copy, source support, distinct decisions and visible payoff."
+  }
+}

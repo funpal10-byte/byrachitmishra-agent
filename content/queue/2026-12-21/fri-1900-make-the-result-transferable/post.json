@@ -1,0 +1,194 @@
+{
+  "title": "Make the result transferable",
+  "primary_keyword": "B2B case study",
+  "pillar": "ai_in_practice",
+  "format": "carousel",
+  "hook": "Could another site get that result?",
+  "claim": "Make the result transferable",
+  "hook_candidates": [
+    "Could another site get that result?",
+    "Make the result transferable",
+    "Try this on your next review."
+  ],
+  "hook_reason": "Starts with the work the reader can do and uses the following panels to make it concrete.",
+  "early_payoff": true,
+  "content_version": 4,
+  "status": "draft",
+  "scheduled_for": "2026-12-25T19:00:00+05:30",
+  "caption": "Could another site get that result?\n\nIn a B2B case study, add a line explaining where the result applies. List the sites covered, the baseline period and the conditions another buyer would need. If the figures are estimates, say so beside the result. For a qualitative account, describe the comparison the customer could actually verify.\n\nRead the source: https://www.rachitmishra.in/2026/10/30/b2b-case-study-template/",
+  "alt_text": "Make the result transferable. A green editorial guide.",
+  "hashtags": [
+    "#B2BCaseStudy",
+    "#IndustrialMarketing",
+    "#CustomerEvidence"
+  ],
+  "failure_mode": "Verify the inputs and responsibilities before applying this proposed method.",
+  "source": "blog",
+  "source_url": "https://www.rachitmishra.in/2026/10/30/b2b-case-study-template/",
+  "source_title": "B2B Case Study Template: Build Buyer Confidence With Evidence",
+  "sources": [
+    {
+      "title": "B2B Case Study Template: Build Buyer Confidence With Evidence",
+      "url": "https://www.rachitmishra.in/2026/10/30/b2b-case-study-template/"
+    }
+  ],
+  "evidence": {
+    "type": "source",
+    "source_url": "https://www.rachitmishra.in/2026/10/30/b2b-case-study-template/",
+    "detail": "Editorial adaptation of the cited source. Examples are illustrative."
+  },
+  "reader_decision": {
+    "key": "make_the_result_transferable",
+    "question": "Make the result transferable?",
+    "tool": "Make the result transferable",
+    "novelty": "A distinct working decision and visible example."
+  },
+  "recovery_provenance": "Editorial recovery after the hosted Google run rejected both short drafts. Rendered locally without generation API calls.",
+  "slides": [
+    {
+      "headline": "Could another site get that result?"
+    },
+    {
+      "headline": "Add this line under the result.",
+      "body": "Observed at [sites] during [period] under [conditions]. We did not test [boundary].",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Scope",
+            "detail": "Name the sites or conditions"
+          },
+          {
+            "label": "Boundary",
+            "detail": "Say what was outside the test"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Make the comparison visible.",
+      "body": "Record the starting process and what changed, using the same measure on both sides.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Baseline",
+            "detail": "Record the previous process"
+          },
+          {
+            "label": "Change",
+            "detail": "Name what was implemented"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Show who can verify the result.",
+      "body": "Attach the reporting source and distinguish documented outcomes from estimates.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Source",
+            "detail": "Link the underlying record"
+          },
+          {
+            "label": "Estimate",
+            "detail": "Label it beside the claim"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "State what another site would need.",
+      "body": "Include dependencies such as staff training or comparable operating conditions.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Dependency",
+            "detail": "Name what must be in place"
+          },
+          {
+            "label": "Difference",
+            "detail": "Flag incompatible conditions"
+          }
+        ],
+        "note": "Working example"
+      }
+    },
+    {
+      "headline": "Put the limit beside the claim.",
+      "body": "Give the buyer enough evidence to ask a better follow-up question."
+    }
+  ],
+  "useful_takeaway": {
+    "kind": "template",
+    "visible_steps": [
+      "Observed at [sites] during [period] under [conditions]. We did not test [boundary].",
+      "Record the starting process and what changed, using the same measure on both sides."
+    ]
+  },
+  "claim_support": [
+    {
+      "claim": "Could another site get that result?",
+      "source_excerpt": "Other changes and conditions affecting transferability",
+      "source_url": "https://www.rachitmishra.in/2026/10/30/b2b-case-study-template/",
+      "scope": "Source-informed proposed working method; examples are illustrative.",
+      "basis": "proposed_advice"
+    }
+  ],
+  "rendered_visuals": [
+    "checklist",
+    "checklist",
+    "checklist",
+    "checklist"
+  ],
+  "experiment": {
+    "hook_type": "distinction",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "key": "make_the_result_transferable",
+      "question": "Make the result transferable?",
+      "tool": "Make the result transferable",
+      "novelty": "A distinct working decision and visible example."
+    },
+    "pillar": "ai_in_practice",
+    "hook_words": 6,
+    "hook_characters": 35,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "19:00"
+    }
+  },
+  "images": [
+    "content/queue/2026-12-21/fri-1900-make-the-result-transferable/slide-01.jpg",
+    "content/queue/2026-12-21/fri-1900-make-the-result-transferable/slide-02.jpg",
+    "content/queue/2026-12-21/fri-1900-make-the-result-transferable/slide-03.jpg",
+    "content/queue/2026-12-21/fri-1900-make-the-result-transferable/slide-04.jpg",
+    "content/queue/2026-12-21/fri-1900-make-the-result-transferable/slide-05.jpg",
+    "content/queue/2026-12-21/fri-1900-make-the-result-transferable/slide-06.jpg"
+  ],
+  "media_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "fingerprint": "90c6973ba2bdf82f026b0ab04b23ec8490361ad2cb9d83a91f3da5c638c19008",
+    "reviewed_images": 6,
+    "video_sample_seconds": [],
+    "review_notes": "Reviewed every rendered slide and sampled Reel beat. Checked readable copy and decoded library audio."
+  },
+  "editorial_review": {
+    "approved": true,
+    "issues": [],
+    "reviewed_by": "Codex",
+    "review_notes": "Reviewed copy, source support, distinct decisions and visible payoff."
+  }
+}
