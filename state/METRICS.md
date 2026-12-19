@@ -1,10 +1,10 @@
 # Metrics
 
-_Fetched 2026-12-19T14:17:32+00:00_
+_Fetched 2026-12-19T19:52:24+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **415**
+- Total reach: **416**
 - Mean reach per post: **8.3**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
@@ -18,7 +18,7 @@ _Fetched 2026-12-19T14:17:32+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 3 reach** — Email opened. Promise understood?
+- **0 sends · 0 saves · 4 reach** — Email opened. Promise understood?
 - **0 sends · 0 saves · 3 reach** — Same template. A new promise slipped in.
 - **0 sends · 0 saves · 5 reach** — Great customer story. No permission to post.
 - **0 sends · 0 saves · 5 reach** — The credit note closed. Did the issue?
@@ -35,7 +35,7 @@ _Fetched 2026-12-19T14:17:32+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-19 | FEED | 3 | 0 | 0 | None | Email opened. Promise understood? |
+| 2026-12-19 | FEED | 4 | 0 | 0 | None | Email opened. Promise understood? |
 | 2026-12-18 | FEED | 3 | 0 | 0 | None | Same template. A new promise slipped in. |
 | 2026-12-18 | REELS | 5 | 0 | 0 | 1836 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1157 | The credit note closed. Did the issue? |
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 25.98 | Same template. A new promise slipped in. | FEED | 3 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.29 | Great customer story. No permission to post. | standard_explainer | 5 | 0 | 0 | 1.8s / 35s | — | — |
 | 24h | 27.69 | The credit note closed. Did the issue? | standard_explainer | 5 | 0 | 0 | 1.2s / 43s | — | — |
 | 24h | 24.26 | Slide ten finally asks for the money. | FEED | 5 | 0 | 0 | — | 0 | 0 |

@@ -1,0 +1,59 @@
+{
+  "id": "18291550099288469",
+  "posted": "2026-12-18T17:53:23+0000",
+  "type": "FEED",
+  "permalink": "https://www.instagram.com/p/DhGVaVxoXS1/",
+  "hook": "Same template. A new promise slipped in.",
+  "reach": 3,
+  "views": 8,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "profile_visits": 0,
+  "follows": 0,
+  "avg_watch_time": null,
+  "total_watch_time": null,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "follows",
+    "likes",
+    "profile_visits",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "cluster": "ai_governance",
+      "key": "brand_governance_lanes",
+      "question": "How do we scale brand consistency without making the marketing team a bottleneck for routine work?",
+      "tool": "Claim-change routing test that distinguishes approved use, changed context and a new promise, with an exception record.",
+      "novelty": "Automates routine work approvals while establishing a registry for verified claims to prevent drift in complex organizational settings."
+    },
+    "pillar": "ai_in_practice",
+    "hook_words": 7,
+    "hook_characters": 40,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "19:00"
+    },
+    "duration_seconds": null,
+    "early_payoff": false,
+    "scheduled_for": "2026-12-18T19:00:00+05:30"
+  },
+  "measurement_window": "24h",
+  "age_hours": 25.98,
+  "observed_at": "2026-12-19T19:52:24+00:00"
+}
