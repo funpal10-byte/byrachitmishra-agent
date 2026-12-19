@@ -1,0 +1,59 @@
+{
+  "id": "18508167322104336",
+  "posted": "2026-12-12T10:14:41+0000",
+  "type": "FEED",
+  "permalink": "https://www.instagram.com/p/Dg2EJb2ESD7/",
+  "hook": "A big audience can still miss your buyers.",
+  "reach": 4,
+  "views": 15,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "profile_visits": 0,
+  "follows": 0,
+  "avg_watch_time": null,
+  "total_watch_time": null,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "follows",
+    "likes",
+    "profile_visits",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "cluster": "commercial",
+      "key": "b2b_influencer_advocacy_framework",
+      "question": "How do we build a B2B influencer strategy around trust and credibility without wasting budget on consumer-style paid social posts?",
+      "tool": "Credibility vs reach comparison table paired with a 3-tier B2B influencer identification framework (analysts, practitioners, employee advocates).",
+      "novelty": "Focuses on employee advocacy programs and un-scripted analyst co-creation, whereas previous commercial posts focused on budget allocation and margin defense."
+    },
+    "pillar": "inside_the_org",
+    "hook_words": 8,
+    "hook_characters": 42,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "10:30"
+    },
+    "duration_seconds": null,
+    "early_payoff": false,
+    "scheduled_for": "2026-12-12T10:30:00+05:30"
+  },
+  "measurement_window": "7d",
+  "age_hours": 172.05,
+  "observed_at": "2026-12-19T14:17:32+00:00"
+}

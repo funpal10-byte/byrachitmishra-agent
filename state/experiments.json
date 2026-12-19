@@ -1,6 +1,40 @@
 {
-  "fetched_at": "2026-12-19T05:22:41+00:00",
+  "fetched_at": "2026-12-19T14:17:32+00:00",
   "posts": [
+    {
+      "id": "18140345641745200",
+      "posted": "2026-12-19T06:30:02+0000",
+      "hook": "Email opened. Promise understood?",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "cluster": "customer_experience",
+          "key": "internal_comms_fidelity",
+          "question": "How do we ensure brand positioning is consistent at the plant or field level without relying on a failing cascade model?",
+          "tool": "Unprompted message-fidelity interview with verbatim recording, meaning comparison and a targeted briefing repair.",
+          "novelty": "Replaces open-rate tracking with direct verification of whether frontline staff can restate the brand promise accurately."
+        },
+        "pillar": "inside_the_org",
+        "hook_words": 4,
+        "hook_characters": 33,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "10:30"
+        },
+        "duration_seconds": null,
+        "early_payoff": false,
+        "scheduled_for": "2026-12-19T10:30:00+05:30"
+      },
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": null
+    },
     {
       "id": "18291550099288469",
       "posted": "2026-12-18T17:53:23+0000",
@@ -30,7 +64,7 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-18T19:00:00+05:30"
       },
-      "reach": 2,
+      "reach": 3,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -1432,32 +1466,6 @@
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 1999
-    },
-    {
-      "id": "17884253700534494",
-      "posted": "2026-11-04T09:00:34+0000",
-      "hook": "Your supply chain is ruining your ESG trust.",
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "reel",
-        "pillar": "reputation",
-        "hook_words": 8,
-        "hook_characters": 44,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "bottleneck",
-        "schedule": {
-          "active": false,
-          "selected_time": "08:30"
-        },
-        "duration_seconds": null,
-        "early_payoff": false,
-        "scheduled_for": "2026-11-04T08:30:00+05:30"
-      },
-      "reach": 9,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": 2525
     }
   ]
 }
