@@ -1,0 +1,59 @@
+{
+  "id": "18223831972355700",
+  "posted": "2026-12-13T02:10:12+0000",
+  "type": "FEED",
+  "permalink": "https://www.instagram.com/p/Dg3xgsZlPyc/",
+  "hook": "Happy users. An unhappy renewal sponsor.",
+  "reach": 4,
+  "views": 15,
+  "likes": 1,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 1,
+  "profile_visits": 0,
+  "follows": 0,
+  "avg_watch_time": null,
+  "total_watch_time": null,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "follows",
+    "likes",
+    "profile_visits",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "cluster": "customer_experience",
+      "key": "multi_stakeholder_cx_mapping",
+      "question": "Why are our customer satisfaction scores high while key accounts continue to churn at renewal time?",
+      "tool": "Three-role account experience map with different questions and deliverables for users, sponsors and finance.",
+      "novelty": "Maps parallel, role-specific experience tracks across the full buying committee, contrasting with single-respondent NPS surveys."
+    },
+    "pillar": "b2b_brand",
+    "hook_words": 6,
+    "hook_characters": 40,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "19:00"
+    },
+    "duration_seconds": null,
+    "early_payoff": false,
+    "scheduled_for": "2026-12-12T19:00:00+05:30"
+  },
+  "measurement_window": "7d",
+  "age_hours": 171.03,
+  "observed_at": "2026-12-20T05:11:49+00:00"
+}

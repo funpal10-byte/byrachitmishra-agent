@@ -1,6 +1,6 @@
 # Metrics
 
-_Fetched 2026-12-19T23:08:21+00:00_
+_Fetched 2026-12-20T05:11:49+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
@@ -104,6 +104,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 25.85 | Nobody uses it. Why renew it? | short_explainer | 3 | 0 | 0 | 2.0s / 30s | — | — |
 | 24h | 28.64 | Your AI agrees. What did you learn? | FEED | 7 | 0 | 0 | — | 0 | 0 |
 | 24h | 30.14 | “Reliable” needs more than a warmer tone. | standard_explainer | 5 | 0 | 0 | 2.2s / 36s | — | — |
+| 7d | 171.03 | Happy users. An unhappy renewal sponsor. | FEED | 4 | 0 | 0 | — | 0 | 0 |
 | 7d | 172.05 | A big audience can still miss your buyers. | FEED | 4 | 0 | 0 | — | 0 | 0 |
 | 24h | 35.24 | AI copy passes grammar checks but invents facts. | FEED | 4 | 0 | 0 | — | 0 | 0 |
 | 7d | 169.35 | AI copy passes grammar checks but invents facts. | FEED | 4 | 0 | 0 | — | 0 | 0 |
