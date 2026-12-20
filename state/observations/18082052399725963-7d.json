@@ -1,0 +1,59 @@
+{
+  "id": "18082052399725963",
+  "posted": "2026-12-13T16:24:02+0000",
+  "type": "REELS",
+  "permalink": "https://www.instagram.com/reel/Dg5TMPiTggo/",
+  "hook": "Does your support promise include everywhere?",
+  "reach": 8,
+  "views": 7,
+  "likes": 1,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 1,
+  "profile_visits": null,
+  "follows": null,
+  "avg_watch_time": 1935,
+  "total_watch_time": 13551,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "ig_reels_avg_watch_time",
+    "ig_reels_video_view_total_time",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "short_explainer",
+    "reader_decision": {
+      "cluster": "reputation",
+      "key": "customer_promise_audit_worksheet",
+      "question": "How do we systematically find and fix gaps between public marketing claims and actual operational delivery before a launch?",
+      "tool": "Worked support-coverage example: match one promise to verified locations, exceptions, owner and review trigger.",
+      "novelty": "Traces specific sales deck and website claim wordings directly through the operational delivery chain, whereas previous posts focused on crisis communication or procurement audits."
+    },
+    "pillar": "ai_marketing",
+    "hook_words": 6,
+    "hook_characters": 45,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "19:00"
+    },
+    "duration_seconds": 28,
+    "early_payoff": false,
+    "scheduled_for": "2026-12-13T14:00:00+05:30"
+  },
+  "measurement_window": "7d",
+  "age_hours": 171.75,
+  "observed_at": "2026-12-20T20:08:57+00:00"
+}

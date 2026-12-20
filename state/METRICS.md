@@ -1,10 +1,10 @@
 # Metrics
 
-_Fetched 2026-12-20T14:37:59+00:00_
+_Fetched 2026-12-20T20:08:57+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **398**
+- Total reach: **401**
 - Mean reach per post: **8.0**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
@@ -18,8 +18,8 @@ _Fetched 2026-12-20T14:37:59+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 4 reach** — New careers page. Same employee complaints.
-- **0 sends · 0 saves · 5 reach** — Email opened. Promise understood?
+- **0 sends · 0 saves · 6 reach** — New careers page. Same employee complaints.
+- **0 sends · 0 saves · 6 reach** — Email opened. Promise understood?
 - **0 sends · 0 saves · 3 reach** — Same template. A new promise slipped in.
 - **0 sends · 0 saves · 5 reach** — Great customer story. No permission to post.
 
@@ -35,8 +35,8 @@ _Fetched 2026-12-20T14:37:59+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-20 | FEED | 4 | 0 | 0 | None | New careers page. Same employee complaints. |
-| 2026-12-19 | FEED | 5 | 0 | 0 | None | Email opened. Promise understood? |
+| 2026-12-20 | FEED | 6 | 0 | 0 | None | New careers page. Same employee complaints. |
+| 2026-12-19 | FEED | 6 | 0 | 0 | None | Email opened. Promise understood? |
 | 2026-12-18 | FEED | 3 | 0 | 0 | None | Same template. A new promise slipped in. |
 | 2026-12-18 | REELS | 5 | 0 | 0 | 1836 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1157 | The credit note closed. Did the issue? |
@@ -105,6 +105,8 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 25.85 | Nobody uses it. Why renew it? | short_explainer | 3 | 0 | 0 | 2.0s / 30s | — | — |
 | 24h | 28.64 | Your AI agrees. What did you learn? | FEED | 7 | 0 | 0 | — | 0 | 0 |
 | 24h | 30.14 | “Reliable” needs more than a warmer tone. | standard_explainer | 5 | 0 | 0 | 2.2s / 36s | — | — |
+| 7d | 171.75 | Does your support promise include everywhere? | short_explainer | 8 | 0 | 0 | 1.9s / 28s | — | — |
+| 7d | 171.76 | An empty calendar needs a better interview. | FEED | 6 | 0 | 0 | — | 0 | 0 |
 | 7d | 171.03 | Happy users. An unhappy renewal sponsor. | FEED | 4 | 0 | 0 | — | 0 | 0 |
 | 7d | 172.05 | A big audience can still miss your buyers. | FEED | 4 | 0 | 0 | — | 0 | 0 |
 | 24h | 35.24 | AI copy passes grammar checks but invents facts. | FEED | 4 | 0 | 0 | — | 0 | 0 |
