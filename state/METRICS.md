@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-20T05:11:49+00:00_
+_Fetched 2026-12-20T14:37:59+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **416**
-- Mean reach per post: **8.3**
+- Total reach: **398**
+- Mean reach per post: **8.0**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,24 +18,25 @@ _Fetched 2026-12-20T05:11:49+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 4 reach** — Email opened. Promise understood?
+- **0 sends · 0 saves · 4 reach** — New careers page. Same employee complaints.
+- **0 sends · 0 saves · 5 reach** — Email opened. Promise understood?
 - **0 sends · 0 saves · 3 reach** — Same template. A new promise slipped in.
 - **0 sends · 0 saves · 5 reach** — Great customer story. No permission to post.
-- **0 sends · 0 saves · 5 reach** — The credit note closed. Did the issue?
 
 ## Widest reach
 
 - **26** — Is a 3-point brand lift just noise?
 - **24** — A generic statement doubles crisis damage.
-- **23** — Reputation is insurance against vendor risk.
 - **14** — Deploying AI without redlines is a liability.
 - **13** — One dashboard. Three different questions.
+- **13** — AI search ignores your official website.
 
 ## Every post
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-19 | FEED | 4 | 0 | 0 | None | Email opened. Promise understood? |
+| 2026-12-20 | FEED | 4 | 0 | 0 | None | New careers page. Same employee complaints. |
+| 2026-12-19 | FEED | 5 | 0 | 0 | None | Email opened. Promise understood? |
 | 2026-12-18 | FEED | 3 | 0 | 0 | None | Same template. A new promise slipped in. |
 | 2026-12-18 | REELS | 5 | 0 | 0 | 1836 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1157 | The credit note closed. Did the issue? |
@@ -84,7 +85,6 @@ _Fetched 2026-12-20T05:11:49+00:00_
 | 2026-11-09 | FEED | 9 | 0 | 0 | None | A 90-day plan is an expensive activity log. |
 | 2026-11-08 | FEED | 5 | 0 | 0 | None | Reach metrics stop decisions. |
 | 2026-11-06 | REELS | 9 | 0 | 0 | 1412 | AI visibility starts with readable evidence. |
-| 2026-11-05 | REELS | 23 | 0 | 0 | 1999 | Reputation is insurance against vendor risk. |
 
 # Timing experiments
 
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 32.13 | Email opened. Promise understood? | FEED | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 25.98 | Same template. A new promise slipped in. | FEED | 3 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.29 | Great customer story. No permission to post. | standard_explainer | 5 | 0 | 0 | 1.8s / 35s | — | — |
 | 24h | 27.69 | The credit note closed. Did the issue? | standard_explainer | 5 | 0 | 0 | 1.2s / 43s | — | — |

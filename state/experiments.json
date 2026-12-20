@@ -1,6 +1,40 @@
 {
-  "fetched_at": "2026-12-20T05:11:49+00:00",
+  "fetched_at": "2026-12-20T14:37:59+00:00",
   "posts": [
+    {
+      "id": "18145167475624389",
+      "posted": "2026-12-20T08:30:02+0000",
+      "hook": "New careers page. Same employee complaints.",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "cluster": "positioning",
+          "key": "employer_brand_as_brand_strategy",
+          "question": "How do we solve talent shortages in engineering-led businesses when a careers page rewrite fails?",
+          "tool": "Employer reputation action record connecting recurring review themes to verified evidence, operating ownership and scoped recruitment claims.",
+          "novelty": "Treats employer branding as a downstream operational outcome of the overall corporate reputation, rather than an independent recruitment marketing effort."
+        },
+        "pillar": "inside_the_org",
+        "hook_words": 6,
+        "hook_characters": 43,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "10:30"
+        },
+        "duration_seconds": null,
+        "early_payoff": false,
+        "scheduled_for": "2026-12-20T10:30:00+05:30"
+      },
+      "reach": 4,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": null
+    },
     {
       "id": "18140345641745200",
       "posted": "2026-12-19T06:30:02+0000",
@@ -30,7 +64,7 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-19T10:30:00+05:30"
       },
-      "reach": 4,
+      "reach": 5,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -1435,37 +1469,6 @@
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 1412
-    },
-    {
-      "id": "18287097469290443",
-      "posted": "2026-11-05T15:23:08+0000",
-      "hook": "Reputation is insurance against vendor risk.",
-      "experiment": {
-        "hook_type": "framework",
-        "evidence_type": "framework",
-        "format": "reel",
-        "pillar": "reputation",
-        "hook_words": 6,
-        "hook_characters": 44,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "comparison",
-        "schedule": {
-          "active": true,
-          "selected_time": "17:00",
-          "candidates": [
-            "13:00",
-            "17:00"
-          ],
-          "week_index": 1
-        },
-        "duration_seconds": null,
-        "early_payoff": false,
-        "scheduled_for": "2026-11-05T17:00:00+05:30"
-      },
-      "reach": 23,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": 1999
     }
   ]
 }
