@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-21T05:49:16+00:00_
+_Fetched 2026-12-21T17:58:15+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **401**
-- Mean reach per post: **8.0**
+- Total reach: **396**
+- Mean reach per post: **7.9**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,10 +18,10 @@ _Fetched 2026-12-21T05:49:16+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
+- **0 sends · 0 saves · 2 reach** — Write down who you would turn away.
+- **0 sends · 0 saves · 4 reach** — Help plant teams diagnose pump faults.
 - **0 sends · 0 saves · 6 reach** — New careers page. Same employee complaints.
-- **0 sends · 0 saves · 6 reach** — Email opened. Promise understood?
-- **0 sends · 0 saves · 3 reach** — Same template. A new promise slipped in.
-- **0 sends · 0 saves · 5 reach** — Great customer story. No permission to post.
+- **0 sends · 0 saves · 7 reach** — Email opened. Promise understood?
 
 ## Widest reach
 
@@ -35,15 +35,17 @@ _Fetched 2026-12-21T05:49:16+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
+| 2026-12-21 | FEED | 2 | 0 | 0 | None | Write down who you would turn away. |
+| 2026-12-21 | REELS | 4 | 0 | 0 | 2897 | Help plant teams diagnose pump faults. |
 | 2026-12-20 | FEED | 6 | 0 | 0 | None | New careers page. Same employee complaints. |
-| 2026-12-19 | FEED | 6 | 0 | 0 | None | Email opened. Promise understood? |
+| 2026-12-19 | FEED | 7 | 0 | 0 | None | Email opened. Promise understood? |
 | 2026-12-18 | FEED | 3 | 0 | 0 | None | Same template. A new promise slipped in. |
 | 2026-12-18 | REELS | 5 | 0 | 0 | 1836 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1157 | The credit note closed. Did the issue? |
-| 2026-12-16 | FEED | 5 | 0 | 0 | None | Slide ten finally asks for the money. |
+| 2026-12-16 | FEED | 6 | 0 | 0 | None | Slide ten finally asks for the money. |
 | 2026-12-16 | REELS | 13 | 0 | 0 | 3754 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 3 | 0 | 0 | 2009 | Nobody uses it. Why renew it? |
-| 2026-12-15 | FEED | 7 | 0 | 0 | None | Your AI agrees. What did you learn? |
+| 2026-12-15 | FEED | 8 | 0 | 0 | None | Your AI agrees. What did you learn? |
 | 2026-12-14 | REELS | 5 | 0 | 0 | 2221 | “Reliable” needs more than a warmer tone. |
 | 2026-12-13 | REELS | 8 | 0 | 0 | 1935 | Does your support promise include everywhere? |
 | 2026-12-13 | FEED | 6 | 0 | 0 | None | An empty calendar needs a better interview. |
@@ -83,8 +85,6 @@ _Fetched 2026-12-21T05:49:16+00:00_
 | 2026-11-11 | REELS | 11 | 0 | 0 | 1796 | Your reputation is decided in procurement. |
 | 2026-11-10 | REELS | 8 | 0 | 0 | 1590 | ChatGPT does not care about your blog. |
 | 2026-11-09 | FEED | 9 | 0 | 0 | None | A 90-day plan is an expensive activity log. |
-| 2026-11-08 | FEED | 5 | 0 | 0 | None | Reach metrics stop decisions. |
-| 2026-11-06 | REELS | 9 | 0 | 0 | 1412 | AI visibility starts with readable evidence. |
 
 # Timing experiments
 
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 33.47 | New careers page. Same employee complaints. | FEED | 6 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.13 | Email opened. Promise understood? | FEED | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 25.98 | Same template. A new promise slipped in. | FEED | 3 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.29 | Great customer story. No permission to post. | standard_explainer | 5 | 0 | 0 | 1.8s / 35s | — | — |
@@ -105,6 +106,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 25.85 | Nobody uses it. Why renew it? | short_explainer | 3 | 0 | 0 | 2.0s / 30s | — | — |
 | 24h | 28.64 | Your AI agrees. What did you learn? | FEED | 7 | 0 | 0 | — | 0 | 0 |
 | 24h | 30.14 | “Reliable” needs more than a warmer tone. | standard_explainer | 5 | 0 | 0 | 2.2s / 36s | — | — |
+| 7d | 179.33 | “Reliable” needs more than a warmer tone. | standard_explainer | 5 | 0 | 0 | 2.2s / 36s | — | — |
 | 7d | 171.75 | Does your support promise include everywhere? | short_explainer | 8 | 0 | 0 | 1.9s / 28s | — | — |
 | 7d | 171.76 | An empty calendar needs a better interview. | FEED | 6 | 0 | 0 | — | 0 | 0 |
 | 7d | 171.03 | Happy users. An unhappy renewal sponsor. | FEED | 4 | 0 | 0 | — | 0 | 0 |

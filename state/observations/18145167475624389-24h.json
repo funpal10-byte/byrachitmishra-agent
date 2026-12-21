@@ -1,0 +1,59 @@
+{
+  "id": "18145167475624389",
+  "posted": "2026-12-20T08:30:02+0000",
+  "type": "FEED",
+  "permalink": "https://www.instagram.com/p/DhKeiCcpKBT/",
+  "hook": "New careers page. Same employee complaints.",
+  "reach": 6,
+  "views": 12,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "profile_visits": 0,
+  "follows": 0,
+  "avg_watch_time": null,
+  "total_watch_time": null,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "follows",
+    "likes",
+    "profile_visits",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "cluster": "positioning",
+      "key": "employer_brand_as_brand_strategy",
+      "question": "How do we solve talent shortages in engineering-led businesses when a careers page rewrite fails?",
+      "tool": "Employer reputation action record connecting recurring review themes to verified evidence, operating ownership and scoped recruitment claims.",
+      "novelty": "Treats employer branding as a downstream operational outcome of the overall corporate reputation, rather than an independent recruitment marketing effort."
+    },
+    "pillar": "inside_the_org",
+    "hook_words": 6,
+    "hook_characters": 43,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "10:30"
+    },
+    "duration_seconds": null,
+    "early_payoff": false,
+    "scheduled_for": "2026-12-20T10:30:00+05:30"
+  },
+  "measurement_window": "24h",
+  "age_hours": 33.47,
+  "observed_at": "2026-12-21T17:58:15+00:00"
+}
