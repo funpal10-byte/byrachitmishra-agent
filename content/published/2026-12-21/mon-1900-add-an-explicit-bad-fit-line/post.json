@@ -13,7 +13,7 @@
   "hook_reason": "Starts with the work the reader can do and uses the following panels to make it concrete.",
   "early_payoff": true,
   "content_version": 4,
-  "status": "approved",
+  "status": "published",
   "scheduled_for": "2026-12-21T19:00:00+05:30",
   "caption": "Write down who you would turn away.\n\nA B2B positioning statement should help sales qualify a buyer. Add a line for the work you would turn down: “Poor fit when [requirement] exceeds [verified limit]. Ask about [dependency] before quoting.” The distinction belongs in your sales brief even if it never becomes headline copy. Set the boundary with delivery.\n\nRead the source: https://www.rachitmishra.in/2026/10/16/b2b-positioning-statement-template/",
   "alt_text": "Add an explicit bad-fit line. A green editorial guide.",
@@ -190,5 +190,7 @@
     "issues": [],
     "reviewed_by": "Codex",
     "review_notes": "Reviewed copy, source support, distinct decisions and visible payoff."
-  }
+  },
+  "published_at": "2026-12-21T22:52:32.325930+05:30",
+  "media_id": "17973658242197172"
 }
