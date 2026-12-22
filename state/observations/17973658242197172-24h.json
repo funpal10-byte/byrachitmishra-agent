@@ -1,0 +1,58 @@
+{
+  "id": "17973658242197172",
+  "posted": "2026-12-21T17:22:26+0000",
+  "type": "FEED",
+  "permalink": "https://www.instagram.com/p/DhOAQLwIRD7/",
+  "hook": "Write down who you would turn away.",
+  "reach": 3,
+  "views": 13,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "profile_visits": 0,
+  "follows": 0,
+  "avg_watch_time": null,
+  "total_watch_time": null,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "follows",
+    "likes",
+    "profile_visits",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "key": "add_an_explicit_bad_fit_line",
+      "question": "Add an explicit bad-fit line?",
+      "tool": "Add an explicit bad-fit line",
+      "novelty": "A distinct working decision and visible example."
+    },
+    "pillar": "b2b_brand",
+    "hook_words": 7,
+    "hook_characters": 35,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "19:00"
+    },
+    "duration_seconds": null,
+    "early_payoff": true,
+    "scheduled_for": "2026-12-21T19:00:00+05:30"
+  },
+  "measurement_window": "24h",
+  "age_hours": 26.06,
+  "observed_at": "2026-12-22T19:25:45+00:00"
+}

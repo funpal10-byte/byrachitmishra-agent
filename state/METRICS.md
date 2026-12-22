@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-22T11:42:52+00:00_
+_Fetched 2026-12-22T19:25:45+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **400**
-- Mean reach per post: **8.0**
+- Total reach: **393**
+- Mean reach per post: **7.9**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,10 +18,10 @@ _Fetched 2026-12-22T11:42:52+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
+- **0 sends · 0 saves · 0 reach** — Put test limits beside the pump claim.
 - **0 sends · 0 saves · 3 reach** — Write down who you would turn away.
 - **0 sends · 0 saves · 6 reach** — Help plant teams diagnose pump faults.
 - **0 sends · 0 saves · 6 reach** — New careers page. Same employee complaints.
-- **0 sends · 0 saves · 7 reach** — Email opened. Promise understood?
 
 ## Widest reach
 
@@ -35,14 +35,15 @@ _Fetched 2026-12-22T11:42:52+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
+| 2026-12-22 | REELS | 0 | 0 | 0 | 0 | Put test limits beside the pump claim. |
 | 2026-12-21 | FEED | 3 | 0 | 0 | None | Write down who you would turn away. |
 | 2026-12-21 | REELS | 6 | 0 | 0 | 2227 | Help plant teams diagnose pump faults. |
 | 2026-12-20 | FEED | 6 | 0 | 0 | None | New careers page. Same employee complaints. |
 | 2026-12-19 | FEED | 7 | 0 | 0 | None | Email opened. Promise understood? |
 | 2026-12-18 | FEED | 3 | 0 | 0 | None | Same template. A new promise slipped in. |
-| 2026-12-18 | REELS | 5 | 0 | 0 | 1836 | Great customer story. No permission to post. |
+| 2026-12-18 | REELS | 6 | 0 | 0 | 1836 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1157 | The credit note closed. Did the issue? |
-| 2026-12-16 | FEED | 7 | 0 | 0 | None | Slide ten finally asks for the money. |
+| 2026-12-16 | FEED | 8 | 0 | 0 | None | Slide ten finally asks for the money. |
 | 2026-12-16 | REELS | 13 | 0 | 0 | 3754 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 3 | 0 | 0 | 2009 | Nobody uses it. Why renew it? |
 | 2026-12-15 | FEED | 8 | 0 | 0 | None | Your AI agrees. What did you learn? |
@@ -84,7 +85,6 @@ _Fetched 2026-12-22T11:42:52+00:00_
 | 2026-11-12 | REELS | 24 | 1 | 0 | 2324 | A generic statement doubles crisis damage. |
 | 2026-11-11 | REELS | 11 | 0 | 0 | 1796 | Your reputation is decided in procurement. |
 | 2026-11-10 | REELS | 8 | 0 | 0 | 1590 | ChatGPT does not care about your blog. |
-| 2026-11-09 | FEED | 9 | 0 | 0 | None | A 90-day plan is an expensive activity log. |
 
 # Timing experiments
 
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 26.06 | Write down who you would turn away. | slide-two payoff | 3 | 0 | 0 | — | 0 | 0 |
 | 24h | 27.9 | Help plant teams diagnose pump faults. | first_frame_test | 6 | 0 | 0 | 2.2s / 15s | — | — |
 | 24h | 33.47 | New careers page. Same employee complaints. | FEED | 6 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.13 | Email opened. Promise understood? | FEED | 5 | 0 | 0 | — | 0 | 0 |

@@ -1,6 +1,39 @@
 {
-  "fetched_at": "2026-12-22T11:42:52+00:00",
+  "fetched_at": "2026-12-22T19:25:45+00:00",
   "posts": [
+    {
+      "id": "18124304308977245",
+      "posted": "2026-12-22T19:13:36+0000",
+      "hook": "Put test limits beside the pump claim.",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "reel",
+        "reel_variant": "first_frame_test",
+        "reader_decision": {
+          "key": "make_the_pump_test_conditions_travel",
+          "question": "Make the pump test conditions travel?",
+          "tool": "Make the pump test conditions travel",
+          "novelty": "A distinct working decision and visible example."
+        },
+        "pillar": "ai_marketing",
+        "hook_words": 7,
+        "hook_characters": 38,
+        "visual_treatment": "visual_explainer",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "19:00"
+        },
+        "duration_seconds": 15,
+        "early_payoff": true,
+        "scheduled_for": "2026-12-22T19:00:00+05:30"
+      },
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": 0
+    },
     {
       "id": "17973658242197172",
       "posted": "2026-12-21T17:22:26+0000",
@@ -198,7 +231,7 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-18T08:30:00+05:30"
       },
-      "reach": 5,
+      "reach": 6,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 1836
@@ -271,7 +304,7 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-16T20:00:00+05:30"
       },
-      "reach": 7,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -1457,32 +1490,6 @@
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 1590
-    },
-    {
-      "id": "18116381864014133",
-      "posted": "2026-11-09T17:23:36+0000",
-      "hook": "A 90-day plan is an expensive activity log.",
-      "experiment": {
-        "hook_type": "cost",
-        "evidence_type": "source",
-        "format": "carousel",
-        "pillar": "b2b_brand",
-        "hook_words": 8,
-        "hook_characters": 43,
-        "visual_treatment": "carousel",
-        "cover_visual": "",
-        "schedule": {
-          "active": false,
-          "selected_time": "19:00"
-        },
-        "duration_seconds": null,
-        "early_payoff": false,
-        "scheduled_for": "2026-11-09T19:00:00+05:30"
-      },
-      "reach": 9,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": null
     }
   ]
 }
