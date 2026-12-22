@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-21T17:58:15+00:00_
+_Fetched 2026-12-22T02:12:00+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **396**
-- Mean reach per post: **7.9**
+- Total reach: **399**
+- Mean reach per post: **8.0**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,8 +18,8 @@ _Fetched 2026-12-21T17:58:15+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 2 reach** — Write down who you would turn away.
-- **0 sends · 0 saves · 4 reach** — Help plant teams diagnose pump faults.
+- **0 sends · 0 saves · 3 reach** — Write down who you would turn away.
+- **0 sends · 0 saves · 6 reach** — Help plant teams diagnose pump faults.
 - **0 sends · 0 saves · 6 reach** — New careers page. Same employee complaints.
 - **0 sends · 0 saves · 7 reach** — Email opened. Promise understood?
 
@@ -35,8 +35,8 @@ _Fetched 2026-12-21T17:58:15+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-21 | FEED | 2 | 0 | 0 | None | Write down who you would turn away. |
-| 2026-12-21 | REELS | 4 | 0 | 0 | 2897 | Help plant teams diagnose pump faults. |
+| 2026-12-21 | FEED | 3 | 0 | 0 | None | Write down who you would turn away. |
+| 2026-12-21 | REELS | 6 | 0 | 0 | 2227 | Help plant teams diagnose pump faults. |
 | 2026-12-20 | FEED | 6 | 0 | 0 | None | New careers page. Same employee complaints. |
 | 2026-12-19 | FEED | 7 | 0 | 0 | None | Email opened. Promise understood? |
 | 2026-12-18 | FEED | 3 | 0 | 0 | None | Same template. A new promise slipped in. |

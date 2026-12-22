@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T17:58:15+00:00",
+  "fetched_at": "2026-12-22T02:12:00+00:00",
   "posts": [
     {
       "id": "17973658242197172",
@@ -29,7 +29,7 @@
         "early_payoff": true,
         "scheduled_for": "2026-12-21T19:00:00+05:30"
       },
-      "reach": 2,
+      "reach": 3,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -62,10 +62,10 @@
         "early_payoff": true,
         "scheduled_for": "2026-12-21T08:30:00+05:30"
       },
-      "reach": 4,
+      "reach": 6,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 2897
+      "avg_watch_time": 2227
     },
     {
       "id": "18145167475624389",
