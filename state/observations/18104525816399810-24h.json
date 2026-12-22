@@ -1,0 +1,58 @@
+{
+  "id": "18104525816399810",
+  "posted": "2026-12-21T07:48:53+0000",
+  "type": "REELS",
+  "permalink": "https://www.instagram.com/reel/DhM-mO3B7QL/",
+  "hook": "Help plant teams diagnose pump faults.",
+  "reach": 6,
+  "views": 6,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "profile_visits": null,
+  "follows": null,
+  "avg_watch_time": 2227,
+  "total_watch_time": 13367,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "ig_reels_avg_watch_time",
+    "ig_reels_video_view_total_time",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "first_frame_test",
+    "reader_decision": {
+      "key": "audit_the_first_line_of_a_job_ad",
+      "question": "Audit the first line of a job ad?",
+      "tool": "Audit the first line of a job ad",
+      "novelty": "A distinct working decision and visible example."
+    },
+    "pillar": "b2b_brand",
+    "hook_words": 6,
+    "hook_characters": 38,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "08:30"
+    },
+    "duration_seconds": 15,
+    "early_payoff": true,
+    "scheduled_for": "2026-12-21T08:30:00+05:30"
+  },
+  "measurement_window": "24h",
+  "age_hours": 27.9,
+  "observed_at": "2026-12-22T11:42:52+00:00"
+}

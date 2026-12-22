@@ -1,0 +1,59 @@
+{
+  "id": "17906786235371713",
+  "posted": "2026-12-15T03:05:09+0000",
+  "type": "FEED",
+  "permalink": "https://www.instagram.com/p/Dg9BYv-EYKW/",
+  "hook": "Your AI agrees. What did you learn?",
+  "reach": 8,
+  "views": 21,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "profile_visits": 0,
+  "follows": 0,
+  "avg_watch_time": null,
+  "total_watch_time": null,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "follows",
+    "likes",
+    "profile_visits",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "cluster": "ai_governance",
+      "key": "ai_prompt_disagreement_test",
+      "question": "How can marketers use AI prompts for real strategic work rather than just generating faster content?",
+      "tool": "Copyable positioning stress-test requiring a buyer objection, disputed wording, missing evidence and human verification.",
+      "novelty": "Optimizes for 'disagreement' and 'objection' instead of output volume, preventing the complacency inherent in standard prompt libraries."
+    },
+    "pillar": "b2b_brand",
+    "hook_words": 7,
+    "hook_characters": 35,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "19:00"
+    },
+    "duration_seconds": null,
+    "early_payoff": false,
+    "scheduled_for": "2026-12-14T19:00:00+05:30"
+  },
+  "measurement_window": "7d",
+  "age_hours": 176.63,
+  "observed_at": "2026-12-22T11:42:52+00:00"
+}

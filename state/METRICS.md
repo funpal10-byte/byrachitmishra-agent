@@ -1,10 +1,10 @@
 # Metrics
 
-_Fetched 2026-12-22T02:12:00+00:00_
+_Fetched 2026-12-22T11:42:52+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **399**
+- Total reach: **400**
 - Mean reach per post: **8.0**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
@@ -42,7 +42,7 @@ _Fetched 2026-12-22T02:12:00+00:00_
 | 2026-12-18 | FEED | 3 | 0 | 0 | None | Same template. A new promise slipped in. |
 | 2026-12-18 | REELS | 5 | 0 | 0 | 1836 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1157 | The credit note closed. Did the issue? |
-| 2026-12-16 | FEED | 6 | 0 | 0 | None | Slide ten finally asks for the money. |
+| 2026-12-16 | FEED | 7 | 0 | 0 | None | Slide ten finally asks for the money. |
 | 2026-12-16 | REELS | 13 | 0 | 0 | 3754 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 3 | 0 | 0 | 2009 | Nobody uses it. Why renew it? |
 | 2026-12-15 | FEED | 8 | 0 | 0 | None | Your AI agrees. What did you learn? |
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 27.9 | Help plant teams diagnose pump faults. | first_frame_test | 6 | 0 | 0 | 2.2s / 15s | — | — |
 | 24h | 33.47 | New careers page. Same employee complaints. | FEED | 6 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.13 | Email opened. Promise understood? | FEED | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 25.98 | Same template. A new promise slipped in. | FEED | 3 | 0 | 0 | — | 0 | 0 |
@@ -105,6 +106,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 24.25 | One dashboard. Three different questions. | standard_explainer | 12 | 0 | 0 | 3.0s / 37s | — | — |
 | 24h | 25.85 | Nobody uses it. Why renew it? | short_explainer | 3 | 0 | 0 | 2.0s / 30s | — | — |
 | 24h | 28.64 | Your AI agrees. What did you learn? | FEED | 7 | 0 | 0 | — | 0 | 0 |
+| 7d | 176.63 | Your AI agrees. What did you learn? | FEED | 8 | 0 | 0 | — | 0 | 0 |
 | 24h | 30.14 | “Reliable” needs more than a warmer tone. | standard_explainer | 5 | 0 | 0 | 2.2s / 36s | — | — |
 | 7d | 179.33 | “Reliable” needs more than a warmer tone. | standard_explainer | 5 | 0 | 0 | 2.2s / 36s | — | — |
 | 7d | 171.75 | Does your support promise include everywhere? | short_explainer | 8 | 0 | 0 | 1.9s / 28s | — | — |
