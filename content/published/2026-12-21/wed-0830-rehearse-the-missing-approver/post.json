@@ -13,7 +13,7 @@
   "hook_reason": "Starts with the work the reader can do and uses the following panels to make it concrete.",
   "early_payoff": true,
   "content_version": 4,
-  "status": "approved",
+  "status": "published",
   "scheduled_for": "2026-12-23T08:30:00+05:30",
   "caption": "Name the deputy before the drill.\n\nIn a crisis communication exercise, take the usual approver out of the room. Give the deputy an unverified incident report and ask them to show where their authority is written down. Record whether they could approve a holding line, whom they consulted and what remained unconfirmed. Agree the authority in advance with the people responsible for incident response.\n\nRead the source: https://www.rachitmishra.in/2026/09/02/crisis-communication-plan/",
   "alt_text": "Rehearse the missing approver. A green editorial guide.",
@@ -192,5 +192,7 @@
     "issues": [],
     "reviewed_by": "Codex",
     "review_notes": "Reviewed copy, source support, distinct decisions and visible payoff."
-  }
+  },
+  "published_at": "2026-12-23T11:21:15.412258+05:30",
+  "media_id": "17949570615383843"
 }
