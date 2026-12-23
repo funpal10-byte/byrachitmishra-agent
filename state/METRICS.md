@@ -1,10 +1,10 @@
 # Metrics
 
-_Fetched 2026-12-22T19:25:45+00:00_
+_Fetched 2026-12-23T00:32:36+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **393**
+- Total reach: **395**
 - Mean reach per post: **7.9**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
@@ -18,7 +18,7 @@ _Fetched 2026-12-22T19:25:45+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 0 reach** — Put test limits beside the pump claim.
+- **0 sends · 0 saves · 1 reach** — Put test limits beside the pump claim.
 - **0 sends · 0 saves · 3 reach** — Write down who you would turn away.
 - **0 sends · 0 saves · 6 reach** — Help plant teams diagnose pump faults.
 - **0 sends · 0 saves · 6 reach** — New careers page. Same employee complaints.
@@ -27,27 +27,27 @@ _Fetched 2026-12-22T19:25:45+00:00_
 
 - **26** — Is a 3-point brand lift just noise?
 - **24** — A generic statement doubles crisis damage.
+- **14** — One dashboard. Three different questions.
 - **14** — Deploying AI without redlines is a liability.
-- **13** — One dashboard. Three different questions.
 - **13** — AI search ignores your official website.
 
 ## Every post
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-22 | REELS | 0 | 0 | 0 | 0 | Put test limits beside the pump claim. |
+| 2026-12-22 | REELS | 1 | 0 | 0 | 21946 | Put test limits beside the pump claim. |
 | 2026-12-21 | FEED | 3 | 0 | 0 | None | Write down who you would turn away. |
-| 2026-12-21 | REELS | 6 | 0 | 0 | 2227 | Help plant teams diagnose pump faults. |
+| 2026-12-21 | REELS | 6 | 0 | 0 | 2198 | Help plant teams diagnose pump faults. |
 | 2026-12-20 | FEED | 6 | 0 | 0 | None | New careers page. Same employee complaints. |
 | 2026-12-19 | FEED | 7 | 0 | 0 | None | Email opened. Promise understood? |
 | 2026-12-18 | FEED | 3 | 0 | 0 | None | Same template. A new promise slipped in. |
-| 2026-12-18 | REELS | 6 | 0 | 0 | 1836 | Great customer story. No permission to post. |
-| 2026-12-17 | REELS | 5 | 0 | 0 | 1157 | The credit note closed. Did the issue? |
+| 2026-12-18 | REELS | 6 | 0 | 0 | 1662 | Great customer story. No permission to post. |
+| 2026-12-17 | REELS | 5 | 0 | 0 | 1021 | The credit note closed. Did the issue? |
 | 2026-12-16 | FEED | 8 | 0 | 0 | None | Slide ten finally asks for the money. |
-| 2026-12-16 | REELS | 13 | 0 | 0 | 3754 | One dashboard. Three different questions. |
-| 2026-12-15 | REELS | 3 | 0 | 0 | 2009 | Nobody uses it. Why renew it? |
+| 2026-12-16 | REELS | 14 | 0 | 0 | 3516 | One dashboard. Three different questions. |
+| 2026-12-15 | REELS | 3 | 0 | 0 | 1948 | Nobody uses it. Why renew it? |
 | 2026-12-15 | FEED | 8 | 0 | 0 | None | Your AI agrees. What did you learn? |
-| 2026-12-14 | REELS | 5 | 0 | 0 | 2221 | “Reliable” needs more than a warmer tone. |
+| 2026-12-14 | REELS | 5 | 0 | 0 | 2003 | “Reliable” needs more than a warmer tone. |
 | 2026-12-13 | REELS | 8 | 0 | 0 | 1935 | Does your support promise include everywhere? |
 | 2026-12-13 | FEED | 6 | 0 | 0 | None | An empty calendar needs a better interview. |
 | 2026-12-13 | FEED | 4 | 0 | 0 | None | Happy users. An unhappy renewal sponsor. |
@@ -106,6 +106,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 24.26 | Slide ten finally asks for the money. | FEED | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 24.25 | One dashboard. Three different questions. | standard_explainer | 12 | 0 | 0 | 3.0s / 37s | — | — |
 | 24h | 25.85 | Nobody uses it. Why renew it? | short_explainer | 3 | 0 | 0 | 2.0s / 30s | — | — |
+| 7d | 168.94 | Nobody uses it. Why renew it? | short_explainer | 3 | 0 | 0 | 1.9s / 30s | — | — |
 | 24h | 28.64 | Your AI agrees. What did you learn? | FEED | 7 | 0 | 0 | — | 0 | 0 |
 | 7d | 176.63 | Your AI agrees. What did you learn? | FEED | 8 | 0 | 0 | — | 0 | 0 |
 | 24h | 30.14 | “Reliable” needs more than a warmer tone. | standard_explainer | 5 | 0 | 0 | 2.2s / 36s | — | — |
