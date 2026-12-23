@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T11:34:11+00:00",
+  "fetched_at": "2026-12-23T19:04:32+00:00",
   "posts": [
     {
       "id": "17949570615383843",
@@ -29,10 +29,10 @@
         "early_payoff": true,
         "scheduled_for": "2026-12-23T08:30:00+05:30"
       },
-      "reach": 7,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 2601
+      "avg_watch_time": 2402
     },
     {
       "id": "18124304308977245",
@@ -62,10 +62,10 @@
         "early_payoff": true,
         "scheduled_for": "2026-12-22T19:00:00+05:30"
       },
-      "reach": 2,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 11413
+      "avg_watch_time": 6162
     },
     {
       "id": "17973658242197172",
@@ -95,7 +95,7 @@
         "early_payoff": true,
         "scheduled_for": "2026-12-21T19:00:00+05:30"
       },
-      "reach": 5,
+      "reach": 6,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -128,10 +128,10 @@
         "early_payoff": true,
         "scheduled_for": "2026-12-21T08:30:00+05:30"
       },
-      "reach": 6,
+      "reach": 7,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 2198
+      "avg_watch_time": 1964
     },
     {
       "id": "18145167475624389",
@@ -196,7 +196,7 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-19T10:30:00+05:30"
       },
-      "reach": 7,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -230,7 +230,7 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-18T19:00:00+05:30"
       },
-      "reach": 3,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -405,10 +405,10 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-15T19:00:00+05:30"
       },
-      "reach": 3,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 1948
+      "avg_watch_time": 1724
     },
     {
       "id": "17906786235371713",
@@ -473,7 +473,7 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-13T19:00:00+05:30"
       },
-      "reach": 5,
+      "reach": 6,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 2003
