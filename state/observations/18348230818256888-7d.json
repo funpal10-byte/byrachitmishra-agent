@@ -1,0 +1,59 @@
+{
+  "id": "18348230818256888",
+  "posted": "2026-12-16T10:46:12+0000",
+  "type": "REELS",
+  "permalink": "https://www.instagram.com/reel/DhAa5_-hX6Z/",
+  "hook": "One dashboard. Three different questions.",
+  "reach": 14,
+  "views": 17,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "profile_visits": null,
+  "follows": null,
+  "avg_watch_time": 3516,
+  "total_watch_time": 52742,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "ig_reels_avg_watch_time",
+    "ig_reels_video_view_total_time",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "standard_explainer",
+    "reader_decision": {
+      "cluster": "measurement",
+      "key": "attribution_stack_model",
+      "question": "How do we measure marketing performance when multi-touch attribution no longer produces defensible data?",
+      "tool": "Question-to-method map distinguishing allocation modelling, designed incrementality tests and directional search tracking.",
+      "novelty": "Replaces a single, broken attribution model with three distinct layers that use different frequencies and data types."
+    },
+    "pillar": "reputation",
+    "hook_words": 5,
+    "hook_characters": 41,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "08:30"
+    },
+    "duration_seconds": 37,
+    "early_payoff": false,
+    "scheduled_for": "2026-12-16T08:30:00+05:30"
+  },
+  "measurement_window": "7d",
+  "age_hours": 168.8,
+  "observed_at": "2026-12-23T11:34:11+00:00"
+}
