@@ -1,15 +1,70 @@
 {
-  "fetched_at": "2026-12-23T19:04:32+00:00",
+  "fetched_at": "2026-12-24T00:28:03+00:00",
   "count": 50,
   "posts": [
+    {
+      "id": "18134662622512894",
+      "posted": "2026-12-23T19:44:25+0000",
+      "type": "FEED",
+      "permalink": "https://www.instagram.com/p/DhTaF4HmQkj/",
+      "hook": "An email open cannot route a complaint.",
+      "reach": 0,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "profile_visits": 0,
+      "follows": 0,
+      "avg_watch_time": null,
+      "total_watch_time": null,
+      "watch_time_unit": "milliseconds",
+      "available_metrics": [
+        "comments",
+        "follows",
+        "likes",
+        "profile_visits",
+        "reach",
+        "saved",
+        "shares",
+        "total_interactions",
+        "views"
+      ],
+      "distribution": "unknown",
+      "experiment": {
+        "hook_type": "distinction",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "key": "measure_correct_routing_after_the_change",
+          "question": "Measure correct routing after the change?",
+          "tool": "Measure correct routing after the change",
+          "novelty": "A distinct working decision and visible example."
+        },
+        "pillar": "ai_in_practice",
+        "hook_words": 7,
+        "hook_characters": 39,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "20:00"
+        },
+        "duration_seconds": null,
+        "early_payoff": true,
+        "scheduled_for": "2026-12-23T20:00:00+05:30"
+      }
+    },
     {
       "id": "17949570615383843",
       "posted": "2026-12-23T05:51:07+0000",
       "type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhR6oXhzvPd/",
       "hook": "Name the deputy before the drill.",
-      "reach": 8,
-      "views": 10,
+      "reach": 9,
+      "views": 11,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -17,8 +72,8 @@
       "total_interactions": 1,
       "profile_visits": null,
       "follows": null,
-      "avg_watch_time": 2402,
-      "total_watch_time": 19219,
+      "avg_watch_time": 2235,
+      "total_watch_time": 20121,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
@@ -2549,54 +2604,6 @@
         "duration_seconds": null,
         "early_payoff": false,
         "scheduled_for": "2026-11-12T13:00:00+05:30"
-      }
-    },
-    {
-      "id": "18119639050800103",
-      "posted": "2026-11-11T05:58:37+0000",
-      "type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DflyK8xmQeB/",
-      "hook": "Your reputation is decided in procurement.",
-      "reach": 11,
-      "views": 14,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0,
-      "profile_visits": null,
-      "follows": null,
-      "avg_watch_time": 1796,
-      "total_watch_time": 21560,
-      "watch_time_unit": "milliseconds",
-      "available_metrics": [
-        "comments",
-        "ig_reels_avg_watch_time",
-        "ig_reels_video_view_total_time",
-        "likes",
-        "reach",
-        "saved",
-        "shares",
-        "total_interactions",
-        "views"
-      ],
-      "distribution": "unknown",
-      "experiment": {
-        "hook_type": "claim",
-        "evidence_type": "practitioner_observation",
-        "format": "reel",
-        "pillar": "reputation",
-        "hook_words": 6,
-        "hook_characters": 42,
-        "visual_treatment": "visual_explainer",
-        "cover_visual": "bottleneck",
-        "schedule": {
-          "active": false,
-          "selected_time": "08:30"
-        },
-        "duration_seconds": null,
-        "early_payoff": false,
-        "scheduled_for": "2026-11-11T08:30:00+05:30"
       }
     }
   ],

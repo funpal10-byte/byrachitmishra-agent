@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-23T19:04:32+00:00_
+_Fetched 2026-12-24T00:28:03+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **407**
-- Mean reach per post: **8.1**
+- Total reach: **397**
+- Mean reach per post: **7.9**
 - Best single post: **26**
 - Total saves: **1**  ·  sends: **0**
 
@@ -18,10 +18,10 @@ _Fetched 2026-12-23T19:04:32+00:00_
 ## Most sent and saved
 
 - **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 8 reach** — Name the deputy before the drill.
+- **0 sends · 0 saves · 0 reach** — An email open cannot route a complaint.
+- **0 sends · 0 saves · 9 reach** — Name the deputy before the drill.
 - **0 sends · 0 saves · 4 reach** — Put test limits beside the pump claim.
 - **0 sends · 0 saves · 6 reach** — Write down who you would turn away.
-- **0 sends · 0 saves · 7 reach** — Help plant teams diagnose pump faults.
 
 ## Widest reach
 
@@ -35,7 +35,8 @@ _Fetched 2026-12-23T19:04:32+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-23 | REELS | 8 | 0 | 0 | 2402 | Name the deputy before the drill. |
+| 2026-12-23 | FEED | 0 | 0 | 0 | None | An email open cannot route a complaint. |
+| 2026-12-23 | REELS | 9 | 0 | 0 | 2235 | Name the deputy before the drill. |
 | 2026-12-22 | REELS | 4 | 0 | 0 | 6162 | Put test limits beside the pump claim. |
 | 2026-12-21 | FEED | 6 | 0 | 0 | None | Write down who you would turn away. |
 | 2026-12-21 | REELS | 7 | 0 | 0 | 1964 | Help plant teams diagnose pump faults. |
@@ -84,7 +85,6 @@ _Fetched 2026-12-23T19:04:32+00:00_
 | 2026-11-13 | FEED | 7 | 0 | 0 | None | The deal is signed. Now real risk begins. |
 | 2026-11-13 | REELS | 8 | 0 | 0 | 2530 | Generated copy dies in legal compliance gates. |
 | 2026-11-12 | REELS | 24 | 1 | 0 | 2324 | A generic statement doubles crisis damage. |
-| 2026-11-11 | REELS | 11 | 0 | 0 | 1796 | Your reputation is decided in procurement. |
 
 # Timing experiments
 
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 29.24 | Put test limits beside the pump claim. | first_frame_test | 4 | 0 | 0 | 6.2s / 15s | — | — |
 | 24h | 26.06 | Write down who you would turn away. | slide-two payoff | 3 | 0 | 0 | — | 0 | 0 |
 | 24h | 27.9 | Help plant teams diagnose pump faults. | first_frame_test | 6 | 0 | 0 | 2.2s / 15s | — | — |
 | 24h | 33.47 | New careers page. Same employee complaints. | FEED | 6 | 0 | 0 | — | 0 | 0 |
@@ -104,6 +105,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 32.29 | Great customer story. No permission to post. | standard_explainer | 5 | 0 | 0 | 1.8s / 35s | — | — |
 | 24h | 27.69 | The credit note closed. Did the issue? | standard_explainer | 5 | 0 | 0 | 1.2s / 43s | — | — |
 | 24h | 24.26 | Slide ten finally asks for the money. | FEED | 5 | 0 | 0 | — | 0 | 0 |
+| 7d | 169.04 | Slide ten finally asks for the money. | FEED | 8 | 0 | 0 | — | 0 | 0 |
 | 24h | 24.25 | One dashboard. Three different questions. | standard_explainer | 12 | 0 | 0 | 3.0s / 37s | — | — |
 | 7d | 168.8 | One dashboard. Three different questions. | standard_explainer | 14 | 0 | 0 | 3.5s / 37s | — | — |
 | 24h | 25.85 | Nobody uses it. Why renew it? | short_explainer | 3 | 0 | 0 | 2.0s / 30s | — | — |

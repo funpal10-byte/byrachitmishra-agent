@@ -1,0 +1,59 @@
+{
+  "id": "18120506261275519",
+  "posted": "2026-12-16T23:25:41+0000",
+  "type": "FEED",
+  "permalink": "https://www.instagram.com/p/DhBx3Bajz7Z/",
+  "hook": "Slide ten finally asks for the money.",
+  "reach": 8,
+  "views": 16,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "profile_visits": 0,
+  "follows": 0,
+  "avg_watch_time": null,
+  "total_watch_time": null,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "follows",
+    "likes",
+    "profile_visits",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "cluster": "leadership",
+      "key": "board_presentation_template",
+      "question": "How do we present marketing spend to a skeptical board without getting stuck in campaign-level detail?",
+      "tool": "Board decision template linking an approval request to its alternative, evidence, underperformance response and checkpoint.",
+      "novelty": "Moves the 'ask' to the first slide and renames brand vs activation spend as a rupee-value allocation, preventing line-item cutting."
+    },
+    "pillar": "ai_in_practice",
+    "hook_words": 7,
+    "hook_characters": 37,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "20:00"
+    },
+    "duration_seconds": null,
+    "early_payoff": false,
+    "scheduled_for": "2026-12-16T20:00:00+05:30"
+  },
+  "measurement_window": "7d",
+  "age_hours": 169.04,
+  "observed_at": "2026-12-24T00:28:03+00:00"
+}
