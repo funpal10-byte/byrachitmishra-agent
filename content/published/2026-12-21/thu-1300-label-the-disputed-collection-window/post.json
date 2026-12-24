@@ -13,7 +13,7 @@
   "hook_reason": "Starts with the work the reader can do and uses the following panels to make it concrete.",
   "early_payoff": true,
   "content_version": 4,
-  "status": "approved",
+  "status": "published",
   "scheduled_for": "2026-12-24T13:00:00+05:30",
   "caption": "Mark the extra pickup slot unresolved.\n\nA sales-to-service handover should record what the customer actually bought. Imagine a flexible collection window was discussed in a demo but the signed schedule is narrower. Mark the signed window agreed and the extra request unresolved. Have dispatch confirm an option and assign one person to explain it before kickoff.\n\nRead the source: https://www.rachitmishra.in/2026/11/03/sales-to-service-handover-checklist/",
   "alt_text": "Label the disputed collection window. A green editorial guide.",
@@ -197,5 +197,7 @@
     "issues": [],
     "reviewed_by": "Codex",
     "review_notes": "Reviewed copy, source support, distinct decisions and visible payoff."
-  }
+  },
+  "published_at": "2026-12-24T19:11:50.488082+05:30",
+  "media_id": "18114988517256680"
 }
