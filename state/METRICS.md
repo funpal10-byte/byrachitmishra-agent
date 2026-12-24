@@ -1,13 +1,13 @@
 # Metrics
 
-_Fetched 2026-12-24T11:36:56+00:00_
+_Fetched 2026-12-24T18:51:28+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **408**
-- Mean reach per post: **8.2**
+- Total reach: **390**
+- Mean reach per post: **7.8**
 - Best single post: **26**
-- Total saves: **1**  ·  sends: **0**
+- Total saves: **0**  ·  sends: **0**
 
 > **Read this before drawing conclusions.** At this volume and
 > reach, the gap between the best and worst post here is noise,
@@ -17,8 +17,8 @@ _Fetched 2026-12-24T11:36:56+00:00_
 
 ## Most sent and saved
 
-- **0 sends · 1 saves · 24 reach** — A generic statement doubles crisis damage.
-- **0 sends · 0 saves · 5 reach** — An email open cannot route a complaint.
+- **0 sends · 0 saves · 5 reach** — Mark the extra pickup slot unresolved.
+- **0 sends · 0 saves · 6 reach** — An email open cannot route a complaint.
 - **0 sends · 0 saves · 10 reach** — Name the deputy before the drill.
 - **0 sends · 0 saves · 4 reach** — Put test limits beside the pump claim.
 - **0 sends · 0 saves · 7 reach** — Write down who you would turn away.
@@ -26,16 +26,17 @@ _Fetched 2026-12-24T11:36:56+00:00_
 ## Widest reach
 
 - **26** — Is a 3-point brand lift just noise?
-- **24** — A generic statement doubles crisis damage.
 - **14** — One dashboard. Three different questions.
 - **14** — Deploying AI without redlines is a liability.
 - **13** — AI search ignores your official website.
+- **12** — Trust breaks when claims outpace plant ops.
 
 ## Every post
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-23 | FEED | 5 | 0 | 0 | None | An email open cannot route a complaint. |
+| 2026-12-24 | REELS | 5 | 0 | 0 | 604 | Mark the extra pickup slot unresolved. |
+| 2026-12-23 | FEED | 6 | 0 | 0 | None | An email open cannot route a complaint. |
 | 2026-12-23 | REELS | 10 | 0 | 0 | 2235 | Name the deputy before the drill. |
 | 2026-12-22 | REELS | 4 | 0 | 0 | 6162 | Put test limits beside the pump claim. |
 | 2026-12-21 | FEED | 7 | 0 | 0 | None | Write down who you would turn away. |
@@ -84,7 +85,6 @@ _Fetched 2026-12-24T11:36:56+00:00_
 | 2026-11-15 | FEED | 10 | 0 | 0 | None | Most case studies hide the messy middle. |
 | 2026-11-13 | FEED | 7 | 0 | 0 | None | The deal is signed. Now real risk begins. |
 | 2026-11-13 | REELS | 8 | 0 | 0 | 2530 | Generated copy dies in legal compliance gates. |
-| 2026-11-12 | REELS | 24 | 1 | 0 | 2324 | A generic statement doubles crisis damage. |
 
 # Timing experiments
 
@@ -105,6 +105,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 25.98 | Same template. A new promise slipped in. | FEED | 3 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.29 | Great customer story. No permission to post. | standard_explainer | 5 | 0 | 0 | 1.8s / 35s | — | — |
 | 24h | 27.69 | The credit note closed. Did the issue? | standard_explainer | 5 | 0 | 0 | 1.2s / 43s | — | — |
+| 7d | 169.95 | The credit note closed. Did the issue? | standard_explainer | 5 | 0 | 0 | 1.0s / 43s | — | — |
 | 24h | 24.26 | Slide ten finally asks for the money. | FEED | 5 | 0 | 0 | — | 0 | 0 |
 | 7d | 169.04 | Slide ten finally asks for the money. | FEED | 8 | 0 | 0 | — | 0 | 0 |
 | 24h | 24.25 | One dashboard. Three different questions. | standard_explainer | 12 | 0 | 0 | 3.0s / 37s | — | — |
