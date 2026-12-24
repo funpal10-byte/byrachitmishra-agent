@@ -1,0 +1,58 @@
+{
+  "id": "17949570615383843",
+  "posted": "2026-12-23T05:51:07+0000",
+  "type": "REELS",
+  "permalink": "https://www.instagram.com/reel/DhR6oXhzvPd/",
+  "hook": "Name the deputy before the drill.",
+  "reach": 10,
+  "views": 11,
+  "likes": 1,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 1,
+  "profile_visits": null,
+  "follows": null,
+  "avg_watch_time": 2235,
+  "total_watch_time": 20121,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "ig_reels_avg_watch_time",
+    "ig_reels_video_view_total_time",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "standard_explainer",
+    "reader_decision": {
+      "key": "rehearse_the_missing_approver",
+      "question": "Rehearse the missing approver?",
+      "tool": "Rehearse the missing approver",
+      "novelty": "A distinct working decision and visible example."
+    },
+    "pillar": "reputation",
+    "hook_words": 6,
+    "hook_characters": 33,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "08:30"
+    },
+    "duration_seconds": 30,
+    "early_payoff": true,
+    "scheduled_for": "2026-12-23T08:30:00+05:30"
+  },
+  "measurement_window": "24h",
+  "age_hours": 29.76,
+  "observed_at": "2026-12-24T11:36:56+00:00"
+}
