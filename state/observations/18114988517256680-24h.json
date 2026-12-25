@@ -1,0 +1,63 @@
+{
+  "id": "18114988517256680",
+  "posted": "2026-12-24T13:41:43+0000",
+  "type": "REELS",
+  "permalink": "https://www.instagram.com/reel/DhVVWGso-a-/",
+  "hook": "Mark the extra pickup slot unresolved.",
+  "reach": 8,
+  "views": 9,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "profile_visits": null,
+  "follows": null,
+  "avg_watch_time": 660,
+  "total_watch_time": 5281,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "ig_reels_avg_watch_time",
+    "ig_reels_video_view_total_time",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "standard_explainer",
+    "reader_decision": {
+      "key": "label_the_disputed_collection_window",
+      "question": "Label the disputed collection window?",
+      "tool": "Label the disputed collection window",
+      "novelty": "A distinct working decision and visible example."
+    },
+    "pillar": "reputation",
+    "hook_words": 6,
+    "hook_characters": 38,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": true,
+      "selected_time": "13:00",
+      "candidates": [
+        "13:00",
+        "17:00"
+      ],
+      "week_index": 0
+    },
+    "duration_seconds": 32,
+    "early_payoff": true,
+    "scheduled_for": "2026-12-24T13:00:00+05:30"
+  },
+  "measurement_window": "24h",
+  "age_hours": 29.09,
+  "observed_at": "2026-12-25T18:47:20+00:00"
+}

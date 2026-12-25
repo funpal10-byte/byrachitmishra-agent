@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T11:36:51+00:00",
+  "fetched_at": "2026-12-25T18:47:20+00:00",
   "count": 50,
   "posts": [
     {
@@ -8,8 +8,8 @@
       "type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhXDsRzhi6c/",
       "hook": "Define what makes a site visit qualified.",
-      "reach": 4,
-      "views": 6,
+      "reach": 7,
+      "views": 13,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -17,8 +17,8 @@
       "total_interactions": 0,
       "profile_visits": null,
       "follows": null,
-      "avg_watch_time": 2055,
-      "total_watch_time": 8222,
+      "avg_watch_time": 7457,
+      "total_watch_time": 52201,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",
@@ -289,7 +289,7 @@
       "permalink": "https://www.instagram.com/p/DhOAQLwIRD7/",
       "hook": "Write down who you would turn away.",
       "reach": 7,
-      "views": 20,
+      "views": 22,
       "likes": 0,
       "comments": 0,
       "saved": 0,

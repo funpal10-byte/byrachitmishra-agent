@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-25T11:36:51+00:00_
+_Fetched 2026-12-25T18:47:20+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **401**
-- Mean reach per post: **8.0**
+- Total reach: **404**
+- Mean reach per post: **8.1**
 - Best single post: **26**
 - Total saves: **0**  ·  sends: **0**
 
@@ -17,7 +17,7 @@ _Fetched 2026-12-25T11:36:51+00:00_
 
 ## Most sent and saved
 
-- **0 sends · 0 saves · 4 reach** — Define what makes a site visit qualified.
+- **0 sends · 0 saves · 7 reach** — Define what makes a site visit qualified.
 - **0 sends · 0 saves · 8 reach** — Mark the extra pickup slot unresolved.
 - **0 sends · 0 saves · 7 reach** — An email open cannot route a complaint.
 - **0 sends · 0 saves · 11 reach** — Name the deputy before the drill.
@@ -35,7 +35,7 @@ _Fetched 2026-12-25T11:36:51+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-25 | REELS | 4 | 0 | 0 | 2055 | Define what makes a site visit qualified. |
+| 2026-12-25 | REELS | 7 | 0 | 0 | 7457 | Define what makes a site visit qualified. |
 | 2026-12-24 | REELS | 8 | 0 | 0 | 660 | Mark the extra pickup slot unresolved. |
 | 2026-12-23 | FEED | 7 | 0 | 0 | None | An email open cannot route a complaint. |
 | 2026-12-23 | REELS | 11 | 0 | 0 | 2256 | Name the deputy before the drill. |
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 29.09 | Mark the extra pickup slot unresolved. | standard_explainer | 8 | 0 | 0 | 0.7s / 32s | — | — |
 | 24h | 28.59 | An email open cannot route a complaint. | slide-two payoff | 6 | 0 | 0 | — | 0 | 0 |
 | 24h | 29.76 | Name the deputy before the drill. | standard_explainer | 10 | 0 | 0 | 2.2s / 30s | — | — |
 | 24h | 29.24 | Put test limits beside the pump claim. | first_frame_test | 4 | 0 | 0 | 6.2s / 15s | — | — |
@@ -104,6 +105,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 33.47 | New careers page. Same employee complaints. | FEED | 6 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.13 | Email opened. Promise understood? | FEED | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 25.98 | Same template. A new promise slipped in. | FEED | 3 | 0 | 0 | — | 0 | 0 |
+| 7d | 168.9 | Same template. A new promise slipped in. | FEED | 4 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.29 | Great customer story. No permission to post. | standard_explainer | 5 | 0 | 0 | 1.8s / 35s | — | — |
 | 7d | 173.61 | Great customer story. No permission to post. | standard_explainer | 7 | 0 | 0 | 1.4s / 35s | — | — |
 | 24h | 27.69 | The credit note closed. Did the issue? | standard_explainer | 5 | 0 | 0 | 1.2s / 43s | — | — |
