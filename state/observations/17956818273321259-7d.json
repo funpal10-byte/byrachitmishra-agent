@@ -1,0 +1,59 @@
+{
+  "id": "17956818273321259",
+  "posted": "2026-12-18T05:59:59+0000",
+  "type": "REELS",
+  "permalink": "https://www.instagram.com/reel/DhFDvQLIHH_/",
+  "hook": "Great customer story. No permission to post.",
+  "reach": 7,
+  "views": 10,
+  "likes": 1,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 1,
+  "profile_visits": null,
+  "follows": null,
+  "avg_watch_time": 1429,
+  "total_watch_time": 12868,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "ig_reels_avg_watch_time",
+    "ig_reels_video_view_total_time",
+    "likes",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "reel",
+    "reel_variant": "standard_explainer",
+    "reader_decision": {
+      "cluster": "positioning",
+      "key": "customer_story_permission_brief",
+      "question": "How do we prepare a customer story that can obtain informed publication approval?",
+      "tool": "Customer-story permissions brief specifying contributor, approved facts, attribution, approval route and publication channels.",
+      "novelty": "Adds an early permissions and scope workflow rather than repeating the product-consequence storytelling argument."
+    },
+    "pillar": "ai_marketing",
+    "hook_words": 7,
+    "hook_characters": 44,
+    "visual_treatment": "visual_explainer",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "08:30"
+    },
+    "duration_seconds": 35,
+    "early_payoff": false,
+    "scheduled_for": "2026-12-18T08:30:00+05:30"
+  },
+  "measurement_window": "7d",
+  "age_hours": 173.61,
+  "observed_at": "2026-12-25T11:36:51+00:00"
+}

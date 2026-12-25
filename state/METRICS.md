@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-25T00:19:57+00:00_
+_Fetched 2026-12-25T11:36:51+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **390**
-- Mean reach per post: **7.8**
+- Total reach: **401**
+- Mean reach per post: **8.0**
 - Best single post: **26**
 - Total saves: **0**  ·  sends: **0**
 
@@ -17,11 +17,11 @@ _Fetched 2026-12-25T00:19:57+00:00_
 
 ## Most sent and saved
 
-- **0 sends · 0 saves · 5 reach** — Mark the extra pickup slot unresolved.
-- **0 sends · 0 saves · 6 reach** — An email open cannot route a complaint.
-- **0 sends · 0 saves · 10 reach** — Name the deputy before the drill.
-- **0 sends · 0 saves · 4 reach** — Put test limits beside the pump claim.
-- **0 sends · 0 saves · 7 reach** — Write down who you would turn away.
+- **0 sends · 0 saves · 4 reach** — Define what makes a site visit qualified.
+- **0 sends · 0 saves · 8 reach** — Mark the extra pickup slot unresolved.
+- **0 sends · 0 saves · 7 reach** — An email open cannot route a complaint.
+- **0 sends · 0 saves · 11 reach** — Name the deputy before the drill.
+- **0 sends · 0 saves · 5 reach** — Put test limits beside the pump claim.
 
 ## Widest reach
 
@@ -29,34 +29,35 @@ _Fetched 2026-12-25T00:19:57+00:00_
 - **14** — One dashboard. Three different questions.
 - **14** — Deploying AI without redlines is a liability.
 - **13** — AI search ignores your official website.
-- **12** — Trust breaks when claims outpace plant ops.
+- **12** — Email opened. Promise understood?
 
 ## Every post
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-24 | REELS | 5 | 0 | 0 | 604 | Mark the extra pickup slot unresolved. |
-| 2026-12-23 | FEED | 6 | 0 | 0 | None | An email open cannot route a complaint. |
-| 2026-12-23 | REELS | 10 | 0 | 0 | 2235 | Name the deputy before the drill. |
-| 2026-12-22 | REELS | 4 | 0 | 0 | 6162 | Put test limits beside the pump claim. |
+| 2026-12-25 | REELS | 4 | 0 | 0 | 2055 | Define what makes a site visit qualified. |
+| 2026-12-24 | REELS | 8 | 0 | 0 | 660 | Mark the extra pickup slot unresolved. |
+| 2026-12-23 | FEED | 7 | 0 | 0 | None | An email open cannot route a complaint. |
+| 2026-12-23 | REELS | 11 | 0 | 0 | 2256 | Name the deputy before the drill. |
+| 2026-12-22 | REELS | 5 | 0 | 0 | 6028 | Put test limits beside the pump claim. |
 | 2026-12-21 | FEED | 7 | 0 | 0 | None | Write down who you would turn away. |
-| 2026-12-21 | REELS | 7 | 0 | 0 | 1964 | Help plant teams diagnose pump faults. |
-| 2026-12-20 | FEED | 6 | 0 | 0 | None | New careers page. Same employee complaints. |
-| 2026-12-19 | FEED | 11 | 0 | 0 | None | Email opened. Promise understood? |
+| 2026-12-21 | REELS | 8 | 0 | 0 | 1923 | Help plant teams diagnose pump faults. |
+| 2026-12-20 | FEED | 7 | 0 | 0 | None | New careers page. Same employee complaints. |
+| 2026-12-19 | FEED | 12 | 0 | 0 | None | Email opened. Promise understood? |
 | 2026-12-18 | FEED | 4 | 0 | 0 | None | Same template. A new promise slipped in. |
-| 2026-12-18 | REELS | 6 | 0 | 0 | 1529 | Great customer story. No permission to post. |
+| 2026-12-18 | REELS | 7 | 0 | 0 | 1429 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1021 | The credit note closed. Did the issue? |
-| 2026-12-16 | FEED | 8 | 0 | 0 | None | Slide ten finally asks for the money. |
+| 2026-12-16 | FEED | 9 | 0 | 0 | None | Slide ten finally asks for the money. |
 | 2026-12-16 | REELS | 14 | 0 | 0 | 3516 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 4 | 0 | 0 | 1724 | Nobody uses it. Why renew it? |
-| 2026-12-15 | FEED | 9 | 0 | 0 | None | Your AI agrees. What did you learn? |
+| 2026-12-15 | FEED | 10 | 0 | 0 | None | Your AI agrees. What did you learn? |
 | 2026-12-14 | REELS | 6 | 0 | 0 | 2003 | “Reliable” needs more than a warmer tone. |
-| 2026-12-13 | REELS | 8 | 0 | 0 | 1935 | Does your support promise include everywhere? |
+| 2026-12-13 | REELS | 9 | 0 | 0 | 1760 | Does your support promise include everywhere? |
 | 2026-12-13 | FEED | 7 | 0 | 0 | None | An empty calendar needs a better interview. |
 | 2026-12-13 | FEED | 4 | 0 | 0 | None | Happy users. An unhappy renewal sponsor. |
 | 2026-12-12 | FEED | 4 | 0 | 0 | None | A big audience can still miss your buyers. |
-| 2026-12-11 | FEED | 4 | 0 | 0 | None | AI copy passes grammar checks but invents facts. |
-| 2026-12-11 | REELS | 6 | 0 | 0 | 2779 | The complaint is logged. Who closes it? |
+| 2026-12-11 | FEED | 5 | 0 | 0 | None | AI copy passes grammar checks but invents facts. |
+| 2026-12-11 | REELS | 7 | 0 | 0 | 2393 | The complaint is logged. Who closes it? |
 | 2026-12-11 | REELS | 4 | 0 | 0 | 7430 | Your quarter is full. What will it decide? |
 | 2026-12-11 | REELS | 3 | 0 | 0 | 4063 | Your case study opens with the wrong hero. |
 | 2026-12-04 | FEED | 5 | 0 | 0 | None | Can your buyer defend the recommendation? |
@@ -84,7 +85,6 @@ _Fetched 2026-12-25T00:19:57+00:00_
 | 2026-11-16 | FEED | 8 | 0 | 0 | None | Activity is not executive visibility |
 | 2026-11-15 | FEED | 10 | 0 | 0 | None | Most case studies hide the messy middle. |
 | 2026-11-13 | FEED | 7 | 0 | 0 | None | The deal is signed. Now real risk begins. |
-| 2026-11-13 | REELS | 8 | 0 | 0 | 2530 | Generated copy dies in legal compliance gates. |
 
 # Timing experiments
 
@@ -105,6 +105,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 32.13 | Email opened. Promise understood? | FEED | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 25.98 | Same template. A new promise slipped in. | FEED | 3 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.29 | Great customer story. No permission to post. | standard_explainer | 5 | 0 | 0 | 1.8s / 35s | — | — |
+| 7d | 173.61 | Great customer story. No permission to post. | standard_explainer | 7 | 0 | 0 | 1.4s / 35s | — | — |
 | 24h | 27.69 | The credit note closed. Did the issue? | standard_explainer | 5 | 0 | 0 | 1.2s / 43s | — | — |
 | 7d | 169.95 | The credit note closed. Did the issue? | standard_explainer | 5 | 0 | 0 | 1.0s / 43s | — | — |
 | 24h | 24.26 | Slide ten finally asks for the money. | FEED | 5 | 0 | 0 | — | 0 | 0 |
