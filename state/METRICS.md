@@ -1,6 +1,6 @@
 # Metrics
 
-_Fetched 2026-12-24T18:51:28+00:00_
+_Fetched 2026-12-25T00:19:57+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 28.59 | An email open cannot route a complaint. | slide-two payoff | 6 | 0 | 0 | — | 0 | 0 |
 | 24h | 29.76 | Name the deputy before the drill. | standard_explainer | 10 | 0 | 0 | 2.2s / 30s | — | — |
 | 24h | 29.24 | Put test limits beside the pump claim. | first_frame_test | 4 | 0 | 0 | 6.2s / 15s | — | — |
 | 24h | 26.06 | Write down who you would turn away. | slide-two payoff | 3 | 0 | 0 | — | 0 | 0 |
