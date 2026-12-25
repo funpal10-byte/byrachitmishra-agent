@@ -13,7 +13,7 @@
   "hook_reason": "Starts with the work the reader can do and uses the following panels to make it concrete.",
   "early_payoff": true,
   "content_version": 4,
-  "status": "approved",
+  "status": "published",
   "scheduled_for": "2026-12-25T08:30:00+05:30",
   "caption": "Define what makes a site visit qualified.\n\nLead quality starts with a definition sales can apply. On December 16, Google discussed balancing lead volume and lead quality in Ads Decoded. Before changing a campaign, sales and marketing can agree on one downstream event they can record consistently. For example, define a qualified site visit as a booked visit with the site and project confirmed. Compare a sample with sales before using that event to guide optimisation.\n\nRead the source: https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
   "alt_text": "Send back the first useful lead milestone. A green editorial guide.",
@@ -192,5 +192,7 @@
     "issues": [],
     "reviewed_by": "Codex",
     "review_notes": "Reviewed copy, source support, distinct decisions and visible payoff."
-  }
+  },
+  "published_at": "2026-12-25T11:16:01.918031+05:30",
+  "media_id": "18041368703905748"
 }
