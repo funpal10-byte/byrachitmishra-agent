@@ -1,6 +1,14 @@
 name: RM monthly Blender production
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "editorial/monthly_copy.json"
+      - "editorial/instagram_plan.json"
+      - "agent/monthly_production.py"
+      - "blender/editorial_scene.py"
+      - ".github/workflows/rm-monthly-production.yml"
   schedule:
     - cron: '15 2 * * *' # 07:45 IST; fixed 30-day baseline; no duplicate content jobs
 permissions:
