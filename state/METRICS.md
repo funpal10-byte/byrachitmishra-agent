@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-25T18:47:20+00:00_
+_Fetched 2026-12-26T00:08:39+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **404**
-- Mean reach per post: **8.1**
+- Total reach: **398**
+- Mean reach per post: **8.0**
 - Best single post: **26**
 - Total saves: **0**  ·  sends: **0**
 
@@ -17,11 +17,11 @@ _Fetched 2026-12-25T18:47:20+00:00_
 
 ## Most sent and saved
 
+- **0 sends · 0 saves · 1 reach** — Could another site get that result?
 - **0 sends · 0 saves · 7 reach** — Define what makes a site visit qualified.
 - **0 sends · 0 saves · 8 reach** — Mark the extra pickup slot unresolved.
 - **0 sends · 0 saves · 7 reach** — An email open cannot route a complaint.
 - **0 sends · 0 saves · 11 reach** — Name the deputy before the drill.
-- **0 sends · 0 saves · 5 reach** — Put test limits beside the pump claim.
 
 ## Widest reach
 
@@ -35,6 +35,7 @@ _Fetched 2026-12-25T18:47:20+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
+| 2026-12-25 | FEED | 1 | 0 | 0 | None | Could another site get that result? |
 | 2026-12-25 | REELS | 7 | 0 | 0 | 7457 | Define what makes a site visit qualified. |
 | 2026-12-24 | REELS | 8 | 0 | 0 | 660 | Mark the extra pickup slot unresolved. |
 | 2026-12-23 | FEED | 7 | 0 | 0 | None | An email open cannot route a complaint. |
@@ -84,7 +85,6 @@ _Fetched 2026-12-25T18:47:20+00:00_
 | 2026-11-17 | REELS | 13 | 0 | 0 | 2185 | AI search ignores your official website. |
 | 2026-11-16 | FEED | 8 | 0 | 0 | None | Activity is not executive visibility |
 | 2026-11-15 | FEED | 10 | 0 | 0 | None | Most case studies hide the messy middle. |
-| 2026-11-13 | FEED | 7 | 0 | 0 | None | The deal is signed. Now real risk begins. |
 
 # Timing experiments
 

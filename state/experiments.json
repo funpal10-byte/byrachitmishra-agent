@@ -1,6 +1,39 @@
 {
-  "fetched_at": "2026-12-25T18:47:20+00:00",
+  "fetched_at": "2026-12-26T00:08:39+00:00",
   "posts": [
+    {
+      "id": "18029653040927307",
+      "posted": "2026-12-25T19:05:42+0000",
+      "hook": "Could another site get that result?",
+      "experiment": {
+        "hook_type": "distinction",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "key": "make_the_result_transferable",
+          "question": "Make the result transferable?",
+          "tool": "Make the result transferable",
+          "novelty": "A distinct working decision and visible example."
+        },
+        "pillar": "ai_in_practice",
+        "hook_words": 6,
+        "hook_characters": 35,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "19:00"
+        },
+        "duration_seconds": null,
+        "early_payoff": true,
+        "scheduled_for": "2026-12-25T19:00:00+05:30"
+      },
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": null
+    },
     {
       "id": "18041368703905748",
       "posted": "2026-12-25T05:45:55+0000",
@@ -1489,32 +1522,6 @@
         "scheduled_for": "2026-11-15T10:30:00+05:30"
       },
       "reach": 10,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": null
-    },
-    {
-      "id": "18091910147275708",
-      "posted": "2026-11-13T16:10:11+0000",
-      "hook": "The deal is signed. Now real risk begins.",
-      "experiment": {
-        "hook_type": "claim",
-        "evidence_type": "source",
-        "format": "carousel",
-        "pillar": "ai_in_practice",
-        "hook_words": 8,
-        "hook_characters": 41,
-        "visual_treatment": "carousel",
-        "cover_visual": "",
-        "schedule": {
-          "active": false,
-          "selected_time": "19:00"
-        },
-        "duration_seconds": null,
-        "early_payoff": false,
-        "scheduled_for": "2026-11-13T19:00:00+05:30"
-      },
-      "reach": 7,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
