@@ -1,5 +1,14 @@
 # @byrachitmishra — content agent
 
+## 2027 editorial intelligence (draft-only preview)
+
+Review the [Instagram-first strategy and agentic workflow](editorial/AGENT_WORKFLOW.md) and [30-idea plan](editorial/instagram_plan.json). Run `python -m agent.instagram_intelligence` or manually dispatch **Instagram intelligence - draft only** after merge. The review pack contains a 13-post calendar and five starter production briefs, with no model calls or publishing. [Optional Blender scene source](blender/README.md) is included.
+
+The legacy drafting workflow below is preserved for manual recovery only; its automatic schedule is retired on merge. Existing approved posts and publishing workflows remain unchanged. Do not manually dispatch the legacy generator unless intentionally recovering a historical batch. Never commit private account analytics to this public repository.
+
+---
+
+
 The active brief is the root **`brand.yml`**. `brand/brand.yml` is historical.
 See [the September project reset](docs/project-reset.md) for the editorial
 purpose and implementation gaps corrected. Run `python tools/preview_reset.py`
