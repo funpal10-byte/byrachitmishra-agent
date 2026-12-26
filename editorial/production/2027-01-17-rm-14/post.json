@@ -1,0 +1,129 @@
+{
+  "content_version": 4,
+  "rm_monthly": true,
+  "rm_id": 14,
+  "status": "draft",
+  "title": "How a menu frames your choice",
+  "pillar": "b2b_brand",
+  "format": "carousel",
+  "primary_keyword": "consumer psychology",
+  "claim": "A menu can be audited for presentation choices, separately from food preferences.",
+  "hook": "How a menu frames your choice",
+  "caption": "How a menu frames your choice\n\nConsumer psychology starts with noticing the choice environment. Here is a menu-reading checklist: set a budget, compare similar options, look beyond highlights and inspect add-ons. This is an illustrative menu, not a claim about every restaurant. Use this checklist on your next menu.",
+  "alt_text": "Original stylized 3D illustration and RM editorial text: How a menu frames your choice",
+  "hashtags": [
+    "#ByRachitMishra",
+    "#TheresAReason",
+    "#ConsumerPsychology"
+  ],
+  "evidence": {
+    "type": "framework",
+    "detail": "Original hypothetical menu; no claim that a layout guarantees purchase."
+  },
+  "claim_support": [
+    {
+      "claim": "A menu can be audited for presentation choices, separately from food preferences.",
+      "source_excerpt": "Original hypothetical menu; no claim that a layout guarantees purchase.",
+      "source_url": "",
+      "scope": "Illustrative; no guaranteed outcome",
+      "basis": "Original practical exercise"
+    }
+  ],
+  "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "Look beyond the highlighted recommendation.",
+      "Check add-ons and the final price."
+    ]
+  },
+  "cta": "Use this checklist on your next menu.",
+  "scheduled_for": "2027-01-17T11:00:00+05:30",
+  "series": "There's a Reason",
+  "author": "Rachit Mishra",
+  "rm_scene": "menu",
+  "slides": [
+    {
+      "headline": "How a menu frames your choice"
+    },
+    {
+      "headline": "First, decide what you want to spend.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "First, decide what you want to spend."
+          },
+          {
+            "label": "Compare",
+            "detail": "Compare similar dishes side by side."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Compare similar dishes side by side.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Compare similar dishes side by side."
+          },
+          {
+            "label": "Compare",
+            "detail": "Look beyond the highlighted recommendation."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Look beyond the highlighted recommendation.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Look beyond the highlighted recommendation."
+          },
+          {
+            "label": "Compare",
+            "detail": "Check add-ons and the final price."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Check add-ons and the final price.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Check add-ons and the final price."
+          },
+          {
+            "label": "Compare",
+            "detail": "Order for your need, not the layout."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Order for your need, not the layout."
+    }
+  ],
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ]
+}

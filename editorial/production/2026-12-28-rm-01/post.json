@@ -1,0 +1,115 @@
+{
+  "content_version": 4,
+  "rm_monthly": true,
+  "rm_id": 1,
+  "status": "draft",
+  "title": "Why buy the larger popcorn?",
+  "pillar": "b2b_brand",
+  "format": "reel",
+  "primary_keyword": "consumer psychology",
+  "claim": "The middle price can change how attractive the large looks.",
+  "hook": "Why buy the larger popcorn?",
+  "caption": "Why buy the larger popcorn?\n\nA consumer psychology example. Three hypothetical prices: ₹180, ₹320, ₹350. The middle option may make the large appear attractive even if you didn't need more popcorn. Compare the small and large first; the real extra spend is ₹170. Prices are illustrative. Which size would you choose?",
+  "alt_text": "Original stylized 3D illustration and RM editorial text: Why buy the larger popcorn?",
+  "hashtags": [
+    "#ByRachitMishra",
+    "#TheresAReason",
+    "#ConsumerPsychology"
+  ],
+  "evidence": {
+    "type": "source",
+    "detail": "Illustrative ₹180/₹320/₹350 prices. Choice-set research: Huber, Payne and Puto (1982), doi:10.1086/208899; not a claim of exact decoy conditions or cinema intent.",
+    "source_url": "https://doi.org/10.1086/208899"
+  },
+  "claim_support": [
+    {
+      "claim": "The middle price can change how attractive the large looks.",
+      "source_excerpt": "Illustrative ₹180/₹320/₹350 prices. Choice-set research: Huber, Payne and Puto (1982), doi:10.1086/208899; not a claim of exact decoy conditions or cinema intent.",
+      "source_url": "https://doi.org/10.1086/208899",
+      "scope": "Illustrative; no guaranteed outcome",
+      "basis": "Source-backed interpretation"
+    }
+  ],
+  "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "Compare the small and large first.",
+      "Ask if the extra quantity is worth ₹170."
+    ]
+  },
+  "cta": "Which size would you choose?",
+  "scheduled_for": "2026-12-28T20:00:00+05:30",
+  "series": "There's a Reason",
+  "author": "Rachit Mishra",
+  "rm_scene": "popcorn",
+  "reel_script": [
+    {
+      "timecode": "0:00-0:04",
+      "onscreen": "Why buy the larger popcorn?",
+      "voiceover": "Why buy the larger popcorn?"
+    },
+    {
+      "timecode": "0:04-0:10",
+      "onscreen": "Small ₹180 · Medium ₹320 · Large ₹350",
+      "voiceover": "Small ₹180 · Medium ₹320 · Large ₹350",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Small ₹180 · Medium ₹320 · Large ₹350"
+          },
+          {
+            "label": "Compare",
+            "detail": "The large is only ₹30 more than medium."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:10-0:14",
+      "onscreen": "The large is only ₹30 more than medium.",
+      "voiceover": "The large is only ₹30 more than medium.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "The large is only ₹30 more than medium."
+          },
+          {
+            "label": "Compare",
+            "detail": "Compare the small and large first."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:14-0:18",
+      "onscreen": "Compare the small and large first.",
+      "voiceover": "Compare the small and large first."
+    },
+    {
+      "timecode": "0:18-0:22",
+      "onscreen": "Ask if the extra quantity is worth ₹170.",
+      "voiceover": "Ask if the extra quantity is worth ₹170."
+    },
+    {
+      "timecode": "0:22-0:26",
+      "onscreen": "Buy the size that fits your appetite.",
+      "voiceover": "Buy the size that fits your appetite."
+    }
+  ],
+  "reel_cover": {
+    "headline": "The ₹30 popcorn choice",
+    "signal": "Illustrative example",
+    "layout": "signal"
+  },
+  "images": [
+    "reel-cover.jpg"
+  ],
+  "video": "reel.mp4"
+}

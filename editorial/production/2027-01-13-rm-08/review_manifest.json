@@ -1,0 +1,9 @@
+{
+  "files": {
+    "post.json": "8821d2795eb428fedcd9a3ea176b5dd05c0105d17a728149a827e003c587abee",
+    "reel-cover.jpg": "8b5a60dac76ccab545f96475d3e972450279a305e2c24d32252ab56c1e1d069b",
+    "reel.mp4": "0fa063ee2bb0ca38fb908a4fd1ec15525dcc5f86436636d816609baedfaf1b70"
+  },
+  "review_required": true,
+  "voice": "espeak-ng synthetic preview"
+}
