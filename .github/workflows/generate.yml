@@ -1,11 +1,8 @@
-name: Draft daily for weekly approval
+name: Legacy blog-first draft (manual recovery only)
 
-# Daily 06:00, 14:00 and 18:00 IST. A persistent daily drafting budget means
-# retries do not multiply output; afternoon runs can resume after quota reset.
-# A complete review PR or approved week is skipped without spending model quota.
+# Automatic legacy generation retired for Instagram Intelligence 2027.
+# Existing checkpoints and manual recovery remain available; no publishing change.
 on:
-  schedule:
-    - cron: "30 0,8,12 * * *"
   workflow_dispatch:
     inputs:
       week_start:
