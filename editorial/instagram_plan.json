@@ -1,0 +1,659 @@
+{
+  "version": "2027.1",
+  "author": "Rachit Mishra",
+  "handle": "byrachitmishra",
+  "positioning": "The extraordinary thinking behind ordinary things. Brands, behavior, creativity and AI through a marketer's lens.",
+  "audience": "India-first; curious consumers, aspiring marketers, creative enthusiasts and young professionals (hypothesis).",
+  "bio": "Brands. Behavior. Creativity. AI.\nMaking sense of the things we see, buy & experience.\nLife through a marketer's lens 📷",
+  "pillars": {
+    "brands": {
+      "weight": 35,
+      "series": "Behind the Brand"
+    },
+    "behavior": {
+      "weight": 25,
+      "series": "There's a Reason"
+    },
+    "ai": {
+      "weight": 20,
+      "series": "The AI Experiment"
+    },
+    "photo": {
+      "weight": 15,
+      "series": "Through My Lens"
+    },
+    "career": {
+      "weight": 5,
+      "series": "What Experience Teaches"
+    }
+  },
+  "start": "2026-12-28",
+  "days": 30,
+  "calendar": [
+    {
+      "offset": 0,
+      "id": 1,
+      "time_ist": "20:00"
+    },
+    {
+      "offset": 4,
+      "id": 4,
+      "time_ist": "11:00"
+    },
+    {
+      "offset": 6,
+      "id": 2,
+      "time_ist": "20:00"
+    },
+    {
+      "offset": 9,
+      "id": 3,
+      "time_ist": "20:00"
+    },
+    {
+      "offset": 11,
+      "id": 6,
+      "time_ist": "20:00"
+    },
+    {
+      "offset": 12,
+      "id": 5,
+      "time_ist": "11:00"
+    },
+    {
+      "offset": 14,
+      "id": 7,
+      "time_ist": "20:00"
+    },
+    {
+      "offset": 16,
+      "id": 8,
+      "time_ist": "20:00"
+    },
+    {
+      "offset": 18,
+      "id": 9,
+      "time_ist": "20:00"
+    },
+    {
+      "offset": 20,
+      "id": 14,
+      "time_ist": "11:00"
+    },
+    {
+      "offset": 22,
+      "id": 12,
+      "time_ist": "20:00"
+    },
+    {
+      "offset": 25,
+      "id": 21,
+      "time_ist": "20:00"
+    },
+    {
+      "offset": 27,
+      "id": 17,
+      "time_ist": "11:00"
+    }
+  ],
+  "ideas": [
+    {
+      "id": 1,
+      "hook": "Why buy the larger popcorn?",
+      "pillar": "behavior",
+      "format": "reel",
+      "primary_kpi": "shares",
+      "creative": "Illustrative 3-size prices; compare choices.",
+      "score": 96,
+      "priority": "create_now",
+      "keywords": [
+        "consumer psychology",
+        "buying decisions"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use",
+      "cover": "WHY WE BUY THE LARGE",
+      "script": "Imagine three popcorn sizes. Small for ₹180, medium for ₹320 and large for ₹350. Suddenly, the large feels tempting. Not necessarily because you wanted more popcorn, but because the middle option changes the comparison. Next time, notice which option makes the others look attractive.",
+      "shots": [
+        "0–3s: three buckets",
+        "3–7s: illustrative prices",
+        "7–15s: compare medium and large",
+        "15–23s: explain choice framing",
+        "23–28s: ask which size"
+      ],
+      "caption": "Prices are illustrative. We often evaluate options in relation to one another. Which size would you pick?",
+      "asset": "blender/popcorn_scene.py",
+      "evidence": "Hypothetical prices; source-check behavioral terminology."
+    },
+    {
+      "id": 2,
+      "hook": "Why Paper Boat feels like a memory",
+      "pillar": "brands",
+      "format": "reel",
+      "primary_kpi": "shares",
+      "creative": "Original product footage; interpret visible nostalgia cues.",
+      "score": 94,
+      "priority": "create_now",
+      "keywords": [
+        "brand strategy",
+        "Indian brands"
+      ],
+      "effort": "medium",
+      "evidence_status": "verify_before_use",
+      "cover": "A DRINK OR A MEMORY?",
+      "script": "Look at a Paper Boat drink. The illustrations, names and language point beyond the beverage. They invite you to remember familiar flavors and moments. Sometimes, what a brand offers is something you already remember.",
+      "shots": [
+        "Product close-up",
+        "Packaging illustration",
+        "Owner archive imagery, if available",
+        "Personal interpretation"
+      ],
+      "caption": "Some brands become associated with a feeling. What brand takes you back to childhood?",
+      "evidence": "Analyze visible packaging; verify brand history separately."
+    },
+    {
+      "id": 3,
+      "hook": "Same AI. Same task. Different thinking.",
+      "pillar": "ai",
+      "format": "reel",
+      "primary_kpi": "saves",
+      "creative": "Run two prompts on the same model; retain real outputs.",
+      "score": 94,
+      "priority": "create_now",
+      "keywords": [
+        "AI marketing",
+        "creative AI"
+      ],
+      "effort": "medium",
+      "evidence_status": "verify_before_use",
+      "cover": "THE AI WASN'T THE PROBLEM",
+      "script": "Let's use the same model for two prompts. The first describes a product. The second describes a customer, a situation and what the brand should avoid. Compare the actual outputs. Before changing your AI tool, try improving the brief.",
+      "shots": [
+        "Record prompt A",
+        "Record prompt B on same model",
+        "Compare real output on screen",
+        "State observed result only"
+      ],
+      "caption": "Who is it for? What problem are we solving? What claims should we avoid? Save this before your next prompt.",
+      "prompts": [
+        "Write a premium product description for a reusable water bottle.",
+        "Write a product description for a reusable water bottle designed for urban commuters. Focus on convenience during crowded daily travel. Avoid sustainability clichés, luxury adjectives and unsupported performance claims. Use a maximum of 35 words."
+      ],
+      "evidence": "Do not stage experiment results."
+    },
+    {
+      "id": 4,
+      "hook": "Would you recognize a brand without its logo?",
+      "pillar": "brands",
+      "format": "carousel",
+      "primary_kpi": "saves",
+      "creative": "Compare color, shape, language and experience.",
+      "score": 93,
+      "priority": "create_now",
+      "keywords": [
+        "brand strategy",
+        "Indian brands"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use",
+      "cover": "REMOVE YOUR LOGO.",
+      "slides": [
+        "Would anyone recognize your brand?",
+        "Color: familiar cues can trigger recognition.",
+        "Shape: silhouettes and packaging can become cues.",
+        "Language: how does your brand sound?",
+        "Experience: what do people expect next time?",
+        "A logo identifies a brand. Experience helps people remember it."
+      ],
+      "caption": "Try removing your logo from your next creative. What remains unmistakably yours?",
+      "evidence": "Illustrative examples; use rights-cleared assets."
+    },
+    {
+      "id": 5,
+      "hook": "What Mumbai teaches about attention",
+      "pillar": "photo",
+      "format": "photo_essay",
+      "primary_kpi": "shares",
+      "creative": "Original photo essay of signs, textures and quiet frames.",
+      "score": 92,
+      "priority": "create_now",
+      "keywords": [
+        "visual storytelling",
+        "street photography"
+      ],
+      "effort": "medium",
+      "evidence_status": "verify_before_use",
+      "cover": "MUMBAI THROUGH MY LENS",
+      "shots": [
+        "Busy street",
+        "Distinctive sign",
+        "Quiet storefront",
+        "Architecture detail",
+        "Wide city frame"
+      ],
+      "caption": "Mumbai is a constant reminder that attention is rarely guaranteed. As a photographer I enjoy observing these details. As a marketer I ask: what makes something worth noticing?",
+      "evidence": "Use owner-shot photographs only; seek consent where relevant."
+    },
+    {
+      "id": 6,
+      "hook": "Why does ₹999 feel different?",
+      "pillar": "behavior",
+      "format": "reel",
+      "primary_kpi": "shares",
+      "creative": "Illustrate price framing, qualify context.",
+      "score": 91,
+      "priority": "test",
+      "keywords": [
+        "consumer psychology",
+        "buying decisions"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 7,
+      "hook": "Why some brands feel expensive",
+      "pillar": "brands",
+      "format": "carousel",
+      "primary_kpi": "saves",
+      "creative": "Compare materials, spacing and cues; no unverified claims.",
+      "score": 91,
+      "priority": "test",
+      "keywords": [
+        "brand strategy",
+        "Indian brands"
+      ],
+      "effort": "medium",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 8,
+      "hook": "What your coffee cup says about the brand",
+      "pillar": "brands",
+      "format": "reel",
+      "primary_kpi": "shares",
+      "creative": "Film tactile packaging and service cues.",
+      "score": 90,
+      "priority": "test",
+      "keywords": [
+        "brand strategy",
+        "Indian brands"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 9,
+      "hook": "Stop asking AI to sound professional",
+      "pillar": "ai",
+      "format": "reel",
+      "primary_kpi": "saves",
+      "creative": "Compare vague and constrained briefs.",
+      "score": 90,
+      "priority": "test",
+      "keywords": [
+        "AI marketing",
+        "creative AI"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 10,
+      "hook": "Why do we trust familiar brands?",
+      "pillar": "behavior",
+      "format": "carousel",
+      "primary_kpi": "shares",
+      "creative": "Distinguish familiarity from earned trust.",
+      "score": 89,
+      "priority": "test",
+      "keywords": [
+        "consumer psychology",
+        "buying decisions"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 11,
+      "hook": "A good ad is not always a good brand",
+      "pillar": "brands",
+      "format": "reel",
+      "primary_kpi": "shares",
+      "creative": "Use a hypothetical campaign and contrast outcomes.",
+      "score": 89,
+      "priority": "test",
+      "keywords": [
+        "brand strategy",
+        "Indian brands"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 12,
+      "hook": "Three things I notice when entering a store",
+      "pillar": "behavior",
+      "format": "reel",
+      "primary_kpi": "watch_time",
+      "creative": "Show signs, shelves and checkout cues with permission.",
+      "score": 88,
+      "priority": "test",
+      "keywords": [
+        "consumer psychology",
+        "buying decisions"
+      ],
+      "effort": "medium",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 13,
+      "hook": "AI made content easier, not thinking easier",
+      "pillar": "ai",
+      "format": "reel",
+      "primary_kpi": "shares",
+      "creative": "Demonstrate one real decision; avoid universal claims.",
+      "score": 88,
+      "priority": "test",
+      "keywords": [
+        "AI marketing",
+        "creative AI"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 14,
+      "hook": "How a menu influences your decision",
+      "pillar": "behavior",
+      "format": "carousel",
+      "primary_kpi": "saves",
+      "creative": "Draw an original illustrative menu.",
+      "score": 87,
+      "priority": "test",
+      "keywords": [
+        "consumer psychology",
+        "buying decisions"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 15,
+      "hook": "One street, five brand stories",
+      "pillar": "photo",
+      "format": "reel",
+      "primary_kpi": "watch_time",
+      "creative": "Walking footage and original narration.",
+      "score": 87,
+      "priority": "test",
+      "keywords": [
+        "visual storytelling",
+        "street photography"
+      ],
+      "effort": "medium",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 16,
+      "hook": "What packaging does before you read the label",
+      "pillar": "brands",
+      "format": "reel",
+      "primary_kpi": "shares",
+      "creative": "Show product close-ups and three observations.",
+      "score": 87,
+      "priority": "evergreen",
+      "keywords": [
+        "brand strategy",
+        "Indian brands"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 17,
+      "hook": "Five AI instructions for marketers",
+      "pillar": "ai",
+      "format": "carousel",
+      "primary_kpi": "saves",
+      "creative": "Offer reusable non-confidential constraints.",
+      "score": 86,
+      "priority": "evergreen",
+      "keywords": [
+        "AI marketing",
+        "creative AI"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 18,
+      "hook": "Discounts can change expectations",
+      "pillar": "brands",
+      "format": "carousel",
+      "primary_kpi": "saves",
+      "creative": "Use hypothetical reference prices and qualify.",
+      "score": 86,
+      "priority": "evergreen",
+      "keywords": [
+        "brand strategy",
+        "Indian brands"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 19,
+      "hook": "Why Indian brands use nostalgia",
+      "pillar": "behavior",
+      "format": "reel",
+      "primary_kpi": "shares",
+      "creative": "Public examples; verify specific claims.",
+      "score": 85,
+      "priority": "evergreen",
+      "keywords": [
+        "consumer psychology",
+        "buying decisions"
+      ],
+      "effort": "medium",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 20,
+      "hook": "The three-second advertisement test",
+      "pillar": "brands",
+      "format": "reel",
+      "primary_kpi": "watch_time",
+      "creative": "A personal creative-review exercise, not a platform law.",
+      "score": 85,
+      "priority": "evergreen",
+      "keywords": [
+        "brand strategy",
+        "Indian brands"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 21,
+      "hook": "What I'd tell my 25-year-old marketing self",
+      "pillar": "career",
+      "format": "reel",
+      "primary_kpi": "shares",
+      "creative": "Genuine confirmed personal lesson only.",
+      "score": 85,
+      "priority": "evergreen",
+      "keywords": [
+        "marketing career",
+        "leadership"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 22,
+      "hook": "One subject, three phone-photo perspectives",
+      "pillar": "photo",
+      "format": "reel",
+      "primary_kpi": "saves",
+      "creative": "Show original framing variations.",
+      "score": 84,
+      "priority": "evergreen",
+      "keywords": [
+        "visual storytelling",
+        "street photography"
+      ],
+      "effort": "medium",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 23,
+      "hook": "Recognize these brands without their names?",
+      "pillar": "brands",
+      "format": "carousel",
+      "primary_kpi": "comments",
+      "creative": "Use licensed or owner-captured cues.",
+      "score": 84,
+      "priority": "evergreen",
+      "keywords": [
+        "brand strategy",
+        "Indian brands"
+      ],
+      "effort": "medium",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 24,
+      "hook": "More choice is not always easier",
+      "pillar": "behavior",
+      "format": "reel",
+      "primary_kpi": "shares",
+      "creative": "Use clearly hypothetical choices.",
+      "score": 83,
+      "priority": "evergreen",
+      "keywords": [
+        "consumer psychology",
+        "buying decisions"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 25,
+      "hook": "AI as a critic, not a caption writer",
+      "pillar": "ai",
+      "format": "reel",
+      "primary_kpi": "saves",
+      "creative": "Record a fictional brief and actual critique.",
+      "score": 83,
+      "priority": "evergreen",
+      "keywords": [
+        "AI marketing",
+        "creative AI"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 26,
+      "hook": "What a photo says without a caption",
+      "pillar": "photo",
+      "format": "photo_essay",
+      "primary_kpi": "shares",
+      "creative": "One original frame with context.",
+      "score": 82,
+      "priority": "evergreen",
+      "keywords": [
+        "visual storytelling",
+        "street photography"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 27,
+      "hook": "Service versus experience",
+      "pillar": "brands",
+      "format": "reel",
+      "primary_kpi": "shares",
+      "creative": "Compare fictional customer journeys.",
+      "score": 82,
+      "priority": "evergreen",
+      "keywords": [
+        "brand strategy",
+        "Indian brands"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 28,
+      "hook": "Why I stopped judging ideas by appearance",
+      "pillar": "career",
+      "format": "reel",
+      "primary_kpi": "shares",
+      "creative": "Use real owner-approved insight, no employer details.",
+      "score": 81,
+      "priority": "evergreen",
+      "keywords": [
+        "marketing career",
+        "leadership"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 29,
+      "hook": "Three myths about being creative",
+      "pillar": "career",
+      "format": "carousel",
+      "primary_kpi": "saves",
+      "creative": "Practical, genuine reflections.",
+      "score": 79,
+      "priority": "evergreen",
+      "keywords": [
+        "marketing career",
+        "leadership"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    },
+    {
+      "id": 30,
+      "hook": "Popular AI tools versus the brief",
+      "pillar": "ai",
+      "format": "carousel",
+      "primary_kpi": "saves",
+      "creative": "Compare tasks, not promotional lists.",
+      "score": 78,
+      "priority": "evergreen",
+      "keywords": [
+        "AI marketing",
+        "creative AI"
+      ],
+      "effort": "low",
+      "evidence_status": "verify_before_use"
+    }
+  ],
+  "guardrails": {
+    "publish": false,
+    "paid_tools": false,
+    "private_analytics_in_repo": false,
+    "original_visuals": true,
+    "approval": "manual",
+    "language": "American English",
+    "review_windows_hours": [
+      24,
+      72,
+      168
+    ]
+  },
+  "evidence_sources": [
+    "https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best",
+    "https://about.fb.com/news/2025/06/inspiring-creativity-that-brings-people-together/",
+    "https://about.fb.com/news/2025/10/discover-reels-around-world-meta-ai-translation/",
+    "https://metricool.com/important-instagram-statistics/",
+    "https://go.emplifi.io/rs/284-ENW-442/images/Emplifi-Social-Media-Benchmarks-Report.pdf"
+  ],
+  "score_note": "Editorial heuristics, not measured demand or virality predictions. Dates and time windows are experiments."
+}
