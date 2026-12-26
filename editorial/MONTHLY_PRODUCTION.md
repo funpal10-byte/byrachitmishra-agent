@@ -3,8 +3,7 @@ Author: Rachit Mishra
 
 The 30-day calendar begins Dec 28, 2026. The original offline research workflow stays intact.
 The production workflow uses its planned dates and IST times, with original Blender models,
-the root brand.yml palette/Inter/font sizes, and the supplied RM logo artwork. Every ready
-slot is rendered as JPEG or H.264/AAC video with local synthetic speech, no paid model or music.
+the root brand.yml palette/Inter/font sizes, and the supplied RM logo artwork. The code routes each concept through the creative director. Only compatible design carousels use the current offline still-image renderer. Reels and evidence-dependent concepts are held with a specialist brief until suitable media is produced; no paid model or music is started.
 The new workflow runs daily at 07:45 IST within the calendar window and skips an outstanding
 production PR. No posts are generated beyond the explicitly planned calendar.
 
@@ -19,5 +18,4 @@ It does not force-post or change the token/publishing configuration.
 Items 2, 3, 5, 12, 21 need original footage, actual experiment outputs, photos or personal
 confirmation. They remain held; no synthetic replacement masquerades as real evidence.
 Update verified inputs and the curated monthly copy before generating those slots.
-Reels are Blender-rendered 3D illustrations edited into captioned beats; this offline workflow
-does not generate cinematic full-motion footage or use ChatGPT Plus as an unattended API.
+The legacy still-based Reel renderer is no longer eligible for new cinematic production. The existing monthly job exports specialist_briefs.json and status.json with reasons; the operator can use ChatGPT/Blender or actual owner footage for finishing and review. This does not claim to implement an unattended ChatGPT Plus API or automated import of finished specialist media. Existing owner review PRs predate this policy and should be reviewed separately before merging. See [creative direction](CREATIVE_DIRECTION.md).
