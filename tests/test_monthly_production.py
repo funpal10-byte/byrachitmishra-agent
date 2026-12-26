@@ -20,3 +20,14 @@ class MonthlyProductionTests(unittest.TestCase):
             self.assertEqual(p['author'],'Rachit Mishra')
     def test_expired_do_not_regenerate(self):
         self.assertEqual(list(plan_work(dt.datetime(2027,2,1,tzinfo=IST),True)),[])
+
+    @patch("agent.monthly_production.existing_ids",return_value=set())
+    def test_monthly_creative_routes(self,_):
+        from agent.monthly_production import render
+        rows=list(plan_work(dt.datetime(2026,12,26,tzinfo=IST),True))
+        idea,spec=next((i,s) for i,s in rows if i["id"]==1)
+        p=make_post(idea,spec)
+        self.assertEqual(p["rm_creative"]["treatment"],"product_3d")
+        self.assertFalse(p["rm_creative"]["character"])
+        with self.assertRaisesRegex(ValueError,"Specialist production"):
+            render(p,None)
