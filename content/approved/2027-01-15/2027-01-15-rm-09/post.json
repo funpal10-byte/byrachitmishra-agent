@@ -1,0 +1,121 @@
+{
+  "content_version": 4,
+  "rm_monthly": true,
+  "rm_id": 9,
+  "status": "approved",
+  "title": "Stop asking AI to sound professional",
+  "pillar": "ai_in_practice",
+  "format": "reel",
+  "primary_keyword": "AI marketing",
+  "claim": "Specific editorial constraints make a prompt more actionable than a vague tone label.",
+  "hook": "Stop asking AI to sound professional",
+  "caption": "Stop asking AI to sound professional\n\nAI marketing prompt exercise: replace “make this sound professional” with a specific audience, task, and constraints. Write for a busy decision-maker. Use one claim per sentence. Avoid invented numbers and jargon. This is an illustrative brief, not a measured output comparison. Save these constraints for your next brief.",
+  "alt_text": "Original stylized 3D illustration and RM editorial text: Stop asking AI to sound professional",
+  "hashtags": [
+    "#ByRachitMishra",
+    "#TheAIExperiment",
+    "#AIMarketing"
+  ],
+  "evidence": {
+    "type": "framework",
+    "detail": "Original illustrative prompt comparison; no claim about actual model performance."
+  },
+  "claim_support": [
+    {
+      "claim": "Specific editorial constraints make a prompt more actionable than a vague tone label.",
+      "source_excerpt": "Original illustrative prompt comparison; no claim about actual model performance.",
+      "source_url": "",
+      "scope": "Illustrative; no guaranteed outcome",
+      "basis": "Original practical exercise"
+    }
+  ],
+  "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "Use one claim per sentence.",
+      "Avoid invented numbers and jargon."
+    ]
+  },
+  "cta": "Save these constraints for your next brief.",
+  "scheduled_for": "2027-01-15T20:00:00+05:30",
+  "series": "The AI Experiment",
+  "author": "Rachit Mishra",
+  "rm_scene": "ai",
+  "reel_script": [
+    {
+      "timecode": "0:00-0:04",
+      "onscreen": "Stop asking AI to sound professional",
+      "voiceover": "Stop asking AI to sound professional"
+    },
+    {
+      "timecode": "0:04-0:08",
+      "onscreen": "Vague: Make this sound professional.",
+      "voiceover": "Vague: Make this sound professional.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Vague: Make this sound professional."
+          },
+          {
+            "label": "Compare",
+            "detail": "Specific: write for a busy decision-maker."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:08-0:12",
+      "onscreen": "Specific: write for a busy decision-maker.",
+      "voiceover": "Specific: write for a busy decision-maker.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Specific: write for a busy decision-maker."
+          },
+          {
+            "label": "Compare",
+            "detail": "Use one claim per sentence."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:12-0:16",
+      "onscreen": "Use one claim per sentence.",
+      "voiceover": "Use one claim per sentence."
+    },
+    {
+      "timecode": "0:16-0:20",
+      "onscreen": "Avoid invented numbers and jargon.",
+      "voiceover": "Avoid invented numbers and jargon."
+    },
+    {
+      "timecode": "0:20-0:24",
+      "onscreen": "Review the draft against those constraints.",
+      "voiceover": "Review the draft against those constraints."
+    }
+  ],
+  "reel_cover": {
+    "headline": "A better brief, not adjectives",
+    "signal": "Illustrative example",
+    "layout": "signal"
+  },
+  "images": [
+    "reel-cover.jpg"
+  ],
+  "video": "reel.mp4",
+  "media_review": {
+    "approved": true,
+    "fingerprint": "72d19d29850a75930ca6e5a5d745f5bd0ec0a830caabe38e9e2f0d165d4967d6",
+    "method": "owner_merged_review_pr",
+    "reviewer": "funpal10-byte",
+    "pr": "28"
+  }
+}
