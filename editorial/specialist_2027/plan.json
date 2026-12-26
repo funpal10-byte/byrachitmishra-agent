@@ -1,0 +1,77 @@
+[
+  {
+    "id": 16,
+    "date": "2027-01-03",
+    "time": "20:00",
+    "hook": "Packaging speaks before the label.",
+    "lines": [
+      "Packaging speaks before the label.",
+      "Look at the silhouette.",
+      "Compare the finish and material.",
+      "Notice how much space it uses.",
+      "Now hide every word and logo.",
+      "What does the design promise?"
+    ],
+    "treatment": "product_3d"
+  },
+  {
+    "id": 11,
+    "date": "2027-01-06",
+    "time": "20:00",
+    "hook": "A good ad is not a good brand.",
+    "lines": [
+      "A good ad is not a good brand.",
+      "A campaign earns attention.",
+      "But every touchpoint must deliver.",
+      "A great ad cannot fix a poor experience.",
+      "Compare the promise with the delivery.",
+      "Build the brand beyond the campaign."
+    ],
+    "treatment": "visual_metaphor"
+  },
+  {
+    "id": 20,
+    "date": "2027-01-09",
+    "time": "11:00",
+    "hook": "Can your ad pass three seconds?",
+    "lines": [
+      "Can your ad pass three seconds?",
+      "Show it for three seconds.",
+      "Then hide the ad.",
+      "Ask what was offered.",
+      "Ask who it was for.",
+      "If they cannot answer, simplify."
+    ],
+    "treatment": "animated_infographic"
+  },
+  {
+    "id": 27,
+    "date": "2027-01-19",
+    "time": "20:00",
+    "hook": "Service is not the whole experience.",
+    "lines": [
+      "Service is not the whole experience.",
+      "Imagine two coffee orders.",
+      "Both arrive on time.",
+      "One makes each step clear.",
+      "The other leaves you guessing.",
+      "Design the journey, not just the task."
+    ],
+    "treatment": "hybrid"
+  },
+  {
+    "id": 24,
+    "date": "2027-01-22",
+    "time": "20:00",
+    "hook": "More choice is not always easier.",
+    "lines": [
+      "More choice is not always easier.",
+      "Imagine twelve similar options.",
+      "Now group them by purpose.",
+      "Compare only what matters.",
+      "Make the next action clear.",
+      "Design for decisions, not just variety."
+    ],
+    "treatment": "animated_infographic"
+  }
+]

@@ -25,6 +25,9 @@ def load_plan(path=PLAN_FILE):
         raise ValueError("Calendar must use distinct existing ideas")
     for slot in slots:
         dt.time.fromisoformat(slot["time_ist"])
+        if slot.get("creative_direction_override"):
+            original=next(i for i in plan["ideas"] if i["id"]==slot["id"])
+            choose_creative({**original,"creative_direction":slot["creative_direction_override"]})
     if plan["guardrails"]["publish"] or plan["guardrails"]["paid_tools"] or plan["guardrails"]["private_analytics_in_repo"]:
         raise ValueError("Draft-only guardrails may not be disabled")
     return plan
@@ -34,6 +37,8 @@ def build_pack(plan, start):
     posts = []
     for slot in sorted(plan["calendar"], key=lambda x: x["offset"]):
         idea = ideas[slot["id"]]
+        if slot.get("creative_direction_override"):
+            idea={**idea,"creative_direction":slot["creative_direction_override"]}
         date = start + dt.timedelta(days=slot["offset"])
         posts.append({**idea, "series":plan["pillars"][idea["pillar"]]["series"],
                       "date":date.isoformat(), "time_ist":slot["time_ist"],
@@ -87,3 +92,4 @@ def main():
 
 if __name__=="__main__":
     main()
+

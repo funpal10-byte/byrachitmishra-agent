@@ -15,7 +15,6 @@ history, dates, collisions and decodability. It does not claim automated visual 
 The existing publisher handles due times and its existing credentials and PUBLISH_ENABLED switch.
 It does not force-post or change the token/publishing configuration.
 
-Items 2, 3, 5, 12, 21 need original footage, actual experiment outputs, photos or personal
-confirmation. They remain held; no synthetic replacement masquerades as real evidence.
-Update verified inputs and the curated monthly copy before generating those slots.
+The owner directed preservation of the original four Reels and four carousels, and filling the five vacant slots. The evidence-dependent ideas 2, 3, 5, 12 and 21 remain in the research bank for later confirmed inputs; replacement concepts 16, 11, 20, 27 and 24 now use the existing dates and times. The 30-day test therefore has nine Reels and four carousels. Specialist visual assets are original, not claimed as filmed observations; two use instrumental music and on-screen storytelling rather than narration. Current calendar overrides apply only to this batch, not the creative director's underlying character eligibility.
 The legacy still-based Reel renderer is no longer eligible for new cinematic production. The existing monthly job exports specialist_briefs.json and status.json with reasons; the operator can use ChatGPT/Blender or actual owner footage for finishing and review. This does not claim to implement an unattended ChatGPT Plus API or automated import of finished specialist media. Existing owner review PRs predate this policy and should be reviewed separately before merging. See [creative direction](CREATIVE_DIRECTION.md).
+

@@ -1,0 +1,141 @@
+{
+  "content_version": 4,
+  "rm_monthly": true,
+  "rm_id": 24,
+  "status": "draft",
+  "title": "More choice is not always easier.",
+  "pillar": "b2b_brand",
+  "format": "reel",
+  "primary_keyword": "consumer psychology",
+  "claim": "Organizing options by purpose is a practical way to help a person navigate a choice set.",
+  "hook": "More choice is not always easier.",
+  "caption": "More choice is not always easier.\n\nConsumer psychology offers a useful design question: are you helping someone make a decision or simply showing them everything? This is an illustrative exercise, not a claim that fewer choices always improve outcomes. Group options by purpose, clarify trade-offs and make the next step visible.",
+  "alt_text": "Twelve numbered cards reorganize into three groups by purpose.",
+  "hashtags": [
+    "#ByRachitMishra",
+    "#TheresAReason",
+    "#ConsumerPsychology"
+  ],
+  "evidence": {
+    "type": "framework",
+    "detail": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim."
+  },
+  "claim_support": [
+    {
+      "claim": "Organizing options by purpose is a practical way to help a person navigate a choice set.",
+      "source_excerpt": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim.",
+      "source_url": "",
+      "scope": "Illustrative; no guaranteed outcome",
+      "basis": "Original practical exercise"
+    }
+  ],
+  "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "Compare only what matters.",
+      "Make the next action clear."
+    ]
+  },
+  "cta": "Try grouping your options by purpose.",
+  "scheduled_for": "2027-01-22T20:00:00+05:30",
+  "series": "There's a Reason",
+  "author": "Rachit Mishra",
+  "rm_scene": "choice",
+  "rm_creative": {
+    "treatment": "animated_infographic",
+    "alternative": "character_film",
+    "reason": "Moving options into three groups makes the decision mechanism clear without a character.",
+    "character": false,
+    "character_action": "",
+    "specialist": "Motion design studio",
+    "evidence_required": false,
+    "offline_ready": false,
+    "route": "specialist_production",
+    "quality_gate": [
+      "Preserve original RM logo, bottle green, paper, charcoal and Inter from brand.yml.",
+      "Compare opening visual and narrative payoff with the alternative treatment.",
+      "Use actual authorized footage or verified experiment outputs when required.",
+      "Reject generic avatars, repetitive layouts, fake evidence and slideshow substitutes.",
+      "For films verify actual motion, framing, native resolution, captions and audio.",
+      "Owner reviews actual media; no paid-service activation or automatic publication."
+    ]
+  },
+  "reel_script": [
+    {
+      "timecode": "0:00-0:04",
+      "onscreen": "More choice is not always easier.",
+      "voiceover": "More choice is not always easier."
+    },
+    {
+      "timecode": "0:04-0:08",
+      "onscreen": "Imagine twelve similar options.",
+      "voiceover": "Imagine twelve similar options.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Imagine twelve similar options."
+          },
+          {
+            "label": "Compare",
+            "detail": "Now group them by purpose."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:08-0:12",
+      "onscreen": "Now group them by purpose.",
+      "voiceover": "Now group them by purpose.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Now group them by purpose."
+          },
+          {
+            "label": "Compare",
+            "detail": "Compare only what matters."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:12-0:16",
+      "onscreen": "Compare only what matters.",
+      "voiceover": "Compare only what matters."
+    },
+    {
+      "timecode": "0:16-0:20",
+      "onscreen": "Make the next action clear.",
+      "voiceover": "Make the next action clear."
+    },
+    {
+      "timecode": "0:20-0:24",
+      "onscreen": "Design for decisions, not just variety.",
+      "voiceover": "Design for decisions, not just variety."
+    }
+  ],
+  "reel_cover": {
+    "headline": "Design for decisions",
+    "signal": "Illustrative example",
+    "layout": "signal"
+  },
+  "images": [
+    "reel-cover.jpg"
+  ],
+  "video": "reel.mp4",
+  "production_notes": {
+    "treatment": "animated_infographic",
+    "native_resolution": "1080x1920 at 24fps",
+    "delivery_resolution": "1080x1920 at 24fps",
+    "audio_mode": "generated narration plus original instrumental",
+    "voiceover_field": "intended editorial script; no voice track for instrumental-only films",
+    "rights": "Original illustrations, authorized RM logo, original Sound-generated music; no third-party footage."
+  }
+}
