@@ -9,6 +9,7 @@ from PIL import Image,ImageDraw,ImageFont,ImageOps,ImageColor
 from . import config,theme,editorial
 from .schema import validate,check_voice
 from .instagram_intelligence import load_plan,build_pack
+from .creative_director import choose_creative
 ROOT=config.ROOT
 STAGING=ROOT/'editorial'/'production'
 IST=ZoneInfo('Asia/Kolkata')
@@ -30,7 +31,8 @@ def make_post(idea,spec):
        'failure_mode':'Illustration may look like a measured finding; identify it explicitly.',
        'useful_takeaway':{'kind':'checklist','visible_steps':panels[-3:-1]},
        'cta':spec['cta'],'scheduled_for':dt.datetime.combine(dt.date.fromisoformat(idea['date']),dt.time.fromisoformat(idea['time_ist']),IST).isoformat(),
-       'series':idea['series'],'author':'Rachit Mishra','rm_scene':spec['scene']}
+       'series':idea['series'],'author':'Rachit Mishra','rm_scene':spec['scene'],
+       'rm_creative':idea.get('creative_decision') or choose_creative(idea)}
     if spec.get('source_url'):p['evidence']['source_url']=spec['source_url']
     if fmt=='carousel':
         p['slides']=[{'headline':v,**({'visual':visual(v,panels[min(i+1,len(panels)-1)])} if 0<i<len(panels)-1 else {})} for i,v in enumerate(panels)]
@@ -98,6 +100,8 @@ def validate_media(p,folder):
         if (video['width'],video['height'],video['codec_name'],audio['codec_name'])!=(1080,1920,'h264','aac'):raise ValueError('Unexpected reel streams')
         run(['ffmpeg','-v','error','-i',folder/'reel.mp4','-f','null','-'])
 def render(p,folder):
+    if not p.get('rm_creative', {}).get('offline_ready') or p['format'] != 'carousel':
+        raise ValueError('Specialist production required; still-image renderer may not substitute')
     folder.mkdir(parents=True,exist_ok=False)
     with __import__('tempfile').TemporaryDirectory() as tmp:
         tmp=Path(tmp);scene=tmp/'scene.png'
@@ -146,9 +150,14 @@ def plan_work(now,all_slots=False):
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--all',action='store_true');ap.add_argument('--as-of');ap.add_argument('--plan-only',action='store_true');a=ap.parse_args()
     now=dt.datetime.fromisoformat(a.as_of).replace(tzinfo=IST) if a.as_of else dt.datetime.now(IST)
-    status=[]
+    status=[]; specialist_briefs=[]
     for idea,spec in plan_work(now,a.all):
-        if spec.get('blocked'):status.append({'id':idea['id'],'date':idea['date'],'state':'blocked','reason':spec['blocked']});continue
+        decision=idea.get('creative_decision') or choose_creative(idea)
+        if spec.get('blocked') or not decision['offline_ready']:
+            reason=spec.get('blocked') or 'Specialist must supply actual reviewed media; still-image preview is not a substitute.'
+            status.append({'id':idea['id'],'date':idea['date'],'state':'blocked' if spec.get('blocked') else 'specialist production required','reason':reason,'creative_decision':decision})
+            specialist_briefs.append({'idea':idea,'copy':spec,'creative_decision':decision,'reason':reason,'publish_eligible':False})
+            continue
         p=make_post(idea,spec);problems=validate(p)+check_voice(p,config.load_brand().voice.get('banned_phrases',[]))+editorial.duplicate_problems(p,editorial.history(now))
         if problems:status.append({'id':idea['id'],'date':idea['date'],'state':'held','reason':'; '.join(problems)});continue
         if not a.plan_only:
@@ -163,4 +172,5 @@ def main():
     print(json.dumps(status,ensure_ascii=False,indent=2))
     if not a.plan_only and status:
         STAGING.mkdir(parents=True,exist_ok=True);write(STAGING/'status.json',status)
+        write(STAGING/'specialist_briefs.json',specialist_briefs)
 if __name__=='__main__':main()
