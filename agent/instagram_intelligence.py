@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse, datetime as dt, json
 from pathlib import Path
+from .creative_director import choose_creative, routing_summary
 ROOT = Path(__file__).resolve().parents[1]
 PLAN_FILE = ROOT / "editorial/instagram_plan.json"
 
@@ -15,6 +16,7 @@ def load_plan(path=PLAN_FILE):
     for idea in plan["ideas"]:
         if idea["pillar"] not in plan["pillars"] or idea["format"] not in {"reel","carousel","photo_essay"}:
             raise ValueError("Invalid idea classification")
+        choose_creative(idea)
     slots = plan["calendar"]
     offsets = [s["offset"] for s in slots]
     if len(slots) != 13 or len(set(offsets)) != 13 or any(not 0 <= n < plan["days"] for n in offsets):
@@ -36,6 +38,7 @@ def build_pack(plan, start):
         posts.append({**idea, "series":plan["pillars"][idea["pillar"]]["series"],
                       "date":date.isoformat(), "time_ist":slot["time_ist"],
                       "status":"draft_only", "publish_eligible":False,
+                      "creative_decision":choose_creative(idea),
                       "review_hours":[24,72,168],
                       "checklist":["Verify claim and source/date; label illustrative examples",
                                    "Use original or licensed media; obtain permissions",
@@ -43,7 +46,7 @@ def build_pack(plan, start):
                                    "Owner reviews copy and footage; no auto-post"]})
     return {"author":plan["author"],"start":start.isoformat(),
             "end":(start+dt.timedelta(days=plan["days"]-1)).isoformat(),
-            "status":"draft_only","posts":posts}
+            "status":"draft_only","creative_mix":routing_summary(posts),"posts":posts}
 
 def write_pack(pack, output):
     output = Path(output).resolve()
@@ -54,11 +57,17 @@ def write_pack(pack, output):
     (output/"review_pack.json").write_text(json.dumps(pack,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     lines = ["# Instagram editorial review pack",f"Author: {pack['author']}",
              f"Period: {pack['start']} to {pack['end']}", "DRAFT ONLY. No publication or paid service.",
-             "| Date (IST) | Time | Series | Format | Hook | KPI |","|---|---|---|---|---|---|"]
+             "| Date (IST) | Time | Series | Format | Treatment | Hook | KPI |","|---|---|---|---|---|---|---|"]
     for p in pack["posts"]:
-        lines.append(f"| {p['date']} | {p['time_ist']} | {p['series']} | {p['format']} | {p['hook']} | {p['primary_kpi']} |")
+        lines.append(f"| {p['date']} | {p['time_ist']} | {p['series']} | {p['format']} | {p['creative_decision']['treatment']} | {p['hook']} | {p['primary_kpi']} |")
     for p in pack["posts"]:
         lines.extend(["",f"## {p['date']}: {p['hook']}",p["creative"],"Keywords: "+", ".join(p["keywords"])])
+        decision=p["creative_decision"]
+        lines.extend([f"**Treatment:** {decision['treatment']}",
+                      f"**Alternative:** {decision.get('alternative', 'review required')}",
+                      f"**Why:** {decision['reason']}",
+                      f"**Production route:** {decision['route']}",
+                      f"**Character:** {'yes' if decision['character'] else 'no'}"])
         for field in ("cover","script","caption","evidence","asset"):
             if p.get(field): lines.append(f"**{field.title()}:** {p[field]}")
         for field in ("shots","slides","prompts"):
