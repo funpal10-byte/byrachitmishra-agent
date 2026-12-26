@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T20:11:26+00:00",
+  "fetched_at": "2026-12-26T23:43:41+00:00",
   "posts": [
     {
       "id": "18206431453380845",
@@ -199,10 +199,10 @@
         "early_payoff": true,
         "scheduled_for": "2026-12-23T08:30:00+05:30"
       },
-      "reach": 11,
+      "reach": 12,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 2256
+      "avg_watch_time": 2110
     },
     {
       "id": "18124304308977245",

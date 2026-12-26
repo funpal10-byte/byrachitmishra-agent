@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T20:11:26+00:00",
+  "fetched_at": "2026-12-26T23:43:41+00:00",
   "count": 50,
   "posts": [
     {
@@ -288,8 +288,8 @@
       "type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhR6oXhzvPd/",
       "hook": "Name the deputy before the drill.",
-      "reach": 11,
-      "views": 12,
+      "reach": 12,
+      "views": 13,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -297,8 +297,8 @@
       "total_interactions": 1,
       "profile_visits": null,
       "follows": null,
-      "avg_watch_time": 2256,
-      "total_watch_time": 22560,
+      "avg_watch_time": 2110,
+      "total_watch_time": 23215,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",

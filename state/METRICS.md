@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-26T20:11:26+00:00_
+_Fetched 2026-12-26T23:43:41+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **397**
-- Mean reach per post: **7.9**
+- Total reach: **398**
+- Mean reach per post: **8.0**
 - Best single post: **26**
 - Total saves: **0**  ·  sends: **0**
 
@@ -29,7 +29,7 @@ _Fetched 2026-12-26T20:11:26+00:00_
 - **14** — One dashboard. Three different questions.
 - **14** — Deploying AI without redlines is a liability.
 - **13** — AI search ignores your official website.
-- **12** — Email opened. Promise understood?
+- **12** — Name the deputy before the drill.
 
 ## Every post
 
@@ -40,7 +40,7 @@ _Fetched 2026-12-26T20:11:26+00:00_
 | 2026-12-25 | REELS | 7 | 0 | 0 | 7457 | Define what makes a site visit qualified. |
 | 2026-12-24 | REELS | 8 | 0 | 0 | 660 | Mark the extra pickup slot unresolved. |
 | 2026-12-23 | FEED | 7 | 0 | 0 | None | An email open cannot route a complaint. |
-| 2026-12-23 | REELS | 11 | 0 | 0 | 2256 | Name the deputy before the drill. |
+| 2026-12-23 | REELS | 12 | 0 | 0 | 2110 | Name the deputy before the drill. |
 | 2026-12-22 | REELS | 5 | 0 | 0 | 6028 | Put test limits beside the pump claim. |
 | 2026-12-21 | FEED | 7 | 0 | 0 | None | Write down who you would turn away. |
 | 2026-12-21 | REELS | 8 | 0 | 0 | 1923 | Help plant teams diagnose pump faults. |
