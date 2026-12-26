@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-26T06:02:46+00:00_
+_Fetched 2026-12-26T14:57:19+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **400**
-- Mean reach per post: **8.0**
+- Total reach: **397**
+- Mean reach per post: **7.9**
 - Best single post: **26**
 - Total saves: **0**  ·  sends: **0**
 
@@ -17,11 +17,11 @@ _Fetched 2026-12-26T06:02:46+00:00_
 
 ## Most sent and saved
 
+- **0 sends · 0 saves · 4 reach** — A resize needs a two-line brief.
 - **0 sends · 0 saves · 3 reach** — Could another site get that result?
 - **0 sends · 0 saves · 7 reach** — Define what makes a site visit qualified.
 - **0 sends · 0 saves · 8 reach** — Mark the extra pickup slot unresolved.
 - **0 sends · 0 saves · 7 reach** — An email open cannot route a complaint.
-- **0 sends · 0 saves · 11 reach** — Name the deputy before the drill.
 
 ## Widest reach
 
@@ -35,6 +35,7 @@ _Fetched 2026-12-26T06:02:46+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
+| 2026-12-26 | FEED | 4 | 0 | 0 | None | A resize needs a two-line brief. |
 | 2026-12-25 | FEED | 3 | 0 | 0 | None | Could another site get that result? |
 | 2026-12-25 | REELS | 7 | 0 | 0 | 7457 | Define what makes a site visit qualified. |
 | 2026-12-24 | REELS | 8 | 0 | 0 | 660 | Mark the extra pickup slot unresolved. |
@@ -48,13 +49,13 @@ _Fetched 2026-12-26T06:02:46+00:00_
 | 2026-12-18 | FEED | 4 | 0 | 0 | None | Same template. A new promise slipped in. |
 | 2026-12-18 | REELS | 7 | 0 | 0 | 1429 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1021 | The credit note closed. Did the issue? |
-| 2026-12-16 | FEED | 9 | 0 | 0 | None | Slide ten finally asks for the money. |
+| 2026-12-16 | FEED | 10 | 0 | 0 | None | Slide ten finally asks for the money. |
 | 2026-12-16 | REELS | 14 | 0 | 0 | 3516 | One dashboard. Three different questions. |
-| 2026-12-15 | REELS | 4 | 0 | 0 | 1724 | Nobody uses it. Why renew it? |
+| 2026-12-15 | REELS | 5 | 0 | 0 | 1824 | Nobody uses it. Why renew it? |
 | 2026-12-15 | FEED | 10 | 0 | 0 | None | Your AI agrees. What did you learn? |
 | 2026-12-14 | REELS | 6 | 0 | 0 | 2003 | “Reliable” needs more than a warmer tone. |
 | 2026-12-13 | REELS | 9 | 0 | 0 | 1760 | Does your support promise include everywhere? |
-| 2026-12-13 | FEED | 7 | 0 | 0 | None | An empty calendar needs a better interview. |
+| 2026-12-13 | FEED | 8 | 0 | 0 | None | An empty calendar needs a better interview. |
 | 2026-12-13 | FEED | 4 | 0 | 0 | None | Happy users. An unhappy renewal sponsor. |
 | 2026-12-12 | FEED | 4 | 0 | 0 | None | A big audience can still miss your buyers. |
 | 2026-12-11 | FEED | 5 | 0 | 0 | None | AI copy passes grammar checks but invents facts. |
@@ -84,7 +85,6 @@ _Fetched 2026-12-26T06:02:46+00:00_
 | 2026-11-18 | REELS | 7 | 0 | 0 | 2395 | Your PR release won't survive a vendor audit. |
 | 2026-11-17 | REELS | 13 | 0 | 0 | 2185 | AI search ignores your official website. |
 | 2026-11-16 | FEED | 8 | 0 | 0 | None | Activity is not executive visibility |
-| 2026-11-15 | FEED | 10 | 0 | 0 | None | Most case studies hide the messy middle. |
 
 # Timing experiments
 
@@ -105,6 +105,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 27.9 | Help plant teams diagnose pump faults. | first_frame_test | 6 | 0 | 0 | 2.2s / 15s | — | — |
 | 24h | 33.47 | New careers page. Same employee complaints. | FEED | 6 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.13 | Email opened. Promise understood? | FEED | 5 | 0 | 0 | — | 0 | 0 |
+| 7d | 176.45 | Email opened. Promise understood? | FEED | 12 | 0 | 0 | — | 0 | 0 |
 | 24h | 25.98 | Same template. A new promise slipped in. | FEED | 3 | 0 | 0 | — | 0 | 0 |
 | 7d | 168.9 | Same template. A new promise slipped in. | FEED | 4 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.29 | Great customer story. No permission to post. | standard_explainer | 5 | 0 | 0 | 1.8s / 35s | — | — |

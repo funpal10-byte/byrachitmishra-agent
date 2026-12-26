@@ -1,0 +1,59 @@
+{
+  "id": "18140345641745200",
+  "posted": "2026-12-19T06:30:02+0000",
+  "type": "FEED",
+  "permalink": "https://www.instagram.com/p/DhHsAJ3lhlU/",
+  "hook": "Email opened. Promise understood?",
+  "reach": 12,
+  "views": 32,
+  "likes": 1,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 1,
+  "profile_visits": 0,
+  "follows": 0,
+  "avg_watch_time": null,
+  "total_watch_time": null,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "follows",
+    "likes",
+    "profile_visits",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "cluster": "customer_experience",
+      "key": "internal_comms_fidelity",
+      "question": "How do we ensure brand positioning is consistent at the plant or field level without relying on a failing cascade model?",
+      "tool": "Unprompted message-fidelity interview with verbatim recording, meaning comparison and a targeted briefing repair.",
+      "novelty": "Replaces open-rate tracking with direct verification of whether frontline staff can restate the brand promise accurately."
+    },
+    "pillar": "inside_the_org",
+    "hook_words": 4,
+    "hook_characters": 33,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "10:30"
+    },
+    "duration_seconds": null,
+    "early_payoff": false,
+    "scheduled_for": "2026-12-19T10:30:00+05:30"
+  },
+  "measurement_window": "7d",
+  "age_hours": 176.45,
+  "observed_at": "2026-12-26T14:57:19+00:00"
+}

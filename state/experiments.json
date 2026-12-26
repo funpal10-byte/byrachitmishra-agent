@@ -1,6 +1,39 @@
 {
-  "fetched_at": "2026-12-26T06:02:46+00:00",
+  "fetched_at": "2026-12-26T14:57:19+00:00",
   "posts": [
+    {
+      "id": "18206431453380845",
+      "posted": "2026-12-26T10:33:51+0000",
+      "hook": "A resize needs a two-line brief.",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "key": "separate_a_resize_from_a_new_campaign",
+          "question": "Separate a resize from a new campaign?",
+          "tool": "Separate a resize from a new campaign",
+          "novelty": "A distinct working decision and visible example."
+        },
+        "pillar": "inside_the_org",
+        "hook_words": 6,
+        "hook_characters": 32,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "10:30"
+        },
+        "duration_seconds": null,
+        "early_payoff": true,
+        "scheduled_for": "2026-12-26T10:30:00+05:30"
+      },
+      "reach": 4,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": null
+    },
     {
       "id": "18029653040927307",
       "posted": "2026-12-25T19:05:42+0000",
@@ -474,7 +507,7 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-16T20:00:00+05:30"
       },
-      "reach": 9,
+      "reach": 10,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -542,10 +575,10 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-15T19:00:00+05:30"
       },
-      "reach": 4,
+      "reach": 5,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 1724
+      "avg_watch_time": 1824
     },
     {
       "id": "17906786235371713",
@@ -678,7 +711,7 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-13T10:30:00+05:30"
       },
-      "reach": 7,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
@@ -1496,32 +1529,6 @@
         "scheduled_for": "2026-11-16T19:00:00+05:30"
       },
       "reach": 8,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": null
-    },
-    {
-      "id": "18134453077878985",
-      "posted": "2026-11-15T09:13:36+0000",
-      "hook": "Most case studies hide the messy middle.",
-      "experiment": {
-        "hook_type": "claim",
-        "evidence_type": "source",
-        "format": "carousel",
-        "pillar": "inside_the_org",
-        "hook_words": 7,
-        "hook_characters": 40,
-        "visual_treatment": "carousel",
-        "cover_visual": "",
-        "schedule": {
-          "active": false,
-          "selected_time": "10:30"
-        },
-        "duration_seconds": null,
-        "early_payoff": false,
-        "scheduled_for": "2026-11-15T10:30:00+05:30"
-      },
-      "reach": 10,
       "saved": 0,
       "shares": 0,
       "avg_watch_time": null
