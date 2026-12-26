@@ -1,5 +1,5 @@
 {
-  "version": "2027.2",
+  "version": "2027.3",
   "author": "Rachit Mishra",
   "handle": "byrachitmishra",
   "positioning": "The extraordinary thinking behind ordinary things. Brands, behavior, creativity and AI through a marketer's lens.",
@@ -42,12 +42,12 @@
     },
     {
       "offset": 6,
-      "id": 2,
+      "id": 16,
       "time_ist": "20:00"
     },
     {
       "offset": 9,
-      "id": 3,
+      "id": 11,
       "time_ist": "20:00"
     },
     {
@@ -57,7 +57,7 @@
     },
     {
       "offset": 12,
-      "id": 5,
+      "id": 20,
       "time_ist": "11:00"
     },
     {
@@ -82,13 +82,29 @@
     },
     {
       "offset": 22,
-      "id": 12,
-      "time_ist": "20:00"
+      "id": 27,
+      "time_ist": "20:00",
+      "creative_direction_override": {
+        "preferred": "hybrid",
+        "alternative": "character_film",
+        "rationale": "The two coffee-order paths make the difference tangible without forcing a weak character performance.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "offset": 25,
-      "id": 21,
-      "time_ist": "20:00"
+      "id": 24,
+      "time_ist": "20:00",
+      "creative_direction_override": {
+        "preferred": "animated_infographic",
+        "alternative": "character_film",
+        "rationale": "Moving options into three groups makes the decision mechanism clear without a character.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "offset": 27,
@@ -627,7 +643,7 @@
       "evidence_status": "verify_before_use",
       "creative_direction": {
         "preferred": "animated_infographic",
-        "alternative": "product_3d",
+        "alternative": "visual_metaphor",
         "rationale": "Demonstrate the three-second test with designed ad examples, not a talking avatar.",
         "character_adds_story": false,
         "character_action": "",
@@ -901,6 +917,8 @@
     "mode": "concept_first",
     "mix_guidance": "Directional only. No character quota; diversify treatments when clarity and quality are equivalent. Owner photography and real evidence take precedence.",
     "owner_preference": "Character-free popcorn is the approved creative direction, not approval to publish.",
-    "brand_source": "brand.yml design and brand/logo/"
+    "brand_source": "brand.yml design and brand/logo/",
+    "vacancy_note": "Owner requested existing media remain unchanged. Five evidence-blocked baseline slots replaced with distinct original concepts; all old ideas remain in the bank."
   }
 }
+

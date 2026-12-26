@@ -1,0 +1,141 @@
+{
+  "content_version": 4,
+  "rm_monthly": true,
+  "rm_id": 20,
+  "status": "draft",
+  "title": "Can your ad pass three seconds?",
+  "pillar": "b2b_brand",
+  "format": "reel",
+  "primary_keyword": "advertising creative",
+  "claim": "A short exposure exercise can help diagnose whether an ad communicates its offer and audience clearly.",
+  "hook": "Can your ad pass three seconds?",
+  "caption": "Can your ad pass three seconds?\n\nAdvertising creative can benefit from a simple review exercise. Show an original draft for three seconds, hide it, and ask what was offered and who it was for. This is an informal test, not a universal platform rule or a measured result.",
+  "alt_text": "Animated three-second test using a fictional reusable bottle advertisement.",
+  "hashtags": [
+    "#ByRachitMishra",
+    "#BehindTheBrand",
+    "#BrandDesign"
+  ],
+  "evidence": {
+    "type": "framework",
+    "detail": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim."
+  },
+  "claim_support": [
+    {
+      "claim": "A short exposure exercise can help diagnose whether an ad communicates its offer and audience clearly.",
+      "source_excerpt": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim.",
+      "source_url": "",
+      "scope": "Illustrative; no guaranteed outcome",
+      "basis": "Original practical exercise"
+    }
+  ],
+  "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "Ask what was offered.",
+      "Ask who it was for."
+    ]
+  },
+  "cta": "Use the exercise with your next draft.",
+  "scheduled_for": "2027-01-09T11:00:00+05:30",
+  "series": "Behind the Brand",
+  "author": "Rachit Mishra",
+  "rm_scene": "adtest",
+  "rm_creative": {
+    "treatment": "animated_infographic",
+    "alternative": "visual_metaphor",
+    "reason": "Demonstrate the three-second test with designed ad examples, not a talking avatar.",
+    "character": false,
+    "character_action": "",
+    "specialist": "Motion design studio",
+    "evidence_required": false,
+    "offline_ready": false,
+    "route": "specialist_production",
+    "quality_gate": [
+      "Preserve original RM logo, bottle green, paper, charcoal and Inter from brand.yml.",
+      "Compare opening visual and narrative payoff with the alternative treatment.",
+      "Use actual authorized footage or verified experiment outputs when required.",
+      "Reject generic avatars, repetitive layouts, fake evidence and slideshow substitutes.",
+      "For films verify actual motion, framing, native resolution, captions and audio.",
+      "Owner reviews actual media; no paid-service activation or automatic publication."
+    ]
+  },
+  "reel_script": [
+    {
+      "timecode": "0:00-0:04",
+      "onscreen": "Can your ad pass three seconds?",
+      "voiceover": "Can your ad pass three seconds?"
+    },
+    {
+      "timecode": "0:04-0:08",
+      "onscreen": "Show it for three seconds.",
+      "voiceover": "Show it for three seconds.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Show it for three seconds."
+          },
+          {
+            "label": "Compare",
+            "detail": "Then hide the ad."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:08-0:12",
+      "onscreen": "Then hide the ad.",
+      "voiceover": "Then hide the ad.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Then hide the ad."
+          },
+          {
+            "label": "Compare",
+            "detail": "Ask what was offered."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:12-0:16",
+      "onscreen": "Ask what was offered.",
+      "voiceover": "Ask what was offered."
+    },
+    {
+      "timecode": "0:16-0:20",
+      "onscreen": "Ask who it was for.",
+      "voiceover": "Ask who it was for."
+    },
+    {
+      "timecode": "0:20-0:24",
+      "onscreen": "If they cannot answer, simplify.",
+      "voiceover": "If they cannot answer, simplify."
+    }
+  ],
+  "reel_cover": {
+    "headline": "The three-second ad test",
+    "signal": "Illustrative example",
+    "layout": "signal"
+  },
+  "images": [
+    "reel-cover.jpg"
+  ],
+  "video": "reel.mp4",
+  "production_notes": {
+    "treatment": "animated_infographic",
+    "native_resolution": "1080x1920 at 24fps",
+    "delivery_resolution": "1080x1920 at 24fps",
+    "audio_mode": "original instrumental with on-screen storytelling; no spoken narration",
+    "voiceover_field": "intended editorial script; no voice track for instrumental-only films",
+    "rights": "Original illustrations, authorized RM logo, original Sound-generated music; no third-party footage."
+  }
+}

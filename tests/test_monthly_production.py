@@ -9,7 +9,7 @@ class MonthlyProductionTests(unittest.TestCase):
     def test_calendar_and_holds(self,_):
         rows=list(plan_work(dt.datetime(2026,12,26,tzinfo=IST),True))
         self.assertEqual(len(rows),13)
-        self.assertEqual({i['id'] for i,s in rows if s.get('blocked')},{2,3,5,12,21})
+        self.assertEqual({i['id'] for i,s in rows if s.get('blocked')},set())
         self.assertEqual(set(read(COPY)),{str(s['id']) for s in load_plan()['calendar']})
     @patch("agent.monthly_production.existing_ids",return_value=set())
     def test_ready_posts_validate(self,_):
@@ -31,3 +31,4 @@ class MonthlyProductionTests(unittest.TestCase):
         self.assertFalse(p["rm_creative"]["character"])
         with self.assertRaisesRegex(ValueError,"Specialist production"):
             render(p,None)
+

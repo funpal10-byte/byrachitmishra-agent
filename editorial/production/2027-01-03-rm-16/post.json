@@ -1,0 +1,141 @@
+{
+  "content_version": 4,
+  "rm_monthly": true,
+  "rm_id": 16,
+  "status": "draft",
+  "title": "Packaging speaks before the label.",
+  "pillar": "b2b_brand",
+  "format": "reel",
+  "primary_keyword": "packaging design",
+  "claim": "Packaging communicates through shape, surface, material and spacing before text is read.",
+  "hook": "Packaging speaks before the label.",
+  "caption": "Packaging speaks before the label.\n\nPackaging design is an exercise in cues. Remove all words and logos from a package and ask what the silhouette, finish and spacing suggest. This is an original design exercise, not an actual brand comparison.",
+  "alt_text": "Three rotating unbranded packaging forms in a studio, with editorial captions.",
+  "hashtags": [
+    "#ByRachitMishra",
+    "#BehindTheBrand",
+    "#BrandDesign"
+  ],
+  "evidence": {
+    "type": "framework",
+    "detail": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim."
+  },
+  "claim_support": [
+    {
+      "claim": "Packaging communicates through shape, surface, material and spacing before text is read.",
+      "source_excerpt": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim.",
+      "source_url": "",
+      "scope": "Illustrative; no guaranteed outcome",
+      "basis": "Original practical exercise"
+    }
+  ],
+  "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "Notice how much space it uses.",
+      "Now hide every word and logo."
+    ]
+  },
+  "cta": "Try this with your next packaging brief.",
+  "scheduled_for": "2027-01-03T20:00:00+05:30",
+  "series": "Behind the Brand",
+  "author": "Rachit Mishra",
+  "rm_scene": "packaging",
+  "rm_creative": {
+    "treatment": "product_3d",
+    "alternative": "real_footage",
+    "reason": "Macro shots of original generic packaging show differentiation before the label.",
+    "character": false,
+    "character_action": "",
+    "specialist": "3D product and object studio",
+    "evidence_required": false,
+    "offline_ready": false,
+    "route": "specialist_production",
+    "quality_gate": [
+      "Preserve original RM logo, bottle green, paper, charcoal and Inter from brand.yml.",
+      "Compare opening visual and narrative payoff with the alternative treatment.",
+      "Use actual authorized footage or verified experiment outputs when required.",
+      "Reject generic avatars, repetitive layouts, fake evidence and slideshow substitutes.",
+      "For films verify actual motion, framing, native resolution, captions and audio.",
+      "Owner reviews actual media; no paid-service activation or automatic publication."
+    ]
+  },
+  "reel_script": [
+    {
+      "timecode": "0:00-0:04",
+      "onscreen": "Packaging speaks before the label.",
+      "voiceover": "Packaging speaks before the label."
+    },
+    {
+      "timecode": "0:04-0:08",
+      "onscreen": "Look at the silhouette.",
+      "voiceover": "Look at the silhouette.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Look at the silhouette."
+          },
+          {
+            "label": "Compare",
+            "detail": "Compare the finish and material."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:08-0:12",
+      "onscreen": "Compare the finish and material.",
+      "voiceover": "Compare the finish and material.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Compare the finish and material."
+          },
+          {
+            "label": "Compare",
+            "detail": "Notice how much space it uses."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:12-0:16",
+      "onscreen": "Notice how much space it uses.",
+      "voiceover": "Notice how much space it uses."
+    },
+    {
+      "timecode": "0:16-0:20",
+      "onscreen": "Now hide every word and logo.",
+      "voiceover": "Now hide every word and logo."
+    },
+    {
+      "timecode": "0:20-0:24",
+      "onscreen": "What does the design promise?",
+      "voiceover": "What does the design promise?"
+    }
+  ],
+  "reel_cover": {
+    "headline": "Packaging before the label",
+    "signal": "Illustrative example",
+    "layout": "signal"
+  },
+  "images": [
+    "reel-cover.jpg"
+  ],
+  "video": "reel.mp4",
+  "production_notes": {
+    "treatment": "product_3d",
+    "native_resolution": "540x960 at 12fps",
+    "delivery_resolution": "1080x1920 at 24fps",
+    "audio_mode": "generated narration plus original instrumental",
+    "voiceover_field": "intended editorial script; no voice track for instrumental-only films",
+    "rights": "Original illustrations, authorized RM logo, original Sound-generated music; no third-party footage."
+  }
+}

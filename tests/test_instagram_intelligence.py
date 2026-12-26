@@ -10,7 +10,7 @@ class InstagramIntelligenceTests(unittest.TestCase):
         pack=build_pack(p,dt.date(2026,12,28))
         self.assertEqual(len(pack["posts"]),13)
         self.assertEqual(pack["end"],"2027-01-26")
-        self.assertEqual({f:sum(x["format"]==f for x in pack["posts"]) for f in ("reel","carousel","photo_essay")},{"reel":8,"carousel":4,"photo_essay":1})
+        self.assertEqual({f:sum(x["format"]==f for x in pack["posts"]) for f in ("reel","carousel","photo_essay")},{"reel":9,"carousel":4,"photo_essay":0})
         self.assertTrue(all(not x["publish_eligible"] for x in pack["posts"]))
     def test_pack(self):
         with tempfile.TemporaryDirectory() as d:
@@ -40,3 +40,6 @@ class InstagramIntelligenceTests(unittest.TestCase):
         pack=build_pack(plan,dt.date(2026,12,28))
         self.assertEqual(sum(pack["creative_mix"].values()),13)
         self.assertTrue(all("creative_decision" in p for p in pack["posts"]))
+        self.assertEqual(next(p for p in pack["posts"] if p["id"]==27)["creative_decision"]["treatment"],"hybrid")
+        self.assertEqual(next(p for p in pack["posts"] if p["id"]==24)["creative_decision"]["treatment"],"animated_infographic")
+
