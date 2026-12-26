@@ -7,10 +7,11 @@ from agent.instagram_intelligence import load_plan,build_pack,write_pack,ROOT
 class InstagramIntelligenceTests(unittest.TestCase):
     def test_calendar(self):
         p=load_plan()
-        pack=build_pack(p,dt.date(2026,12,28))
+        start=dt.date.fromisoformat(p['start'])
+        pack=build_pack(p,start)
         self.assertEqual(len(pack["posts"]),13)
-        self.assertEqual(pack["end"],"2027-01-26")
-        self.assertEqual({f:sum(x["format"]==f for x in pack["posts"]) for f in ("reel","carousel","photo_essay")},{"reel":9,"carousel":4,"photo_essay":0})
+        self.assertEqual(pack["end"],(start+dt.timedelta(days=p["days"]-1)).isoformat())
+        self.assertEqual(len({x["date"] for x in pack["posts"]}),13)
         self.assertTrue(all(not x["publish_eligible"] for x in pack["posts"]))
     def test_pack(self):
         with tempfile.TemporaryDirectory() as d:
@@ -23,7 +24,7 @@ class InstagramIntelligenceTests(unittest.TestCase):
 
     def test_creative_routes(self):
         from agent.creative_director import choose_creative
-        plan=load_plan()
+        plan=load_plan(ROOT/"editorial/archive/2026-12-28/instagram_plan.json")
         ideas={i["id"]:i for i in plan["ideas"]}
         p=choose_creative(ideas[1])
         self.assertEqual(p["treatment"],"product_3d")

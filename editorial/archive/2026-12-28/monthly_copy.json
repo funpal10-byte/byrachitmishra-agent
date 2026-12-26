@@ -1,0 +1,240 @@
+{
+  "1": {
+    "scene": "popcorn",
+    "hook": "Why buy the larger popcorn?",
+    "cover": "The ₹30 popcorn choice",
+    "keyword": "consumer psychology",
+    "claim": "The middle price can change how attractive the large looks.",
+    "evidence": "Illustrative ₹180/₹320/₹350 prices. Choice-set research: Huber, Payne and Puto (1982), doi:10.1086/208899; not a claim of exact decoy conditions or cinema intent.",
+    "source_url": "https://doi.org/10.1086/208899",
+    "panels": [
+      "Why buy the larger popcorn?",
+      "Small ₹180 · Medium ₹320 · Large ₹350",
+      "The large is only ₹30 more than medium.",
+      "Compare the small and large first.",
+      "Ask if the extra quantity is worth ₹170.",
+      "Buy the size that fits your appetite."
+    ],
+    "cta": "Which size would you choose?",
+    "caption": "A consumer psychology example. Three hypothetical prices: ₹180, ₹320, ₹350. The middle option may make the large appear attractive even if you didn't need more popcorn. Compare the small and large first; the real extra spend is ₹170. Prices are illustrative. Which size would you choose?"
+  },
+  "4": {
+    "scene": "identity",
+    "hook": "Would you recognize it without a logo?",
+    "cover": "Remove your logo",
+    "keyword": "brand strategy",
+    "claim": "Recognition can be tested across multiple distinctive cues.",
+    "evidence": "Original practical audit framework; not a measured outcome.",
+    "panels": [
+      "Would you recognize it without a logo?",
+      "Remove the logo from one ad.",
+      "Color: show it in grayscale, then color.",
+      "Shape: compare the silhouette alone.",
+      "Language: hide the product name and read the line.",
+      "Ask viewers to name the brand unaided."
+    ],
+    "cta": "Try this test on one creative.",
+    "caption": "A brand strategy exercise: take an ad and remove the logo. Test the color, silhouette, language and recognition with people who have seen the brand. Avoid assuming any one cue is sufficient. Try this test on one creative."
+  },
+  "6": {
+    "scene": "price",
+    "hook": "Why does ₹999 feel different?",
+    "cover": "One rupee, different impression",
+    "keyword": "consumer psychology",
+    "claim": "A left-digit difference can change price perception in some contexts.",
+    "evidence": "Thomas and Morwitz (2005), Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition, doi:10.1086/429600. Hypothetical prices.",
+    "source_url": "https://doi.org/10.1086/429600",
+    "panels": [
+      "Why does ₹999 feel different?",
+      "Compare ₹999 and ₹1,000.",
+      "The difference is just ₹1.",
+      "Round both prices to the nearest hundred.",
+      "Compare the actual total at checkout.",
+      "Check value before the price ending."
+    ],
+    "cta": "Would the ₹1 change your choice?",
+    "caption": "Consumer psychology offers a useful test: compare ₹999 and ₹1,000. They are separated by ₹1, but the leftmost digits differ. This can affect perceived magnitude in some contexts; it is not universal. Round both before comparing and check the actual total. Would the ₹1 change your choice?"
+  },
+  "7": {
+    "scene": "premium",
+    "hook": "Why does one product feel expensive?",
+    "cover": "Premium is in the details",
+    "keyword": "brand strategy",
+    "claim": "Visual and tactile design cues can be examined as part of perceived premium positioning.",
+    "evidence": "Illustrative original packaging models; not actual consumer research.",
+    "panels": [
+      "Why does one product feel expensive?",
+      "Compare two unbranded boxes.",
+      "Material: hold and compare surface finishes.",
+      "Spacing: compare crowded and restrained layouts.",
+      "Details: examine the opening and seams.",
+      "Test with customers before claiming premium."
+    ],
+    "cta": "Which cue would you test first?",
+    "caption": "Brand strategy can use packaging as a testable signal. Compare two unbranded designs: surface, spacing, touch and opening experience. A premium impression is not proof of willingness to pay. Test with customers. Which cue would you test first?"
+  },
+  "8": {
+    "scene": "coffee",
+    "hook": "What does your coffee cup tell you?",
+    "cover": "A cup is a brand cue",
+    "keyword": "brand strategy",
+    "claim": "A cup is one touchpoint where brand promises can be examined.",
+    "evidence": "Original unbranded cup illustration; an observation framework, not a named brand or measured outcome.",
+    "panels": [
+      "What does your coffee cup tell you?",
+      "A cup is more than its printed mark.",
+      "Hold it: is it comfortable to grip?",
+      "Check the lid: does it feel secure?",
+      "Read the copy: is it clear and useful?",
+      "Compare the cue with the brand promise."
+    ],
+    "cta": "Notice one detail on your next coffee.",
+    "caption": "Brand strategy lives in everyday touchpoints. Try this observation exercise with an unbranded coffee cup: assess grip, lid, and printed instructions. These details alone do not prove a specific brand promise. Notice one detail on your next coffee."
+  },
+  "9": {
+    "scene": "ai",
+    "hook": "Stop asking AI to sound professional",
+    "cover": "A better brief, not adjectives",
+    "keyword": "AI marketing",
+    "claim": "Specific editorial constraints make a prompt more actionable than a vague tone label.",
+    "evidence": "Original illustrative prompt comparison; no claim about actual model performance.",
+    "panels": [
+      "Stop asking AI to sound professional",
+      "Vague: Make this sound professional.",
+      "Specific: write for a busy decision-maker.",
+      "Use one claim per sentence.",
+      "Avoid invented numbers and jargon.",
+      "Review the draft against those constraints."
+    ],
+    "cta": "Save these constraints for your next brief.",
+    "caption": "AI marketing prompt exercise: replace “make this sound professional” with a specific audience, task, and constraints. Write for a busy decision-maker. Use one claim per sentence. Avoid invented numbers and jargon. This is an illustrative brief, not a measured output comparison. Save these constraints for your next brief."
+  },
+  "11": {
+    "keyword": "brand strategy",
+    "claim": "A brand promise should be supported by consistent delivery beyond the advertisement.",
+    "caption": "Brand strategy is not finished when a campaign launches. Use the promise-versus-delivery test: write the promise, list the touchpoints, then check whether each supports it. The animated example is illustrative.",
+    "cover": "A good ad isn't a brand",
+    "scene": "promise",
+    "cta": "Compare a promise with its actual delivery.",
+    "hook": "A good ad is not a good brand.",
+    "panels": [
+      "A good ad is not a good brand.",
+      "A campaign earns attention.",
+      "But every touchpoint must deliver.",
+      "A great ad cannot fix a poor experience.",
+      "Compare the promise with the delivery.",
+      "Build the brand beyond the campaign."
+    ],
+    "evidence": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim."
+  },
+  "14": {
+    "scene": "menu",
+    "hook": "How a menu frames your choice",
+    "cover": "Read the menu differently",
+    "keyword": "consumer psychology",
+    "claim": "A menu can be audited for presentation choices, separately from food preferences.",
+    "evidence": "Original hypothetical menu; no claim that a layout guarantees purchase.",
+    "panels": [
+      "How a menu frames your choice",
+      "First, decide what you want to spend.",
+      "Compare similar dishes side by side.",
+      "Look beyond the highlighted recommendation.",
+      "Check add-ons and the final price.",
+      "Order for your need, not the layout."
+    ],
+    "cta": "Use this checklist on your next menu.",
+    "caption": "Consumer psychology starts with noticing the choice environment. Here is a menu-reading checklist: set a budget, compare similar options, look beyond highlights and inspect add-ons. This is an illustrative menu, not a claim about every restaurant. Use this checklist on your next menu."
+  },
+  "16": {
+    "keyword": "packaging design",
+    "claim": "Packaging communicates through shape, surface, material and spacing before text is read.",
+    "caption": "Packaging design is an exercise in cues. Remove all words and logos from a package and ask what the silhouette, finish and spacing suggest. This is an original design exercise, not an actual brand comparison.",
+    "cover": "Packaging before the label",
+    "scene": "packaging",
+    "cta": "Try this with your next packaging brief.",
+    "hook": "Packaging speaks before the label.",
+    "panels": [
+      "Packaging speaks before the label.",
+      "Look at the silhouette.",
+      "Compare the finish and material.",
+      "Notice how much space it uses.",
+      "Now hide every word and logo.",
+      "What does the design promise?"
+    ],
+    "evidence": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim."
+  },
+  "17": {
+    "scene": "ai",
+    "hook": "Five instructions to give your AI",
+    "cover": "Five AI briefing rules",
+    "keyword": "AI marketing",
+    "claim": "Five explicit constraints provide a reusable prompt brief.",
+    "evidence": "Original checklist; no claims about guaranteed outcomes.",
+    "panels": [
+      "Five instructions to give your AI",
+      "Specify the audience and decision.",
+      "Provide the approved factual inputs.",
+      "Set the format and word limit.",
+      "List claims and phrases to avoid.",
+      "Ask for assumptions and unresolved questions.",
+      "Check every factual claim before sharing."
+    ],
+    "cta": "Save this for your next AI prompt.",
+    "caption": "AI marketing checklist. Specify the audience and decision, approved factual inputs, format and word limit, claims to avoid, and unresolved questions. Check every factual claim before sharing. Save this for your next AI prompt."
+  },
+  "20": {
+    "keyword": "advertising creative",
+    "claim": "A short exposure exercise can help diagnose whether an ad communicates its offer and audience clearly.",
+    "caption": "Advertising creative can benefit from a simple review exercise. Show an original draft for three seconds, hide it, and ask what was offered and who it was for. This is an informal test, not a universal platform rule or a measured result.",
+    "cover": "The three-second ad test",
+    "scene": "adtest",
+    "cta": "Use the exercise with your next draft.",
+    "hook": "Can your ad pass three seconds?",
+    "panels": [
+      "Can your ad pass three seconds?",
+      "Show it for three seconds.",
+      "Then hide the ad.",
+      "Ask what was offered.",
+      "Ask who it was for.",
+      "If they cannot answer, simplify."
+    ],
+    "evidence": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim."
+  },
+  "24": {
+    "keyword": "consumer psychology",
+    "claim": "Organizing options by purpose is a practical way to help a person navigate a choice set.",
+    "caption": "Consumer psychology offers a useful design question: are you helping someone make a decision or simply showing them everything? This is an illustrative exercise, not a claim that fewer choices always improve outcomes. Group options by purpose, clarify trade-offs and make the next step visible.",
+    "cover": "Design for decisions",
+    "scene": "choice",
+    "cta": "Try grouping your options by purpose.",
+    "hook": "More choice is not always easier.",
+    "panels": [
+      "More choice is not always easier.",
+      "Imagine twelve similar options.",
+      "Now group them by purpose.",
+      "Compare only what matters.",
+      "Make the next action clear.",
+      "Design for decisions, not just variety."
+    ],
+    "evidence": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim."
+  },
+  "27": {
+    "keyword": "customer experience",
+    "claim": "Clarity across a journey is part of customer experience beyond completing the task.",
+    "caption": "Customer experience includes how clearly the process guides a customer. In this fictional example, both orders are completed. The difference is the clarity of each step. Map the journey, identify ambiguity and make the next action clear.",
+    "cover": "Service versus experience",
+    "scene": "journey",
+    "cta": "Map one customer journey and find an unclear step.",
+    "hook": "Service is not the whole experience.",
+    "panels": [
+      "Service is not the whole experience.",
+      "Imagine two coffee orders.",
+      "Both arrive on time.",
+      "One makes each step clear.",
+      "The other leaves you guessing.",
+      "Design the journey, not just the task."
+    ],
+    "evidence": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim."
+  }
+}
+
