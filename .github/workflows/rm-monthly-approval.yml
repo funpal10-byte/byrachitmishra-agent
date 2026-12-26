@@ -1,0 +1,41 @@
+name: RM monthly owner approval
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+permissions:
+  contents: write
+  pull-requests: read
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  approve:
+    if: github.event.pull_request.merged == true && github.event.pull_request.merged_by.login == github.repository_owner && github.event.pull_request.head.repo.full_name == github.repository && startsWith(github.event.pull_request.head.ref, 'rm-production/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install -r requirements.txt
+          sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Verify owner-approved files and queue exact media
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          REVIEWER: ${{ github.event.pull_request.merged_by.login }}
+        run: |
+          gh pr diff "$PR_NUMBER" --name-only > /tmp/rm-changed
+          python -m agent.monthly_approve --changed-file /tmp/rm-changed --pr "$PR_NUMBER" --reviewer "$REVIEWER"
+          git config user.name 'RM Instagram production'
+          git config user.email 'actions@github.com'
+          git add content/approved
+          git diff --cached --quiet && exit 0
+          git commit -m "Approve RM monthly content from owner-reviewed PR #$PR_NUMBER"
+          git pull --rebase
+          git push

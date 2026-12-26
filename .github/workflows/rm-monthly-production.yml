@@ -1,0 +1,79 @@
+name: RM monthly Blender production
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "editorial/monthly_copy.json"
+      - "editorial/instagram_plan.json"
+      - "agent/monthly_production.py"
+      - "blender/editorial_scene.py"
+      - ".github/workflows/rm-monthly-production.yml"
+  schedule:
+    - cron: '15 2 * * *' # 07:45 IST; fixed 30-day baseline; no duplicate content jobs
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: rm-monthly-production
+  cancel-in-progress: false
+jobs:
+  production:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check fixed calendar and outstanding review
+        id: preflight
+        run: |
+          if gh pr list --state open --base main --json headRefName --jq '.[].headRefName' | grep -q '^rm-production/'; then
+            echo 'ready=false' >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json,datetime as dt
+          from zoneinfo import ZoneInfo
+          p=json.load(open('editorial/instagram_plan.json'))
+          start=dt.date.fromisoformat(p['start'])
+          now=dt.datetime.now(ZoneInfo('Asia/Kolkata')).date()
+          print('ready='+str(start-dt.timedelta(days=7)<=now<=start+dt.timedelta(days=p['days']-1)).lower())
+          PY
+      - name: Install free local rendering tools
+        if: steps.preflight.outputs.ready == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y blender ffmpeg espeak-ng fonts-inter
+          pip install -r requirements.txt
+      - name: Render and QA monthly drafts
+        if: steps.preflight.outputs.ready == 'true'
+        run: python -m agent.monthly_production --all
+      - name: Upload review pack
+        if: steps.preflight.outputs.ready == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: rm-monthly-review
+          path: editorial/production/
+          retention-days: 21
+          if-no-files-found: ignore
+      - name: Open owner review PR (never publish from generator)
+        if: steps.preflight.outputs.ready == 'true'
+        run: |
+          git add editorial/production
+          if git diff --cached --quiet; then exit 0; fi
+          if ! git diff --cached --name-only | grep -q '/review_manifest.json$'; then
+            echo 'No new ready media; see review status artifact.'; exit 0
+          fi
+          git config user.name 'RM Instagram production'
+          git config user.email 'actions@github.com'
+          branch="rm-production/${GITHUB_RUN_ID}"
+          git switch -c "$branch"
+          git commit -m 'RM branded monthly content for owner review'
+          git push -u origin "$branch"
+          gh pr create --base main --head "$branch" --title 'RM monthly Instagram content: owner review required' --body 'Review every caption and source, actual JPEGs and Reel video/audio before merging. Merging as repository owner approves these exact files for scheduled publication. Remove any unwanted post folder from this branch before merging. Blocked items have no media or publication eligibility; see editorial/production/status.json. Nothing is posted by this workflow.'
