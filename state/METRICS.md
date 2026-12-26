@@ -1,10 +1,10 @@
 # Metrics
 
-_Fetched 2026-12-26T00:08:39+00:00_
+_Fetched 2026-12-26T06:02:46+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **398**
+- Total reach: **400**
 - Mean reach per post: **8.0**
 - Best single post: **26**
 - Total saves: **0**  ·  sends: **0**
@@ -17,7 +17,7 @@ _Fetched 2026-12-26T00:08:39+00:00_
 
 ## Most sent and saved
 
-- **0 sends · 0 saves · 1 reach** — Could another site get that result?
+- **0 sends · 0 saves · 3 reach** — Could another site get that result?
 - **0 sends · 0 saves · 7 reach** — Define what makes a site visit qualified.
 - **0 sends · 0 saves · 8 reach** — Mark the extra pickup slot unresolved.
 - **0 sends · 0 saves · 7 reach** — An email open cannot route a complaint.
@@ -35,7 +35,7 @@ _Fetched 2026-12-26T00:08:39+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-25 | FEED | 1 | 0 | 0 | None | Could another site get that result? |
+| 2026-12-25 | FEED | 3 | 0 | 0 | None | Could another site get that result? |
 | 2026-12-25 | REELS | 7 | 0 | 0 | 7457 | Define what makes a site visit qualified. |
 | 2026-12-24 | REELS | 8 | 0 | 0 | 660 | Mark the extra pickup slot unresolved. |
 | 2026-12-23 | FEED | 7 | 0 | 0 | None | An email open cannot route a complaint. |
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 24.28 | Define what makes a site visit qualified. | standard_explainer | 7 | 0 | 0 | 7.5s / 31s | — | — |
 | 24h | 29.09 | Mark the extra pickup slot unresolved. | standard_explainer | 8 | 0 | 0 | 0.7s / 32s | — | — |
 | 24h | 28.59 | An email open cannot route a complaint. | slide-two payoff | 6 | 0 | 0 | — | 0 | 0 |
 | 24h | 29.76 | Name the deputy before the drill. | standard_explainer | 10 | 0 | 0 | 2.2s / 30s | — | — |
