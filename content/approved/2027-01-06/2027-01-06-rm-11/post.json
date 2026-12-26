@@ -1,0 +1,148 @@
+{
+  "content_version": 4,
+  "rm_monthly": true,
+  "rm_id": 11,
+  "status": "approved",
+  "title": "A good ad is not a good brand.",
+  "pillar": "b2b_brand",
+  "format": "reel",
+  "primary_keyword": "brand strategy",
+  "claim": "A brand promise should be supported by consistent delivery beyond the advertisement.",
+  "hook": "A good ad is not a good brand.",
+  "caption": "A good ad is not a good brand.\n\nBrand strategy is not finished when a campaign launches. Use the promise-versus-delivery test: write the promise, list the touchpoints, then check whether each supports it. The animated example is illustrative.",
+  "alt_text": "Animated campaign promise and four brand delivery touchpoints.",
+  "hashtags": [
+    "#ByRachitMishra",
+    "#BehindTheBrand",
+    "#BrandDesign"
+  ],
+  "evidence": {
+    "type": "framework",
+    "detail": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim."
+  },
+  "claim_support": [
+    {
+      "claim": "A brand promise should be supported by consistent delivery beyond the advertisement.",
+      "source_excerpt": "Original illustrative editorial exercise; not a measurement, personal observation or universal empirical claim.",
+      "source_url": "",
+      "scope": "Illustrative; no guaranteed outcome",
+      "basis": "Original practical exercise"
+    }
+  ],
+  "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "A great ad cannot fix a poor experience.",
+      "Compare the promise with the delivery."
+    ]
+  },
+  "cta": "Compare a promise with its actual delivery.",
+  "scheduled_for": "2027-01-06T20:00:00+05:30",
+  "series": "Behind the Brand",
+  "author": "Rachit Mishra",
+  "rm_scene": "promise",
+  "rm_creative": {
+    "treatment": "visual_metaphor",
+    "alternative": "hybrid",
+    "reason": "Contrast a spectacular ad with a consistent brand experience using an original metaphor.",
+    "character": false,
+    "character_action": "",
+    "specialist": "Visual storytelling studio",
+    "evidence_required": false,
+    "offline_ready": false,
+    "route": "specialist_production",
+    "quality_gate": [
+      "Preserve original RM logo, bottle green, paper, charcoal and Inter from brand.yml.",
+      "Compare opening visual and narrative payoff with the alternative treatment.",
+      "Use actual authorized footage or verified experiment outputs when required.",
+      "Reject generic avatars, repetitive layouts, fake evidence and slideshow substitutes.",
+      "For films verify actual motion, framing, native resolution, captions and audio.",
+      "Owner reviews actual media; no paid-service activation or automatic publication."
+    ]
+  },
+  "reel_script": [
+    {
+      "timecode": "0:00-0:04",
+      "onscreen": "A good ad is not a good brand.",
+      "voiceover": "A good ad is not a good brand."
+    },
+    {
+      "timecode": "0:04-0:08",
+      "onscreen": "A campaign earns attention.",
+      "voiceover": "A campaign earns attention.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "A campaign earns attention."
+          },
+          {
+            "label": "Compare",
+            "detail": "But every touchpoint must deliver."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:08-0:12",
+      "onscreen": "But every touchpoint must deliver.",
+      "voiceover": "But every touchpoint must deliver.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "But every touchpoint must deliver."
+          },
+          {
+            "label": "Compare",
+            "detail": "A great ad cannot fix a poor experience."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:12-0:16",
+      "onscreen": "A great ad cannot fix a poor experience.",
+      "voiceover": "A great ad cannot fix a poor experience."
+    },
+    {
+      "timecode": "0:16-0:20",
+      "onscreen": "Compare the promise with the delivery.",
+      "voiceover": "Compare the promise with the delivery."
+    },
+    {
+      "timecode": "0:20-0:24",
+      "onscreen": "Build the brand beyond the campaign.",
+      "voiceover": "Build the brand beyond the campaign."
+    }
+  ],
+  "reel_cover": {
+    "headline": "A good ad isn't a brand",
+    "signal": "Illustrative example",
+    "layout": "signal"
+  },
+  "images": [
+    "reel-cover.jpg"
+  ],
+  "video": "reel.mp4",
+  "production_notes": {
+    "treatment": "visual_metaphor",
+    "native_resolution": "1080x1920 at 24fps",
+    "delivery_resolution": "1080x1920 at 24fps",
+    "audio_mode": "generated narration plus original instrumental",
+    "voiceover_field": "intended editorial script; no voice track for instrumental-only films",
+    "rights": "Original illustrations, authorized RM logo, original Sound-generated music; no third-party footage."
+  },
+  "media_review": {
+    "approved": true,
+    "fingerprint": "177acb9859959b41b606bc4194c93a26500a54629eabf7aa84b5078ca7ab9a39",
+    "method": "owner_merged_review_pr",
+    "reviewer": "funpal10-byte",
+    "pr": "30"
+  }
+}
