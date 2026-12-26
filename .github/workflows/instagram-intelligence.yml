@@ -1,0 +1,37 @@
+name: Instagram intelligence - draft only
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "Calendar start (YYYY-MM-DD); blank uses baseline"
+        required: false
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: instagram-intelligence-preview
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate plan
+        run: python -m unittest discover -s tests -p test_instagram_intelligence.py -v
+      - name: Build review pack
+        env:
+          START: ${{ inputs.start }}
+        run: |
+          if [ -n "$START" ]; then
+            python -m agent.instagram_intelligence --output preview/instagram-intelligence --start "$START"
+          else
+            python -m agent.instagram_intelligence --output preview/instagram-intelligence
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: instagram-editorial-review
+          path: preview/instagram-intelligence/
+          retention-days: 14
