@@ -1,5 +1,5 @@
 {
-  "version": "2027.1",
+  "version": "2027.2",
   "author": "Rachit Mishra",
   "handle": "byrachitmishra",
   "positioning": "The extraordinary thinking behind ordinary things. Brands, behavior, creativity and AI through a marketer's lens.",
@@ -123,7 +123,15 @@
       ],
       "caption": "Prices are illustrative. We often evaluate options in relation to one another. Which size would you pick?",
       "asset": "blender/popcorn_scene.py",
-      "evidence": "Hypothetical prices; source-check behavioral terminology."
+      "evidence": "Hypothetical prices; source-check behavioral terminology.",
+      "creative_direction": {
+        "preferred": "product_3d",
+        "alternative": "hybrid",
+        "rationale": "Three buckets and prices communicate value directly; a character distracts from the comparison.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 2,
@@ -149,7 +157,15 @@
         "Personal interpretation"
       ],
       "caption": "Some brands become associated with a feeling. What brand takes you back to childhood?",
-      "evidence": "Analyze visible packaging; verify brand history separately."
+      "evidence": "Analyze visible packaging; verify brand history separately.",
+      "creative_direction": {
+        "preferred": "real_footage",
+        "alternative": "product_3d",
+        "rationale": "Actual packaging close-ups communicate nostalgia cues without inventing brand assets.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": true
+      }
     },
     {
       "id": 3,
@@ -179,7 +195,15 @@
         "Write a premium product description for a reusable water bottle.",
         "Write a product description for a reusable water bottle designed for urban commuters. Focus on convenience during crowded daily travel. Avoid sustainability clichés, luxury adjectives and unsupported performance claims. Use a maximum of 35 words."
       ],
-      "evidence": "Do not stage experiment results."
+      "evidence": "Do not stage experiment results.",
+      "creative_direction": {
+        "preferred": "screen_demo",
+        "alternative": "animated_infographic",
+        "rationale": "Show genuine paired AI outputs; the comparison is the story.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": true
+      }
     },
     {
       "id": 4,
@@ -206,7 +230,15 @@
         "A logo identifies a brand. Experience helps people remember it."
       ],
       "caption": "Try removing your logo from your next creative. What remains unmistakably yours?",
-      "evidence": "Illustrative examples; use rights-cleared assets."
+      "evidence": "Illustrative examples; use rights-cleared assets.",
+      "creative_direction": {
+        "preferred": "editorial_carousel",
+        "alternative": "visual_metaphor",
+        "rationale": "Readers can inspect distinctive cues at their own pace.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 5,
@@ -232,7 +264,15 @@
         "Wide city frame"
       ],
       "caption": "Mumbai is a constant reminder that attention is rarely guaranteed. As a photographer I enjoy observing these details. As a marketer I ask: what makes something worth noticing?",
-      "evidence": "Use owner-shot photographs only; seek consent where relevant."
+      "evidence": "Use owner-shot photographs only; seek consent where relevant.",
+      "creative_direction": {
+        "preferred": "owner_photography",
+        "alternative": "real_footage",
+        "rationale": "Only Rachit's original Mumbai photographs can tell this story authentically.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": true
+      }
     },
     {
       "id": 6,
@@ -248,7 +288,15 @@
         "buying decisions"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "product_3d",
+        "alternative": "animated_infographic",
+        "rationale": "Animate the price transition on physical tags; human performance adds little.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 7,
@@ -264,7 +312,15 @@
         "Indian brands"
       ],
       "effort": "medium",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "editorial_carousel",
+        "alternative": "product_3d",
+        "rationale": "A side-by-side materials and spacing comparison is saveable.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 8,
@@ -280,7 +336,15 @@
         "Indian brands"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "product_3d",
+        "alternative": "real_footage",
+        "rationale": "Tactile cup close-ups and materials reveal brand cues; use real footage if making a specific brand claim.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 9,
@@ -296,7 +360,15 @@
         "creative AI"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "screen_demo",
+        "alternative": "animated_infographic",
+        "rationale": "Actual prompt and response comparisons are more credible than an invented character.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": true
+      }
     },
     {
       "id": 10,
@@ -312,7 +384,15 @@
         "buying decisions"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "editorial_carousel",
+        "alternative": "visual_metaphor",
+        "rationale": "Explain familiarity versus evidence of trust with an inspectable comparison.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 11,
@@ -328,7 +408,15 @@
         "Indian brands"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "visual_metaphor",
+        "alternative": "hybrid",
+        "rationale": "Contrast a spectacular ad with a consistent brand experience using an original metaphor.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 12,
@@ -344,7 +432,15 @@
         "buying decisions"
       ],
       "effort": "medium",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "real_footage",
+        "alternative": "owner_photography",
+        "rationale": "Real store observations require permission and actual footage, not fictional recreations.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": true
+      }
     },
     {
       "id": 13,
@@ -360,7 +456,15 @@
         "creative AI"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "screen_demo",
+        "alternative": "hybrid",
+        "rationale": "Demonstrate a verified real AI-assisted decision.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": true
+      }
     },
     {
       "id": 14,
@@ -376,7 +480,15 @@
         "buying decisions"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "editorial_carousel",
+        "alternative": "animated_infographic",
+        "rationale": "Annotate an original menu so decision cues are easy to inspect.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 15,
@@ -392,7 +504,15 @@
         "street photography"
       ],
       "effort": "medium",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "real_footage",
+        "alternative": "owner_photography",
+        "rationale": "Real street footage makes the five observations authentic.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": true
+      }
     },
     {
       "id": 16,
@@ -408,7 +528,15 @@
         "Indian brands"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "product_3d",
+        "alternative": "real_footage",
+        "rationale": "Macro shots of original generic packaging show differentiation before the label.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 17,
@@ -424,7 +552,15 @@
         "creative AI"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "editorial_carousel",
+        "alternative": "animated_infographic",
+        "rationale": "A reusable prompt checklist is naturally saveable.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 18,
@@ -440,7 +576,15 @@
         "Indian brands"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "editorial_carousel",
+        "alternative": "animated_infographic",
+        "rationale": "A hypothetical price sequence benefits from a reader-paced comparison.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 19,
@@ -456,7 +600,15 @@
         "buying decisions"
       ],
       "effort": "medium",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "real_footage",
+        "alternative": "hybrid",
+        "rationale": "Verified examples and authorized imagery are essential to this brand claim.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": true
+      }
     },
     {
       "id": 20,
@@ -472,7 +624,15 @@
         "Indian brands"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "animated_infographic",
+        "alternative": "product_3d",
+        "rationale": "Demonstrate the three-second test with designed ad examples, not a talking avatar.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 21,
@@ -488,7 +648,15 @@
         "leadership"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "real_footage",
+        "alternative": "owner_photography",
+        "rationale": "A personal lesson requires Rachit's confirmed words; original narration or owner footage is strongest.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": true
+      }
     },
     {
       "id": 22,
@@ -504,7 +672,15 @@
         "street photography"
       ],
       "effort": "medium",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "real_footage",
+        "alternative": "owner_photography",
+        "rationale": "Show actual framing variations rather than simulated photography.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": true
+      }
     },
     {
       "id": 23,
@@ -520,7 +696,15 @@
         "Indian brands"
       ],
       "effort": "medium",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "editorial_carousel",
+        "alternative": "product_3d",
+        "rationale": "A reader-paced recognition challenge uses licensed or owner-captured cues only.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 24,
@@ -536,7 +720,15 @@
         "buying decisions"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "character_film",
+        "alternative": "animated_infographic",
+        "rationale": "A shopper actively compares choices, hesitates and chooses; emotional reaction makes choice overload relatable.",
+        "character_adds_story": true,
+        "character_action": "Shopper compares options, hesitates, chooses and reacts.",
+        "evidence_required": false
+      }
     },
     {
       "id": 25,
@@ -552,7 +744,15 @@
         "creative AI"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "screen_demo",
+        "alternative": "animated_infographic",
+        "rationale": "Show an actual critique of an original fictional brief, not simulated model output.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": true
+      }
     },
     {
       "id": 26,
@@ -568,7 +768,15 @@
         "street photography"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "owner_photography",
+        "alternative": "editorial_carousel",
+        "rationale": "An original photograph is the creative centerpiece.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": true
+      }
     },
     {
       "id": 27,
@@ -584,7 +792,15 @@
         "Indian brands"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "character_film",
+        "alternative": "hybrid",
+        "rationale": "Two fictional service encounters need human actions, interactions and emotional outcomes to make the distinction tangible.",
+        "character_adds_story": true,
+        "character_action": "Customers interact with staff in two contrasting encounters.",
+        "evidence_required": false
+      }
     },
     {
       "id": 28,
@@ -600,7 +816,15 @@
         "leadership"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "hybrid",
+        "alternative": "real_footage",
+        "rationale": "Use an owner-confirmed anecdote with object-based visual transitions; no fabricated lived experience.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 29,
@@ -616,7 +840,15 @@
         "leadership"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "editorial_carousel",
+        "alternative": "visual_metaphor",
+        "rationale": "Three myths need concise examples that people can revisit.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     },
     {
       "id": 30,
@@ -632,7 +864,15 @@
         "creative AI"
       ],
       "effort": "low",
-      "evidence_status": "verify_before_use"
+      "evidence_status": "verify_before_use",
+      "creative_direction": {
+        "preferred": "editorial_carousel",
+        "alternative": "screen_demo",
+        "rationale": "A task-based tool comparison is a useful reference.",
+        "character_adds_story": false,
+        "character_action": "",
+        "evidence_required": false
+      }
     }
   ],
   "guardrails": {
@@ -655,5 +895,12 @@
     "https://metricool.com/important-instagram-statistics/",
     "https://go.emplifi.io/rs/284-ENW-442/images/Emplifi-Social-Media-Benchmarks-Report.pdf"
   ],
-  "score_note": "Editorial heuristics, not measured demand or virality predictions. Dates and time windows are experiments."
+  "score_note": "Editorial heuristics, not measured demand or virality predictions. Dates and time windows are experiments.",
+  "creative_policy": {
+    "version": "1.0",
+    "mode": "concept_first",
+    "mix_guidance": "Directional only. No character quota; diversify treatments when clarity and quality are equivalent. Owner photography and real evidence take precedence.",
+    "owner_preference": "Character-free popcorn is the approved creative direction, not approval to publish.",
+    "brand_source": "brand.yml design and brand/logo/"
+  }
 }
