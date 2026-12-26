@@ -1,0 +1,114 @@
+{
+  "content_version": 4,
+  "rm_monthly": true,
+  "rm_id": 8,
+  "status": "draft",
+  "title": "What does your coffee cup tell you?",
+  "pillar": "b2b_brand",
+  "format": "reel",
+  "primary_keyword": "brand strategy",
+  "claim": "A cup is one touchpoint where brand promises can be examined.",
+  "hook": "What does your coffee cup tell you?",
+  "caption": "What does your coffee cup tell you?\n\nBrand strategy lives in everyday touchpoints. Try this observation exercise with an unbranded coffee cup: assess grip, lid, and printed instructions. These details alone do not prove a specific brand promise. Notice one detail on your next coffee.",
+  "alt_text": "Original stylized 3D illustration and RM editorial text: What does your coffee cup tell you?",
+  "hashtags": [
+    "#ByRachitMishra",
+    "#BehindTheBrand",
+    "#BrandDesign"
+  ],
+  "evidence": {
+    "type": "framework",
+    "detail": "Original unbranded cup illustration; an observation framework, not a named brand or measured outcome."
+  },
+  "claim_support": [
+    {
+      "claim": "A cup is one touchpoint where brand promises can be examined.",
+      "source_excerpt": "Original unbranded cup illustration; an observation framework, not a named brand or measured outcome.",
+      "source_url": "",
+      "scope": "Illustrative; no guaranteed outcome",
+      "basis": "Original practical exercise"
+    }
+  ],
+  "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "Check the lid: does it feel secure?",
+      "Read the copy: is it clear and useful?"
+    ]
+  },
+  "cta": "Notice one detail on your next coffee.",
+  "scheduled_for": "2027-01-13T20:00:00+05:30",
+  "series": "Behind the Brand",
+  "author": "Rachit Mishra",
+  "rm_scene": "coffee",
+  "reel_script": [
+    {
+      "timecode": "0:00-0:04",
+      "onscreen": "What does your coffee cup tell you?",
+      "voiceover": "What does your coffee cup tell you?"
+    },
+    {
+      "timecode": "0:04-0:08",
+      "onscreen": "A cup is more than its printed mark.",
+      "voiceover": "A cup is more than its printed mark.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "A cup is more than its printed mark."
+          },
+          {
+            "label": "Compare",
+            "detail": "Hold it: is it comfortable to grip?"
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:08-0:12",
+      "onscreen": "Hold it: is it comfortable to grip?",
+      "voiceover": "Hold it: is it comfortable to grip?",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Hold it: is it comfortable to grip?"
+          },
+          {
+            "label": "Compare",
+            "detail": "Check the lid: does it feel secure?"
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:12-0:16",
+      "onscreen": "Check the lid: does it feel secure?",
+      "voiceover": "Check the lid: does it feel secure?"
+    },
+    {
+      "timecode": "0:16-0:20",
+      "onscreen": "Read the copy: is it clear and useful?",
+      "voiceover": "Read the copy: is it clear and useful?"
+    },
+    {
+      "timecode": "0:20-0:24",
+      "onscreen": "Compare the cue with the brand promise.",
+      "voiceover": "Compare the cue with the brand promise."
+    }
+  ],
+  "reel_cover": {
+    "headline": "A cup is a brand cue",
+    "signal": "Illustrative example",
+    "layout": "signal"
+  },
+  "images": [
+    "reel-cover.jpg"
+  ],
+  "video": "reel.mp4"
+}

@@ -1,0 +1,129 @@
+{
+  "content_version": 4,
+  "rm_monthly": true,
+  "rm_id": 7,
+  "status": "draft",
+  "title": "Why does one product feel expensive?",
+  "pillar": "b2b_brand",
+  "format": "carousel",
+  "primary_keyword": "brand strategy",
+  "claim": "Visual and tactile design cues can be examined as part of perceived premium positioning.",
+  "hook": "Why does one product feel expensive?",
+  "caption": "Why does one product feel expensive?\n\nBrand strategy can use packaging as a testable signal. Compare two unbranded designs: surface, spacing, touch and opening experience. A premium impression is not proof of willingness to pay. Test with customers. Which cue would you test first?",
+  "alt_text": "Original stylized 3D illustration and RM editorial text: Why does one product feel expensive?",
+  "hashtags": [
+    "#ByRachitMishra",
+    "#BehindTheBrand",
+    "#BrandDesign"
+  ],
+  "evidence": {
+    "type": "framework",
+    "detail": "Illustrative original packaging models; not actual consumer research."
+  },
+  "claim_support": [
+    {
+      "claim": "Visual and tactile design cues can be examined as part of perceived premium positioning.",
+      "source_excerpt": "Illustrative original packaging models; not actual consumer research.",
+      "source_url": "",
+      "scope": "Illustrative; no guaranteed outcome",
+      "basis": "Original practical exercise"
+    }
+  ],
+  "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "Spacing: compare crowded and restrained layouts.",
+      "Details: examine the opening and seams."
+    ]
+  },
+  "cta": "Which cue would you test first?",
+  "scheduled_for": "2027-01-11T20:00:00+05:30",
+  "series": "Behind the Brand",
+  "author": "Rachit Mishra",
+  "rm_scene": "premium",
+  "slides": [
+    {
+      "headline": "Why does one product feel expensive?"
+    },
+    {
+      "headline": "Compare two unbranded boxes.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Compare two unbranded boxes."
+          },
+          {
+            "label": "Compare",
+            "detail": "Material: hold and compare surface finishes."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Material: hold and compare surface finishes.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Material: hold and compare surface finishes."
+          },
+          {
+            "label": "Compare",
+            "detail": "Spacing: compare crowded and restrained layouts."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Spacing: compare crowded and restrained layouts.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Spacing: compare crowded and restrained layouts."
+          },
+          {
+            "label": "Compare",
+            "detail": "Details: examine the opening and seams."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Details: examine the opening and seams.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Details: examine the opening and seams."
+          },
+          {
+            "label": "Compare",
+            "detail": "Test with customers before claiming premium."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Test with customers before claiming premium."
+    }
+  ],
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "content_version": 4,
+  "rm_monthly": true,
+  "rm_id": 6,
+  "status": "draft",
+  "title": "Why does ₹999 feel different?",
+  "pillar": "b2b_brand",
+  "format": "reel",
+  "primary_keyword": "consumer psychology",
+  "claim": "A left-digit difference can change price perception in some contexts.",
+  "hook": "Why does ₹999 feel different?",
+  "caption": "Why does ₹999 feel different?\n\nConsumer psychology offers a useful test: compare ₹999 and ₹1,000. They are separated by ₹1, but the leftmost digits differ. This can affect perceived magnitude in some contexts; it is not universal. Round both before comparing and check the actual total. Would the ₹1 change your choice?",
+  "alt_text": "Original stylized 3D illustration and RM editorial text: Why does ₹999 feel different?",
+  "hashtags": [
+    "#ByRachitMishra",
+    "#TheresAReason",
+    "#ConsumerPsychology"
+  ],
+  "evidence": {
+    "type": "source",
+    "detail": "Thomas and Morwitz (2005), Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition, doi:10.1086/429600. Hypothetical prices.",
+    "source_url": "https://doi.org/10.1086/429600"
+  },
+  "claim_support": [
+    {
+      "claim": "A left-digit difference can change price perception in some contexts.",
+      "source_excerpt": "Thomas and Morwitz (2005), Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition, doi:10.1086/429600. Hypothetical prices.",
+      "source_url": "https://doi.org/10.1086/429600",
+      "scope": "Illustrative; no guaranteed outcome",
+      "basis": "Source-backed interpretation"
+    }
+  ],
+  "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "Round both prices to the nearest hundred.",
+      "Compare the actual total at checkout."
+    ]
+  },
+  "cta": "Would the ₹1 change your choice?",
+  "scheduled_for": "2027-01-08T20:00:00+05:30",
+  "series": "There's a Reason",
+  "author": "Rachit Mishra",
+  "rm_scene": "price",
+  "reel_script": [
+    {
+      "timecode": "0:00-0:04",
+      "onscreen": "Why does ₹999 feel different?",
+      "voiceover": "Why does ₹999 feel different?"
+    },
+    {
+      "timecode": "0:04-0:08",
+      "onscreen": "Compare ₹999 and ₹1,000.",
+      "voiceover": "Compare ₹999 and ₹1,000.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Compare ₹999 and ₹1,000."
+          },
+          {
+            "label": "Compare",
+            "detail": "The difference is just ₹1."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:08-0:12",
+      "onscreen": "The difference is just ₹1.",
+      "voiceover": "The difference is just ₹1.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "The difference is just ₹1."
+          },
+          {
+            "label": "Compare",
+            "detail": "Round both prices to the nearest hundred."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:12-0:16",
+      "onscreen": "Round both prices to the nearest hundred.",
+      "voiceover": "Round both prices to the nearest hundred."
+    },
+    {
+      "timecode": "0:16-0:20",
+      "onscreen": "Compare the actual total at checkout.",
+      "voiceover": "Compare the actual total at checkout."
+    },
+    {
+      "timecode": "0:20-0:24",
+      "onscreen": "Check value before the price ending.",
+      "voiceover": "Check value before the price ending."
+    }
+  ],
+  "reel_cover": {
+    "headline": "One rupee, different impression",
+    "signal": "Illustrative example",
+    "layout": "signal"
+  },
+  "images": [
+    "reel-cover.jpg"
+  ],
+  "video": "reel.mp4"
+}

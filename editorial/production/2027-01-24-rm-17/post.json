@@ -1,0 +1,147 @@
+{
+  "content_version": 4,
+  "rm_monthly": true,
+  "rm_id": 17,
+  "status": "draft",
+  "title": "Five instructions to give your AI",
+  "pillar": "ai_in_practice",
+  "format": "carousel",
+  "primary_keyword": "AI marketing",
+  "claim": "Five explicit constraints provide a reusable prompt brief.",
+  "hook": "Five instructions to give your AI",
+  "caption": "Five instructions to give your AI\n\nAI marketing checklist. Specify the audience and decision, approved factual inputs, format and word limit, claims to avoid, and unresolved questions. Check every factual claim before sharing. Save this for your next AI prompt.",
+  "alt_text": "Original stylized 3D illustration and RM editorial text: Five instructions to give your AI",
+  "hashtags": [
+    "#ByRachitMishra",
+    "#TheAIExperiment",
+    "#AIMarketing"
+  ],
+  "evidence": {
+    "type": "framework",
+    "detail": "Original checklist; no claims about guaranteed outcomes."
+  },
+  "claim_support": [
+    {
+      "claim": "Five explicit constraints provide a reusable prompt brief.",
+      "source_excerpt": "Original checklist; no claims about guaranteed outcomes.",
+      "source_url": "",
+      "scope": "Illustrative; no guaranteed outcome",
+      "basis": "Original practical exercise"
+    }
+  ],
+  "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "List claims and phrases to avoid.",
+      "Ask for assumptions and unresolved questions."
+    ]
+  },
+  "cta": "Save this for your next AI prompt.",
+  "scheduled_for": "2027-01-24T11:00:00+05:30",
+  "series": "The AI Experiment",
+  "author": "Rachit Mishra",
+  "rm_scene": "ai",
+  "slides": [
+    {
+      "headline": "Five instructions to give your AI"
+    },
+    {
+      "headline": "Specify the audience and decision.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Specify the audience and decision."
+          },
+          {
+            "label": "Compare",
+            "detail": "Provide the approved factual inputs."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Provide the approved factual inputs.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Provide the approved factual inputs."
+          },
+          {
+            "label": "Compare",
+            "detail": "Set the format and word limit."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Set the format and word limit.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Set the format and word limit."
+          },
+          {
+            "label": "Compare",
+            "detail": "List claims and phrases to avoid."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "List claims and phrases to avoid.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "List claims and phrases to avoid."
+          },
+          {
+            "label": "Compare",
+            "detail": "Ask for assumptions and unresolved questions."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Ask for assumptions and unresolved questions.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Ask for assumptions and unresolved questions."
+          },
+          {
+            "label": "Compare",
+            "detail": "Check every factual claim before sharing."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Check every factual claim before sharing."
+    }
+  ],
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}

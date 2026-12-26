@@ -1,0 +1,129 @@
+{
+  "content_version": 4,
+  "rm_monthly": true,
+  "rm_id": 4,
+  "status": "draft",
+  "title": "Would you recognize it without a logo?",
+  "pillar": "b2b_brand",
+  "format": "carousel",
+  "primary_keyword": "brand strategy",
+  "claim": "Recognition can be tested across multiple distinctive cues.",
+  "hook": "Would you recognize it without a logo?",
+  "caption": "Would you recognize it without a logo?\n\nA brand strategy exercise: take an ad and remove the logo. Test the color, silhouette, language and recognition with people who have seen the brand. Avoid assuming any one cue is sufficient. Try this test on one creative.",
+  "alt_text": "Original stylized 3D illustration and RM editorial text: Would you recognize it without a logo?",
+  "hashtags": [
+    "#ByRachitMishra",
+    "#BehindTheBrand",
+    "#BrandDesign"
+  ],
+  "evidence": {
+    "type": "framework",
+    "detail": "Original practical audit framework; not a measured outcome."
+  },
+  "claim_support": [
+    {
+      "claim": "Recognition can be tested across multiple distinctive cues.",
+      "source_excerpt": "Original practical audit framework; not a measured outcome.",
+      "source_url": "",
+      "scope": "Illustrative; no guaranteed outcome",
+      "basis": "Original practical exercise"
+    }
+  ],
+  "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
+  "useful_takeaway": {
+    "kind": "checklist",
+    "visible_steps": [
+      "Shape: compare the silhouette alone.",
+      "Language: hide the product name and read the line."
+    ]
+  },
+  "cta": "Try this test on one creative.",
+  "scheduled_for": "2027-01-01T11:00:00+05:30",
+  "series": "Behind the Brand",
+  "author": "Rachit Mishra",
+  "rm_scene": "identity",
+  "slides": [
+    {
+      "headline": "Would you recognize it without a logo?"
+    },
+    {
+      "headline": "Remove the logo from one ad.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Remove the logo from one ad."
+          },
+          {
+            "label": "Compare",
+            "detail": "Color: show it in grayscale, then color."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Color: show it in grayscale, then color.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Color: show it in grayscale, then color."
+          },
+          {
+            "label": "Compare",
+            "detail": "Shape: compare the silhouette alone."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Shape: compare the silhouette alone.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Shape: compare the silhouette alone."
+          },
+          {
+            "label": "Compare",
+            "detail": "Language: hide the product name and read the lin"
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Language: hide the product name and read the line.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Language: hide the product name and read the lin"
+          },
+          {
+            "label": "Compare",
+            "detail": "Ask viewers to name the brand unaided."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "headline": "Ask viewers to name the brand unaided."
+    }
+  ],
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ]
+}
