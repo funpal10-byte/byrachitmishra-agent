@@ -1,7 +1,7 @@
 # RM monthly production
 Author: Rachit Mishra
 
-The 30-day calendar begins Dec 28, 2026. The original offline research workflow stays intact.
+The initial 30-day calendar begins Dec 28, 2026. Future cycles are maintained under the [continuous production contract](CONTINUOUS_PRODUCTION.md). The original offline research workflow stays intact.
 The production workflow uses its planned dates and IST times, with original Blender models,
 the root brand.yml palette/Inter/font sizes, and the supplied RM logo artwork. The code routes each concept through the creative director. Only compatible design carousels use the current offline still-image renderer. Reels and evidence-dependent concepts are held with a specialist brief until suitable media is produced; no paid model or music is started.
 The new workflow runs daily at 07:45 IST within the calendar window and skips an outstanding
