@@ -4,7 +4,7 @@
 
 Review the [Instagram-first strategy and agentic workflow](editorial/AGENT_WORKFLOW.md) and [30-idea plan](editorial/instagram_plan.json). Run `python -m agent.instagram_intelligence` or manually dispatch **Instagram intelligence - draft only** after merge. The review pack contains a 13-post calendar and five starter production briefs, with no model calls or publishing. [Optional Blender scene source](blender/README.md) is included.
 
-The legacy workflow below remains active as previously configured, including existing approved posts. Obtain separate approval and reconcile pending batches before changing legacy generation or publishing. Never commit private account analytics to this public repository.
+The legacy drafting workflow below is preserved for manual recovery only; its automatic schedule is retired on merge. Existing approved posts and publishing workflows remain unchanged. Do not manually dispatch the legacy generator unless intentionally recovering a historical batch. Never commit private account analytics to this public repository.
 
 ---
 
