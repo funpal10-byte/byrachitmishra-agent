@@ -1,6 +1,6 @@
 # Metrics
 
-_Fetched 2026-12-26T14:57:19+00:00_
+_Fetched 2026-12-26T20:11:26+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 25.1 | Could another site get that result? | slide-two payoff | 3 | 0 | 0 | — | 0 | 0 |
 | 24h | 24.28 | Define what makes a site visit qualified. | standard_explainer | 7 | 0 | 0 | 7.5s / 31s | — | — |
 | 24h | 29.09 | Mark the extra pickup slot unresolved. | standard_explainer | 8 | 0 | 0 | 0.7s / 32s | — | — |
 | 24h | 28.59 | An email open cannot route a complaint. | slide-two payoff | 6 | 0 | 0 | — | 0 | 0 |
