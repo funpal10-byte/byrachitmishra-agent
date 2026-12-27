@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-26T23:43:41+00:00_
+_Fetched 2026-12-27T05:54:15+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **398**
-- Mean reach per post: **8.0**
+- Total reach: **390**
+- Mean reach per post: **7.8**
 - Best single post: **26**
 - Total saves: **0**  ·  sends: **0**
 
@@ -17,11 +17,11 @@ _Fetched 2026-12-26T23:43:41+00:00_
 
 ## Most sent and saved
 
+- **0 sends · 0 saves · 0 reach** — What must your first hire deliver?
 - **0 sends · 0 saves · 4 reach** — A resize needs a two-line brief.
 - **0 sends · 0 saves · 3 reach** — Could another site get that result?
 - **0 sends · 0 saves · 7 reach** — Define what makes a site visit qualified.
 - **0 sends · 0 saves · 8 reach** — Mark the extra pickup slot unresolved.
-- **0 sends · 0 saves · 7 reach** — An email open cannot route a complaint.
 
 ## Widest reach
 
@@ -35,6 +35,7 @@ _Fetched 2026-12-26T23:43:41+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
+| 2026-12-27 | FEED | 0 | 0 | 0 | None | What must your first hire deliver? |
 | 2026-12-26 | FEED | 4 | 0 | 0 | None | A resize needs a two-line brief. |
 | 2026-12-25 | FEED | 3 | 0 | 0 | None | Could another site get that result? |
 | 2026-12-25 | REELS | 7 | 0 | 0 | 7457 | Define what makes a site visit qualified. |
@@ -84,7 +85,6 @@ _Fetched 2026-12-26T23:43:41+00:00_
 | 2026-11-18 | FEED | 7 | 0 | 0 | None | Adjectives do not teach AI your brand voice. |
 | 2026-11-18 | REELS | 7 | 0 | 0 | 2395 | Your PR release won't survive a vendor audit. |
 | 2026-11-17 | REELS | 13 | 0 | 0 | 2185 | AI search ignores your official website. |
-| 2026-11-16 | FEED | 8 | 0 | 0 | None | Activity is not executive visibility |
 
 # Timing experiments
 

@@ -1,6 +1,39 @@
 {
-  "fetched_at": "2026-12-26T23:43:41+00:00",
+  "fetched_at": "2026-12-27T05:54:15+00:00",
   "posts": [
+    {
+      "id": "18029131517719240",
+      "posted": "2026-12-27T05:31:20+0000",
+      "hook": "What must your first hire deliver?",
+      "experiment": {
+        "hook_type": "claim",
+        "evidence_type": "source",
+        "format": "carousel",
+        "reel_variant": "legacy",
+        "reader_decision": {
+          "key": "write_the_first_hire_s_deliverable",
+          "question": "Write the first hire\u2019s deliverable?",
+          "tool": "Write the first hire\u2019s deliverable",
+          "novelty": "A distinct working decision and visible example."
+        },
+        "pillar": "inside_the_org",
+        "hook_words": 6,
+        "hook_characters": 34,
+        "visual_treatment": "carousel",
+        "cover_visual": "",
+        "schedule": {
+          "active": false,
+          "selected_time": "10:30"
+        },
+        "duration_seconds": null,
+        "early_payoff": true,
+        "scheduled_for": "2026-12-27T10:30:00+05:30"
+      },
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "avg_watch_time": null
+    },
     {
       "id": "18206431453380845",
       "posted": "2026-12-26T10:33:51+0000",
@@ -1506,32 +1539,6 @@
       "saved": 0,
       "shares": 0,
       "avg_watch_time": 2185
-    },
-    {
-      "id": "17971343010191899",
-      "posted": "2026-11-16T20:20:30+0000",
-      "hook": "Activity is not executive visibility",
-      "experiment": {
-        "hook_type": "distinction",
-        "evidence_type": "source",
-        "format": "carousel",
-        "pillar": "b2b_brand",
-        "hook_words": 5,
-        "hook_characters": 36,
-        "visual_treatment": "carousel",
-        "cover_visual": "",
-        "schedule": {
-          "active": false,
-          "selected_time": "19:00"
-        },
-        "duration_seconds": null,
-        "early_payoff": false,
-        "scheduled_for": "2026-11-16T19:00:00+05:30"
-      },
-      "reach": 8,
-      "saved": 0,
-      "shares": 0,
-      "avg_watch_time": null
     }
   ]
 }
