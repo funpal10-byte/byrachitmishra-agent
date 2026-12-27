@@ -1,0 +1,3 @@
+# Motion V2 scheduled replacement
+Author: Rachit Mishra
+Owner instruction 2026-12-27: update popcorn and replace the scheduled popcorn and packaging Reels. Both retain their exact scheduled dates, series, caption, evidence and account. Original media and approval records remain accessible through Git history; the two updated approved posts bind to the new exact media and content fingerprints. Review manifests mirror the replacement staging media. No other slot, publisher, secret, scheduler or publish setting changed. Both renders 1080x1920, H.264/AAC, 24fps, 20 seconds. Popcorn uses new original 3D plates and existing original generated music; packaging uses the previously reviewed preview with original audio carried over.

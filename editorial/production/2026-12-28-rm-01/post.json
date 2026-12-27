@@ -10,7 +10,7 @@
   "claim": "The middle price can change how attractive the large looks.",
   "hook": "Why buy the larger popcorn?",
   "caption": "Why buy the larger popcorn?\n\nA consumer psychology example. Three hypothetical prices: ₹180, ₹320, ₹350. The middle option may make the large appear attractive even if you didn't need more popcorn. Compare the small and large first; the real extra spend is ₹170. Prices are illustrative. Which size would you choose?",
-  "alt_text": "Original stylized 3D illustration and RM editorial text: Why buy the larger popcorn?",
+  "alt_text": "Three stylized popcorn buckets with price comparisons, animated arrows and RM branding.",
   "hashtags": [
     "#ByRachitMishra",
     "#TheresAReason",
@@ -32,10 +32,11 @@
   ],
   "failure_mode": "Illustration may look like a measured finding; identify it explicitly.",
   "useful_takeaway": {
-    "kind": "checklist",
+    "kind": "decision_test",
     "visible_steps": [
-      "Compare the small and large first.",
-      "Ask if the extra quantity is worth ₹170."
+      "Compare small and large.",
+      "Ask whether the extra quantity is worth ₹170.",
+      "Buy the size that fits your appetite."
     ]
   },
   "cta": "Which size would you choose?",
@@ -45,60 +46,74 @@
   "rm_scene": "popcorn",
   "reel_script": [
     {
-      "timecode": "0:00-0:04",
+      "timecode": "0:00-0:03",
       "onscreen": "Why buy the larger popcorn?",
       "voiceover": "Why buy the larger popcorn?"
     },
     {
-      "timecode": "0:04-0:10",
-      "onscreen": "Small ₹180 · Medium ₹320 · Large ₹350",
-      "voiceover": "Small ₹180 · Medium ₹320 · Large ₹350",
+      "timecode": "0:03-0:05",
+      "onscreen": "Three sizes. Three illustrative prices.",
+      "voiceover": "Three sizes. Three illustrative prices.",
       "visual": {
         "kind": "checklist",
         "items": [
           {
             "label": "Observe",
-            "detail": "Small ₹180 · Medium ₹320 · Large ₹350"
+            "detail": "₹180, ₹320 or ₹350."
           },
           {
             "label": "Compare",
-            "detail": "The large is only ₹30 more than medium."
+            "detail": "What would you pick?"
           }
         ],
         "note": "Illustrative editorial exercise"
       }
     },
     {
-      "timecode": "0:10-0:14",
-      "onscreen": "The large is only ₹30 more than medium.",
-      "voiceover": "The large is only ₹30 more than medium.",
+      "timecode": "0:05-0:10",
+      "onscreen": "Only ₹30 more?",
+      "voiceover": "Only ₹30 more?",
       "visual": {
         "kind": "checklist",
         "items": [
           {
             "label": "Observe",
-            "detail": "The large is only ₹30 more than medium."
+            "detail": "Medium versus large."
           },
           {
             "label": "Compare",
-            "detail": "Compare the small and large first."
+            "detail": "The larger portion looks like a small upgrade."
           }
         ],
         "note": "Illustrative editorial exercise"
       }
     },
     {
-      "timecode": "0:14-0:18",
-      "onscreen": "Compare the small and large first.",
-      "voiceover": "Compare the small and large first."
+      "timecode": "0:10-0:15",
+      "onscreen": "Compare small and large.",
+      "voiceover": "Compare small and large.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Same large bucket."
+          },
+          {
+            "label": "Compare",
+            "detail": "The real extra spend over small is ₹170."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
     },
     {
-      "timecode": "0:18-0:22",
-      "onscreen": "Ask if the extra quantity is worth ₹170.",
-      "voiceover": "Ask if the extra quantity is worth ₹170."
+      "timecode": "0:15-0:17",
+      "onscreen": "Ask whether the extra quantity is worth ₹170.",
+      "voiceover": "Ask whether the extra quantity is worth ₹170."
     },
     {
-      "timecode": "0:22-0:26",
+      "timecode": "0:17-0:20",
       "onscreen": "Buy the size that fits your appetite.",
       "voiceover": "Buy the size that fits your appetite."
     }
@@ -111,5 +126,13 @@
   "images": [
     "reel-cover.jpg"
   ],
-  "video": "reel.mp4"
+  "video": "reel.mp4",
+  "production_notes": {
+    "treatment": "product_3d",
+    "native_resolution": "1080x1920 at 24fps, composited 3D rendered plates",
+    "delivery_resolution": "1080x1920 at 24fps",
+    "audio_mode": "original instrumental, no narration",
+    "rights": "Original Blender product models, authorized RM logo and existing original Sound-generated music.",
+    "revision": "motion-v2; owner requested replacement on 2026-12-27; original archived in Git history"
+  }
 }

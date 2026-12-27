@@ -10,7 +10,7 @@
   "claim": "Packaging communicates through shape, surface, material and spacing before text is read.",
   "hook": "Packaging speaks before the label.",
   "caption": "Packaging speaks before the label.\n\nPackaging design is an exercise in cues. Remove all words and logos from a package and ask what the silhouette, finish and spacing suggest. This is an original design exercise, not an actual brand comparison.",
-  "alt_text": "Three rotating unbranded packaging forms in a studio, with editorial captions.",
+  "alt_text": "Three unbranded packaging forms reblock as comparisons with RM text and highlights.",
   "hashtags": [
     "#ByRachitMishra",
     "#BehindTheBrand",
@@ -33,8 +33,9 @@
   "useful_takeaway": {
     "kind": "checklist",
     "visible_steps": [
-      "Notice how much space it uses.",
-      "Now hide every word and logo."
+      "Look at the silhouette.",
+      "Now compare the finish.",
+      "Hide the words. What remains?"
     ]
   },
   "cta": "Try this with your next packaging brief.",
@@ -63,12 +64,31 @@
   },
   "reel_script": [
     {
-      "timecode": "0:00-0:04",
+      "timecode": "0:00-0:03",
       "onscreen": "Packaging speaks before the label.",
       "voiceover": "Packaging speaks before the label."
     },
     {
-      "timecode": "0:04-0:08",
+      "timecode": "0:03-0:05",
+      "onscreen": "Three shapes. Three first impressions.",
+      "voiceover": "Three shapes. Three first impressions.",
+      "visual": {
+        "kind": "checklist",
+        "items": [
+          {
+            "label": "Observe",
+            "detail": "Shape, finish and proportion"
+          },
+          {
+            "label": "Compare",
+            "detail": "communicate before words."
+          }
+        ],
+        "note": "Illustrative editorial exercise"
+      }
+    },
+    {
+      "timecode": "0:05-0:10",
       "onscreen": "Look at the silhouette.",
       "voiceover": "Look at the silhouette.",
       "visual": {
@@ -76,49 +96,44 @@
         "items": [
           {
             "label": "Observe",
-            "detail": "Look at the silhouette."
+            "detail": "Rounded bottle"
           },
           {
             "label": "Compare",
-            "detail": "Compare the finish and material."
+            "detail": "Structured carton"
           }
         ],
         "note": "Illustrative editorial exercise"
       }
     },
     {
-      "timecode": "0:08-0:12",
-      "onscreen": "Compare the finish and material.",
-      "voiceover": "Compare the finish and material.",
+      "timecode": "0:10-0:15",
+      "onscreen": "Now compare the finish.",
+      "voiceover": "Now compare the finish.",
       "visual": {
         "kind": "checklist",
         "items": [
           {
             "label": "Observe",
-            "detail": "Compare the finish and material."
+            "detail": "Bright carton"
           },
           {
             "label": "Compare",
-            "detail": "Notice how much space it uses."
+            "detail": "Matte-looking jar"
           }
         ],
         "note": "Illustrative editorial exercise"
       }
     },
     {
-      "timecode": "0:12-0:16",
-      "onscreen": "Notice how much space it uses.",
-      "voiceover": "Notice how much space it uses."
+      "timecode": "0:15-0:17",
+      "onscreen": "Hide the words. What remains?",
+      "voiceover": "Hide the words. What remains?"
     },
     {
-      "timecode": "0:16-0:20",
-      "onscreen": "Now hide every word and logo.",
-      "voiceover": "Now hide every word and logo."
-    },
-    {
-      "timecode": "0:20-0:24",
-      "onscreen": "What does the design promise?",
-      "voiceover": "What does the design promise?"
+      "timecode": "0:17-0:20",
+      "onscreen": "Design the signals, not just the label.",
+      "voiceover": "Design the signals, not just the label."
     }
   ],
   "reel_cover": {
@@ -132,17 +147,18 @@
   "video": "reel.mp4",
   "production_notes": {
     "treatment": "product_3d",
-    "native_resolution": "540x960 at 12fps",
+    "native_resolution": "1080x1920 at 24fps, composited 3D rendered plates",
     "delivery_resolution": "1080x1920 at 24fps",
-    "audio_mode": "generated narration plus original instrumental",
-    "voiceover_field": "intended editorial script; no voice track for instrumental-only films",
-    "rights": "Original illustrations, authorized RM logo, original Sound-generated music; no third-party footage."
+    "audio_mode": "existing approved audio carried over; no new soundtrack generated",
+    "rights": "Original packaging models, authorized RM logo and existing audio.",
+    "revision": "motion-v2; owner requested replacement on 2026-12-27; original archived in Git history"
   },
   "media_review": {
     "approved": true,
-    "fingerprint": "6ea6eb6cea20d8259a556c876b7a37054d6aa562ba5f1ac22c103343c4f41279",
-    "method": "owner_merged_review_pr",
-    "reviewer": "funpal10-byte",
-    "pr": "30"
+    "fingerprint": "7ea513b8e9831f2db267bffa4f6f32aab2a6c34b5cfe8089947a34cb7a396203",
+    "method": "owner_requested_scheduled_replacement",
+    "reviewer": "Rachit Mishra",
+    "prior_approval_pr": "30",
+    "authorization_date": "2026-12-27"
   }
 }
