@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-27T05:54:15+00:00_
+_Fetched 2026-12-27T15:25:49+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **390**
-- Mean reach per post: **7.8**
+- Total reach: **398**
+- Mean reach per post: **8.0**
 - Best single post: **26**
 - Total saves: **0**  ·  sends: **0**
 
@@ -17,9 +17,9 @@ _Fetched 2026-12-27T05:54:15+00:00_
 
 ## Most sent and saved
 
-- **0 sends · 0 saves · 0 reach** — What must your first hire deliver?
-- **0 sends · 0 saves · 4 reach** — A resize needs a two-line brief.
-- **0 sends · 0 saves · 3 reach** — Could another site get that result?
+- **0 sends · 0 saves · 3 reach** — What must your first hire deliver?
+- **0 sends · 0 saves · 5 reach** — A resize needs a two-line brief.
+- **0 sends · 0 saves · 4 reach** — Could another site get that result?
 - **0 sends · 0 saves · 7 reach** — Define what makes a site visit qualified.
 - **0 sends · 0 saves · 8 reach** — Mark the extra pickup slot unresolved.
 
@@ -28,29 +28,29 @@ _Fetched 2026-12-27T05:54:15+00:00_
 - **26** — Is a 3-point brand lift just noise?
 - **14** — One dashboard. Three different questions.
 - **14** — Deploying AI without redlines is a liability.
+- **13** — Email opened. Promise understood?
 - **13** — AI search ignores your official website.
-- **12** — Name the deputy before the drill.
 
 ## Every post
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-27 | FEED | 0 | 0 | 0 | None | What must your first hire deliver? |
-| 2026-12-26 | FEED | 4 | 0 | 0 | None | A resize needs a two-line brief. |
-| 2026-12-25 | FEED | 3 | 0 | 0 | None | Could another site get that result? |
+| 2026-12-27 | FEED | 3 | 0 | 0 | None | What must your first hire deliver? |
+| 2026-12-26 | FEED | 5 | 0 | 0 | None | A resize needs a two-line brief. |
+| 2026-12-25 | FEED | 4 | 0 | 0 | None | Could another site get that result? |
 | 2026-12-25 | REELS | 7 | 0 | 0 | 7457 | Define what makes a site visit qualified. |
 | 2026-12-24 | REELS | 8 | 0 | 0 | 660 | Mark the extra pickup slot unresolved. |
-| 2026-12-23 | FEED | 7 | 0 | 0 | None | An email open cannot route a complaint. |
+| 2026-12-23 | FEED | 8 | 0 | 0 | None | An email open cannot route a complaint. |
 | 2026-12-23 | REELS | 12 | 0 | 0 | 2110 | Name the deputy before the drill. |
 | 2026-12-22 | REELS | 5 | 0 | 0 | 6028 | Put test limits beside the pump claim. |
 | 2026-12-21 | FEED | 7 | 0 | 0 | None | Write down who you would turn away. |
 | 2026-12-21 | REELS | 8 | 0 | 0 | 1923 | Help plant teams diagnose pump faults. |
 | 2026-12-20 | FEED | 7 | 0 | 0 | None | New careers page. Same employee complaints. |
-| 2026-12-19 | FEED | 12 | 0 | 0 | None | Email opened. Promise understood? |
+| 2026-12-19 | FEED | 13 | 0 | 0 | None | Email opened. Promise understood? |
 | 2026-12-18 | FEED | 4 | 0 | 0 | None | Same template. A new promise slipped in. |
 | 2026-12-18 | REELS | 7 | 0 | 0 | 1429 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1021 | The credit note closed. Did the issue? |
-| 2026-12-16 | FEED | 10 | 0 | 0 | None | Slide ten finally asks for the money. |
+| 2026-12-16 | FEED | 11 | 0 | 0 | None | Slide ten finally asks for the money. |
 | 2026-12-16 | REELS | 14 | 0 | 0 | 3516 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 5 | 0 | 0 | 1824 | Nobody uses it. Why renew it? |
 | 2026-12-15 | FEED | 10 | 0 | 0 | None | Your AI agrees. What did you learn? |
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 28.87 | A resize needs a two-line brief. | slide-two payoff | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 25.1 | Could another site get that result? | slide-two payoff | 3 | 0 | 0 | — | 0 | 0 |
 | 24h | 24.28 | Define what makes a site visit qualified. | standard_explainer | 7 | 0 | 0 | 7.5s / 31s | — | — |
 | 24h | 29.09 | Mark the extra pickup slot unresolved. | standard_explainer | 8 | 0 | 0 | 0.7s / 32s | — | — |
@@ -105,6 +106,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 26.06 | Write down who you would turn away. | slide-two payoff | 3 | 0 | 0 | — | 0 | 0 |
 | 24h | 27.9 | Help plant teams diagnose pump faults. | first_frame_test | 6 | 0 | 0 | 2.2s / 15s | — | — |
 | 24h | 33.47 | New careers page. Same employee complaints. | FEED | 6 | 0 | 0 | — | 0 | 0 |
+| 7d | 174.93 | New careers page. Same employee complaints. | FEED | 7 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.13 | Email opened. Promise understood? | FEED | 5 | 0 | 0 | — | 0 | 0 |
 | 7d | 176.45 | Email opened. Promise understood? | FEED | 12 | 0 | 0 | — | 0 | 0 |
 | 24h | 25.98 | Same template. A new promise slipped in. | FEED | 3 | 0 | 0 | — | 0 | 0 |
