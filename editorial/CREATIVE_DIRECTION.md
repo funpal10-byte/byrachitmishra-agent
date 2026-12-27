@@ -15,5 +15,8 @@ Options: cinematic product/objects, character film, visual metaphor, animated in
 - The planner exports treatment, alternative, decision, specialist and creative mix. The monthly workflow exports specialist_briefs.json for unresolved production and status.json; it does not call ChatGPT Plus autonomously or import specialist-rendered media automatically. An operator must finish and present those assets for owner review through an authorized workflow.
 - Existing media review PRs may predate this policy; do not treat a code merge as approval of creative assets. No new scheduler or paid service.
 
+## Motion reference
+Follow [MOTION_DIRECTION.md](MOTION_DIRECTION.md) for every future Reel: animate the reasoning, not decoration. Use concept-specific motion beats, readable transitions and selective comparison effects. Preserve original approved media and require explicit review of any replacement.
+
 ## Feedback
 Track actual performance privately by treatment and series, comparing comparable posts over 24h/72h/7d. No private analytics in Git. Adjust future choices only after sufficient comparable observations. No fixed character quota.
