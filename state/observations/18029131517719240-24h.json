@@ -1,0 +1,58 @@
+{
+  "id": "18029131517719240",
+  "posted": "2026-12-27T05:31:20+0000",
+  "type": "FEED",
+  "permalink": "https://www.instagram.com/p/DhcLpbGkTB-/",
+  "hook": "What must your first hire deliver?",
+  "reach": 5,
+  "views": 10,
+  "likes": 1,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 1,
+  "profile_visits": 0,
+  "follows": 0,
+  "avg_watch_time": null,
+  "total_watch_time": null,
+  "watch_time_unit": "milliseconds",
+  "available_metrics": [
+    "comments",
+    "follows",
+    "likes",
+    "profile_visits",
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "distribution": "unknown",
+  "experiment": {
+    "hook_type": "claim",
+    "evidence_type": "source",
+    "format": "carousel",
+    "reel_variant": "legacy",
+    "reader_decision": {
+      "key": "write_the_first_hire_s_deliverable",
+      "question": "Write the first hire\u2019s deliverable?",
+      "tool": "Write the first hire\u2019s deliverable",
+      "novelty": "A distinct working decision and visible example."
+    },
+    "pillar": "inside_the_org",
+    "hook_words": 6,
+    "hook_characters": 34,
+    "visual_treatment": "carousel",
+    "cover_visual": "",
+    "schedule": {
+      "active": false,
+      "selected_time": "10:30"
+    },
+    "duration_seconds": null,
+    "early_payoff": true,
+    "scheduled_for": "2026-12-27T10:30:00+05:30"
+  },
+  "measurement_window": "24h",
+  "age_hours": 25.29,
+  "observed_at": "2026-12-28T06:48:40+00:00"
+}

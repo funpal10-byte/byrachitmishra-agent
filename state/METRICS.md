@@ -1,11 +1,11 @@
 # Metrics
 
-_Fetched 2026-12-27T20:43:26+00:00_
+_Fetched 2026-12-28T06:48:40+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **401**
-- Mean reach per post: **8.0**
+- Total reach: **404**
+- Mean reach per post: **8.1**
 - Best single post: **26**
 - Total saves: **0**  ·  sends: **0**
 
@@ -26,10 +26,10 @@ _Fetched 2026-12-27T20:43:26+00:00_
 ## Widest reach
 
 - **26** — Is a 3-point brand lift just noise?
+- **14** — Slide ten finally asks for the money.
 - **14** — One dashboard. Three different questions.
 - **14** — Deploying AI without redlines is a liability.
 - **13** — Email opened. Promise understood?
-- **13** — AI search ignores your official website.
 
 ## Every post
 
@@ -45,12 +45,12 @@ _Fetched 2026-12-27T20:43:26+00:00_
 | 2026-12-22 | REELS | 5 | 0 | 0 | 6028 | Put test limits beside the pump claim. |
 | 2026-12-21 | FEED | 7 | 0 | 0 | None | Write down who you would turn away. |
 | 2026-12-21 | REELS | 8 | 0 | 0 | 1923 | Help plant teams diagnose pump faults. |
-| 2026-12-20 | FEED | 7 | 0 | 0 | None | New careers page. Same employee complaints. |
+| 2026-12-20 | FEED | 8 | 0 | 0 | None | New careers page. Same employee complaints. |
 | 2026-12-19 | FEED | 13 | 0 | 0 | None | Email opened. Promise understood? |
 | 2026-12-18 | FEED | 4 | 0 | 0 | None | Same template. A new promise slipped in. |
 | 2026-12-18 | REELS | 7 | 0 | 0 | 1429 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1021 | The credit note closed. Did the issue? |
-| 2026-12-16 | FEED | 12 | 0 | 0 | None | Slide ten finally asks for the money. |
+| 2026-12-16 | FEED | 14 | 0 | 0 | None | Slide ten finally asks for the money. |
 | 2026-12-16 | REELS | 14 | 0 | 0 | 3516 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 5 | 0 | 0 | 1824 | Nobody uses it. Why renew it? |
 | 2026-12-15 | FEED | 10 | 0 | 0 | None | Your AI agrees. What did you learn? |
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 25.29 | What must your first hire deliver? | slide-two payoff | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 28.87 | A resize needs a two-line brief. | slide-two payoff | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 25.1 | Could another site get that result? | slide-two payoff | 3 | 0 | 0 | — | 0 | 0 |
 | 24h | 24.28 | Define what makes a site visit qualified. | standard_explainer | 7 | 0 | 0 | 7.5s / 31s | — | — |
