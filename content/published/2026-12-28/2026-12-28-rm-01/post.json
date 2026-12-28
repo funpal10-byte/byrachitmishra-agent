@@ -2,7 +2,7 @@
   "content_version": 4,
   "rm_monthly": true,
   "rm_id": 1,
-  "status": "approved",
+  "status": "published",
   "title": "Why buy the larger popcorn?",
   "pillar": "b2b_brand",
   "format": "reel",
@@ -142,5 +142,7 @@
     "reviewer": "Rachit Mishra",
     "prior_approval_pr": "28",
     "authorization_date": "2026-12-27"
-  }
+  },
+  "published_at": "2026-12-29T02:16:58.227272+05:30",
+  "media_id": "17923965075470267"
 }
