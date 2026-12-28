@@ -1,10 +1,10 @@
 # Metrics
 
-_Fetched 2026-12-28T06:48:40+00:00_
+_Fetched 2026-12-28T19:10:08+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **404**
+- Total reach: **406**
 - Mean reach per post: **8.1**
 - Best single post: **26**
 - Total saves: **0**  ·  sends: **0**
@@ -17,8 +17,8 @@ _Fetched 2026-12-28T06:48:40+00:00_
 
 ## Most sent and saved
 
-- **0 sends · 0 saves · 5 reach** — What must your first hire deliver?
-- **0 sends · 0 saves · 5 reach** — A resize needs a two-line brief.
+- **0 sends · 0 saves · 6 reach** — What must your first hire deliver?
+- **0 sends · 0 saves · 6 reach** — A resize needs a two-line brief.
 - **0 sends · 0 saves · 4 reach** — Could another site get that result?
 - **0 sends · 0 saves · 7 reach** — Define what makes a site visit qualified.
 - **0 sends · 0 saves · 8 reach** — Mark the extra pickup slot unresolved.
@@ -35,8 +35,8 @@ _Fetched 2026-12-28T06:48:40+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-27 | FEED | 5 | 0 | 0 | None | What must your first hire deliver? |
-| 2026-12-26 | FEED | 5 | 0 | 0 | None | A resize needs a two-line brief. |
+| 2026-12-27 | FEED | 6 | 0 | 0 | None | What must your first hire deliver? |
+| 2026-12-26 | FEED | 6 | 0 | 0 | None | A resize needs a two-line brief. |
 | 2026-12-25 | FEED | 4 | 0 | 0 | None | Could another site get that result? |
 | 2026-12-25 | REELS | 7 | 0 | 0 | 7457 | Define what makes a site visit qualified. |
 | 2026-12-24 | REELS | 8 | 0 | 0 | 660 | Mark the extra pickup slot unresolved. |
@@ -105,7 +105,9 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 29.76 | Name the deputy before the drill. | standard_explainer | 10 | 0 | 0 | 2.2s / 30s | — | — |
 | 24h | 29.24 | Put test limits beside the pump claim. | first_frame_test | 4 | 0 | 0 | 6.2s / 15s | — | — |
 | 24h | 26.06 | Write down who you would turn away. | slide-two payoff | 3 | 0 | 0 | — | 0 | 0 |
+| 7d | 169.79 | Write down who you would turn away. | slide-two payoff | 7 | 0 | 0 | — | 0 | 0 |
 | 24h | 27.9 | Help plant teams diagnose pump faults. | first_frame_test | 6 | 0 | 0 | 2.2s / 15s | — | — |
+| 7d | 179.35 | Help plant teams diagnose pump faults. | first_frame_test | 8 | 0 | 0 | 1.9s / 15s | — | — |
 | 24h | 33.47 | New careers page. Same employee complaints. | FEED | 6 | 0 | 0 | — | 0 | 0 |
 | 7d | 174.93 | New careers page. Same employee complaints. | FEED | 7 | 0 | 0 | — | 0 | 0 |
 | 24h | 32.13 | Email opened. Promise understood? | FEED | 5 | 0 | 0 | — | 0 | 0 |
