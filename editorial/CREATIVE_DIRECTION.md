@@ -9,6 +9,7 @@ Options: cinematic product/objects, character film, visual metaphor, animated in
 ## Execution
 - Use the existing brand.yml design settings and exact RM lockup in brand/logo/; do not recreate the logo. Use bottle green, paper, charcoal and Inter with clear margins and legible captions.
 - Product/character/motion/hybrid films: use the specialist with Blender if available without charge, otherwise hold. A finished character film must pass body mechanics, acting, prop interaction, audio and cinematic scene QA. An object film should animate the comparison, not simply show a static slide.
+- Explanatory Reels, with or without characters: record a beat-aligned narration script; produce natural human-sounding speech and audible, balanced dialogue over any music. Use approved free audio tools; hold if generation or listening QA is unavailable. A music-only or silent exception requires explicit owner approval for the concept.
 - Real footage, photography and actual screen demos: await authorized inputs; never invent actual results or personal anecdotes.
 - Designed carousels: use the existing offline renderer and quality checks where appropriate.
 - Do not mark a preview as finished. Do not create an approval manifest for a held concept. Existing approval and publication settings are unchanged.

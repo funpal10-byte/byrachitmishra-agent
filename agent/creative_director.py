@@ -43,6 +43,7 @@ def choose_creative(idea):
             "Use actual authorized footage or verified experiment outputs when required.",
             "Reject generic avatars, repetitive layouts, fake evidence and slideshow substitutes.",
             "For films verify actual motion, framing, native resolution, captions and audio.",
+            "For explanatory Reels require natural beat-aligned spoken narration, with music subordinate; listen to the final mix and hold if unavailable. Music-only or silent exceptions require explicit owner approval.",
             "Apply editorial/MOTION_DIRECTION.md: purpose-led motion beats, eased reblocking, selective focus and readable transitions; avoid text/object overlap.",
             "Review representative beats and transitions at phone size; preserve approved originals and version any upgrade separately.",
             "Owner reviews actual media; no paid-service activation or automatic publication.",
