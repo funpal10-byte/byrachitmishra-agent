@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T03:02:13+00:00",
+  "fetched_at": "2026-12-29T12:41:30+00:00",
   "posts": [
     {
       "id": "17923965075470267",
@@ -21,10 +21,10 @@
         "early_payoff": false,
         "scheduled_for": "2026-12-28T20:00:00+05:30"
       },
-      "reach": 9,
+      "reach": 31,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 5572
+      "avg_watch_time": 7187
     },
     {
       "id": "18029131517719240",
@@ -156,7 +156,7 @@
       "reach": 7,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 7457
+      "avg_watch_time": 6746
     },
     {
       "id": "18114988517256680",
@@ -194,7 +194,7 @@
       "reach": 8,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 660
+      "avg_watch_time": 695
     },
     {
       "id": "18134662622512894",
@@ -260,7 +260,7 @@
       "reach": 12,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 2110
+      "avg_watch_time": 1993
     },
     {
       "id": "18124304308977245",
@@ -293,7 +293,7 @@
       "reach": 5,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 6028
+      "avg_watch_time": 5126
     },
     {
       "id": "17973658242197172",
@@ -359,7 +359,7 @@
       "reach": 8,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 1923
+      "avg_watch_time": 1814
     },
     {
       "id": "18145167475624389",
@@ -495,7 +495,7 @@
       "reach": 7,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 1429
+      "avg_watch_time": 1435
     },
     {
       "id": "17981202399153621",
@@ -534,7 +534,7 @@
       "reach": 5,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 1021
+      "avg_watch_time": 1484
     },
     {
       "id": "18120506261275519",
@@ -602,7 +602,7 @@
       "reach": 14,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 3516
+      "avg_watch_time": 3367
     },
     {
       "id": "18118283369131534",
@@ -636,7 +636,7 @@
       "reach": 5,
       "saved": 0,
       "shares": 0,
-      "avg_watch_time": 1824
+      "avg_watch_time": 1793
     },
     {
       "id": "17906786235371713",
