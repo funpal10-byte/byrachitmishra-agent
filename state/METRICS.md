@@ -1,12 +1,12 @@
 # Metrics
 
-_Fetched 2026-12-29T12:41:30+00:00_
+_Fetched 2026-12-29T22:16:51+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **427**
-- Mean reach per post: **8.5**
-- Best single post: **31**
+- Total reach: **450**
+- Mean reach per post: **9.0**
+- Best single post: **52**
 - Total saves: **0**  ·  sends: **0**
 
 > **Read this before drawing conclusions.** At this volume and
@@ -17,7 +17,7 @@ _Fetched 2026-12-29T12:41:30+00:00_
 
 ## Most sent and saved
 
-- **0 sends · 0 saves · 31 reach** — Why buy the larger popcorn?
+- **0 sends · 0 saves · 52 reach** — Why buy the larger popcorn?
 - **0 sends · 0 saves · 7 reach** — What must your first hire deliver?
 - **0 sends · 0 saves · 7 reach** — A resize needs a two-line brief.
 - **0 sends · 0 saves · 4 reach** — Could another site get that result?
@@ -25,7 +25,7 @@ _Fetched 2026-12-29T12:41:30+00:00_
 
 ## Widest reach
 
-- **31** — Why buy the larger popcorn?
+- **52** — Why buy the larger popcorn?
 - **26** — Is a 3-point brand lift just noise?
 - **15** — Slide ten finally asks for the money.
 - **14** — One dashboard. Three different questions.
@@ -35,15 +35,15 @@ _Fetched 2026-12-29T12:41:30+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-28 | REELS | 31 | 0 | 0 | 7187 | Why buy the larger popcorn? |
+| 2026-12-28 | REELS | 52 | 0 | 0 | 6687 | Why buy the larger popcorn? |
 | 2026-12-27 | FEED | 7 | 0 | 0 | None | What must your first hire deliver? |
 | 2026-12-26 | FEED | 7 | 0 | 0 | None | A resize needs a two-line brief. |
 | 2026-12-25 | FEED | 4 | 0 | 0 | None | Could another site get that result? |
 | 2026-12-25 | REELS | 7 | 0 | 0 | 6746 | Define what makes a site visit qualified. |
-| 2026-12-24 | REELS | 8 | 0 | 0 | 695 | Mark the extra pickup slot unresolved. |
+| 2026-12-24 | REELS | 9 | 0 | 0 | 730 | Mark the extra pickup slot unresolved. |
 | 2026-12-23 | FEED | 8 | 0 | 0 | None | An email open cannot route a complaint. |
 | 2026-12-23 | REELS | 12 | 0 | 0 | 1993 | Name the deputy before the drill. |
-| 2026-12-22 | REELS | 5 | 0 | 0 | 5126 | Put test limits beside the pump claim. |
+| 2026-12-22 | REELS | 6 | 0 | 0 | 5126 | Put test limits beside the pump claim. |
 | 2026-12-21 | FEED | 7 | 0 | 0 | None | Write down who you would turn away. |
 | 2026-12-21 | REELS | 8 | 0 | 0 | 1814 | Help plant teams diagnose pump faults. |
 | 2026-12-20 | FEED | 8 | 0 | 0 | None | New careers page. Same employee complaints. |
@@ -96,6 +96,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 
 | Window | Age (h) | Post | Format / test | Reach | Saves | Shares | Watch / duration | Profile visits | Follows |
 |---|---:|---|---|---:|---:|---:|---|---:|---:|
+| 24h | 25.5 | Why buy the larger popcorn? | legacy | 52 | 0 | 0 | — | — | — |
 | 24h | 25.29 | What must your first hire deliver? | slide-two payoff | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 28.87 | A resize needs a two-line brief. | slide-two payoff | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 25.1 | Could another site get that result? | slide-two payoff | 3 | 0 | 0 | — | 0 | 0 |
@@ -104,6 +105,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 28.59 | An email open cannot route a complaint. | slide-two payoff | 6 | 0 | 0 | — | 0 | 0 |
 | 24h | 29.76 | Name the deputy before the drill. | standard_explainer | 10 | 0 | 0 | 2.2s / 30s | — | — |
 | 24h | 29.24 | Put test limits beside the pump claim. | first_frame_test | 4 | 0 | 0 | 6.2s / 15s | — | — |
+| 7d | 171.05 | Put test limits beside the pump claim. | first_frame_test | 6 | 0 | 0 | 5.1s / 15s | — | — |
 | 24h | 26.06 | Write down who you would turn away. | slide-two payoff | 3 | 0 | 0 | — | 0 | 0 |
 | 7d | 169.79 | Write down who you would turn away. | slide-two payoff | 7 | 0 | 0 | — | 0 | 0 |
 | 24h | 27.9 | Help plant teams diagnose pump faults. | first_frame_test | 6 | 0 | 0 | 2.2s / 15s | — | — |
