@@ -95,7 +95,7 @@ def review_media(post, folder):
                 'not identical wording. Different wording alone is not a rejection reason. All important content must '
                 'be legible at the supplied phone size; grid crop must name the subject and promise. The first useful '
                 'example/action must start by panel two. A labelled checklist without HOW is not useful. '
-                'Reels have music but NO spoken voiceover. Cross-check the attached evidence and displayed units. '
+                'Explanatory Reels should have spoken narration and readable captions. This review samples pixels only; do not infer speech or audio quality from images. Independent listening QA is required for new production. Cross-check the attached evidence and displayed units. '
                 'Reject inflated certainty even when a source uses it. Do not approve solely because files exist.'),
         messages=[{'role':'user','content':content}],max_tokens=1800))
     if not result['approved']: raise ValueError('; '.join(result['issues']))
