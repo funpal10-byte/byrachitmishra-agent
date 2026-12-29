@@ -1,10 +1,10 @@
 # Metrics
 
-_Fetched 2026-12-28T19:10:08+00:00_
+_Fetched 2026-12-29T03:02:13+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **406**
+- Total reach: **405**
 - Mean reach per post: **8.1**
 - Best single post: **26**
 - Total saves: **0**  ·  sends: **0**
@@ -17,16 +17,16 @@ _Fetched 2026-12-28T19:10:08+00:00_
 
 ## Most sent and saved
 
-- **0 sends · 0 saves · 6 reach** — What must your first hire deliver?
-- **0 sends · 0 saves · 6 reach** — A resize needs a two-line brief.
+- **0 sends · 0 saves · 9 reach** — Why buy the larger popcorn?
+- **0 sends · 0 saves · 7 reach** — What must your first hire deliver?
+- **0 sends · 0 saves · 7 reach** — A resize needs a two-line brief.
 - **0 sends · 0 saves · 4 reach** — Could another site get that result?
 - **0 sends · 0 saves · 7 reach** — Define what makes a site visit qualified.
-- **0 sends · 0 saves · 8 reach** — Mark the extra pickup slot unresolved.
 
 ## Widest reach
 
 - **26** — Is a 3-point brand lift just noise?
-- **14** — Slide ten finally asks for the money.
+- **15** — Slide ten finally asks for the money.
 - **14** — One dashboard. Three different questions.
 - **14** — Deploying AI without redlines is a liability.
 - **13** — Email opened. Promise understood?
@@ -35,8 +35,9 @@ _Fetched 2026-12-28T19:10:08+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-27 | FEED | 6 | 0 | 0 | None | What must your first hire deliver? |
-| 2026-12-26 | FEED | 6 | 0 | 0 | None | A resize needs a two-line brief. |
+| 2026-12-28 | REELS | 9 | 0 | 0 | 5572 | Why buy the larger popcorn? |
+| 2026-12-27 | FEED | 7 | 0 | 0 | None | What must your first hire deliver? |
+| 2026-12-26 | FEED | 7 | 0 | 0 | None | A resize needs a two-line brief. |
 | 2026-12-25 | FEED | 4 | 0 | 0 | None | Could another site get that result? |
 | 2026-12-25 | REELS | 7 | 0 | 0 | 7457 | Define what makes a site visit qualified. |
 | 2026-12-24 | REELS | 8 | 0 | 0 | 660 | Mark the extra pickup slot unresolved. |
@@ -50,7 +51,7 @@ _Fetched 2026-12-28T19:10:08+00:00_
 | 2026-12-18 | FEED | 4 | 0 | 0 | None | Same template. A new promise slipped in. |
 | 2026-12-18 | REELS | 7 | 0 | 0 | 1429 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 5 | 0 | 0 | 1021 | The credit note closed. Did the issue? |
-| 2026-12-16 | FEED | 14 | 0 | 0 | None | Slide ten finally asks for the money. |
+| 2026-12-16 | FEED | 15 | 0 | 0 | None | Slide ten finally asks for the money. |
 | 2026-12-16 | REELS | 14 | 0 | 0 | 3516 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 5 | 0 | 0 | 1824 | Nobody uses it. Why renew it? |
 | 2026-12-15 | FEED | 10 | 0 | 0 | None | Your AI agrees. What did you learn? |
@@ -84,7 +85,6 @@ _Fetched 2026-12-28T19:10:08+00:00_
 | 2026-11-19 | REELS | 12 | 0 | 0 | 1182 | Trust breaks when claims outpace plant ops. |
 | 2026-11-18 | FEED | 7 | 0 | 0 | None | Adjectives do not teach AI your brand voice. |
 | 2026-11-18 | REELS | 7 | 0 | 0 | 2395 | Your PR release won't survive a vendor audit. |
-| 2026-11-17 | REELS | 13 | 0 | 0 | 2185 | AI search ignores your official website. |
 
 # Timing experiments
 
