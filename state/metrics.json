@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T16:14:40+00:00",
+  "fetched_at": "2026-12-30T22:13:40+00:00",
   "count": 50,
   "posts": [
     {
@@ -17,8 +17,8 @@
       "total_interactions": 2,
       "profile_visits": null,
       "follows": null,
-      "avg_watch_time": 6595,
-      "total_watch_time": 369356,
+      "avg_watch_time": 6498,
+      "total_watch_time": 370429,
       "watch_time_unit": "milliseconds",
       "available_metrics": [
         "comments",

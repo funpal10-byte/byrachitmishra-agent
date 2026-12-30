@@ -1,6 +1,6 @@
 # Metrics
 
-_Fetched 2026-12-30T16:14:40+00:00_
+_Fetched 2026-12-30T22:13:40+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
@@ -35,7 +35,7 @@ _Fetched 2026-12-30T16:14:40+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-28 | REELS | 53 | 0 | 0 | 6595 | Why buy the larger popcorn? |
+| 2026-12-28 | REELS | 53 | 0 | 0 | 6498 | Why buy the larger popcorn? |
 | 2026-12-27 | FEED | 7 | 0 | 0 | None | What must your first hire deliver? |
 | 2026-12-26 | FEED | 7 | 0 | 0 | None | A resize needs a two-line brief. |
 | 2026-12-25 | FEED | 4 | 0 | 0 | None | Could another site get that result? |
@@ -103,6 +103,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 24.28 | Define what makes a site visit qualified. | standard_explainer | 7 | 0 | 0 | 7.5s / 31s | — | — |
 | 24h | 29.09 | Mark the extra pickup slot unresolved. | standard_explainer | 8 | 0 | 0 | 0.7s / 32s | — | — |
 | 24h | 28.59 | An email open cannot route a complaint. | slide-two payoff | 6 | 0 | 0 | — | 0 | 0 |
+| 7d | 170.49 | An email open cannot route a complaint. | slide-two payoff | 8 | 0 | 0 | — | 0 | 0 |
 | 24h | 29.76 | Name the deputy before the drill. | standard_explainer | 10 | 0 | 0 | 2.2s / 30s | — | — |
 | 7d | 168.82 | Name the deputy before the drill. | standard_explainer | 12 | 0 | 0 | 2.0s / 30s | — | — |
 | 24h | 29.24 | Put test limits beside the pump claim. | first_frame_test | 4 | 0 | 0 | 6.2s / 15s | — | — |
