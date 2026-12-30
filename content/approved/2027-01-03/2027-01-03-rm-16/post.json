@@ -90,7 +90,7 @@
     {
       "timecode": "0:05-0:10",
       "onscreen": "Look at the silhouette.",
-      "voiceover": "Look at the silhouette.",
+      "voiceover": "Look at the silhouette. A rounded bottle versus a structured carton.",
       "visual": {
         "kind": "checklist",
         "items": [
@@ -109,7 +109,7 @@
     {
       "timecode": "0:10-0:15",
       "onscreen": "Now compare the finish.",
-      "voiceover": "Now compare the finish.",
+      "voiceover": "Now compare the finish. A bright carton and a matte-looking jar.",
       "visual": {
         "kind": "checklist",
         "items": [
@@ -149,16 +149,22 @@
     "treatment": "product_3d",
     "native_resolution": "1080x1920 at 24fps, composited 3D rendered plates",
     "delivery_resolution": "1080x1920 at 24fps",
-    "audio_mode": "existing approved audio carried over; no new soundtrack generated",
-    "rights": "Original packaging models, authorized RM logo and existing audio.",
-    "revision": "motion-v2; owner requested replacement on 2026-12-27; original archived in Git history"
+    "audio_mode": "Sound-generated spoken narration, same established voice as popcorn V3; original authorized music bed attenuated by 13.15 dB.",
+    "rights": "Original packaging models, authorized RM logo, existing authorized audio and original Sound-generated narration.",
+    "revision": "motion-v3-voiceover; owner explicitly requested revision and PR merge on 2026-12-30; V2 image stream and scheduled slot unchanged.",
+    "audio_qa": {
+      "technical": "20.0s H.264/AAC, 1080x1920 24fps, full decode, voice signal in every cue interval, integrated -16.6 LUFS, true peak -0.8 dBFS; visual stream unchanged",
+      "listening": "Not independently verified: playback unavailable to the executing model. Owner-directed merge; listen to final mix before publication."
+    },
+    "reel_sha256": "342b87fcc0ac35c7d0ca9fd526978d0b383747a515fe7e294a9579442f7ee351"
   },
   "media_review": {
     "approved": true,
-    "fingerprint": "7ea513b8e9831f2db267bffa4f6f32aab2a6c34b5cfe8089947a34cb7a396203",
+    "fingerprint": "96ee39b2cae883d0a74317f476ad1303a6607bbb12e8a33a5c1f4379981b6f0a",
     "method": "owner_requested_scheduled_replacement",
     "reviewer": "Rachit Mishra",
-    "prior_approval_pr": "30",
-    "authorization_date": "2026-12-27"
+    "prior_approval_pr": "33",
+    "authorization_date": "2026-12-30",
+    "audio_listening_check": "pending; technical checks passed; owner directed merge"
   }
 }
