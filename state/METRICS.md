@@ -1,12 +1,12 @@
 # Metrics
 
-_Fetched 2026-12-30T22:13:40+00:00_
+_Fetched 2026-12-31T06:35:35+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **453**
+- Total reach: **455**
 - Mean reach per post: **9.1**
-- Best single post: **53**
+- Best single post: **54**
 - Total saves: **0**  ·  sends: **0**
 
 > **Read this before drawing conclusions.** At this volume and
@@ -17,7 +17,7 @@ _Fetched 2026-12-30T22:13:40+00:00_
 
 ## Most sent and saved
 
-- **0 sends · 0 saves · 53 reach** — Why buy the larger popcorn?
+- **0 sends · 0 saves · 54 reach** — Why buy the larger popcorn?
 - **0 sends · 0 saves · 7 reach** — What must your first hire deliver?
 - **0 sends · 0 saves · 7 reach** — A resize needs a two-line brief.
 - **0 sends · 0 saves · 4 reach** — Could another site get that result?
@@ -25,9 +25,9 @@ _Fetched 2026-12-30T22:13:40+00:00_
 
 ## Widest reach
 
-- **53** — Why buy the larger popcorn?
+- **54** — Why buy the larger popcorn?
 - **26** — Is a 3-point brand lift just noise?
-- **15** — Slide ten finally asks for the money.
+- **16** — Slide ten finally asks for the money.
 - **14** — One dashboard. Three different questions.
 - **14** — Deploying AI without redlines is a liability.
 
@@ -35,7 +35,7 @@ _Fetched 2026-12-30T22:13:40+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2026-12-28 | REELS | 53 | 0 | 0 | 6498 | Why buy the larger popcorn? |
+| 2026-12-28 | REELS | 54 | 0 | 0 | 6498 | Why buy the larger popcorn? |
 | 2026-12-27 | FEED | 7 | 0 | 0 | None | What must your first hire deliver? |
 | 2026-12-26 | FEED | 7 | 0 | 0 | None | A resize needs a two-line brief. |
 | 2026-12-25 | FEED | 4 | 0 | 0 | None | Could another site get that result? |
@@ -51,7 +51,7 @@ _Fetched 2026-12-30T22:13:40+00:00_
 | 2026-12-18 | FEED | 4 | 0 | 0 | None | Same template. A new promise slipped in. |
 | 2026-12-18 | REELS | 7 | 0 | 0 | 1435 | Great customer story. No permission to post. |
 | 2026-12-17 | REELS | 6 | 0 | 0 | 1484 | The credit note closed. Did the issue? |
-| 2026-12-16 | FEED | 15 | 0 | 0 | None | Slide ten finally asks for the money. |
+| 2026-12-16 | FEED | 16 | 0 | 0 | None | Slide ten finally asks for the money. |
 | 2026-12-16 | REELS | 14 | 0 | 0 | 3367 | One dashboard. Three different questions. |
 | 2026-12-15 | REELS | 5 | 0 | 0 | 1793 | Nobody uses it. Why renew it? |
 | 2026-12-15 | FEED | 10 | 0 | 0 | None | Your AI agrees. What did you learn? |
