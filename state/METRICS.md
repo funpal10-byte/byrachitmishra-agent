@@ -1,10 +1,10 @@
 # Metrics
 
-_Fetched 2027-01-01T12:54:14+00:00_
+_Fetched 2027-01-01T22:19:22+00:00_
 
 - Posts fetched: **50**; reach available for **50**. Missing metrics are null, not zero.
 - Distribution is unknown unless explicitly recorded; do not infer organic growth or follows from views.
-- Total reach: **450**
+- Total reach: **452**
 - Mean reach per post: **9.0**
 - Best single post: **55**
 - Total saves: **0**  ·  sends: **0**
@@ -17,7 +17,7 @@ _Fetched 2027-01-01T12:54:14+00:00_
 
 ## Most sent and saved
 
-- **0 sends · 0 saves · 1 reach** — Would you recognize it without a logo?
+- **0 sends · 0 saves · 3 reach** — Would you recognize it without a logo?
 - **0 sends · 0 saves · 55 reach** — Why buy the larger popcorn?
 - **0 sends · 0 saves · 7 reach** — What must your first hire deliver?
 - **0 sends · 0 saves · 7 reach** — A resize needs a two-line brief.
@@ -35,7 +35,7 @@ _Fetched 2027-01-01T12:54:14+00:00_
 
 | Posted | Type | Reach | Saves | Sends | Avg watch time (ms) | Hook |
 |---|---|---:|---:|---:|---:|---|
-| 2027-01-01 | FEED | 1 | 0 | 0 | None | Would you recognize it without a logo? |
+| 2027-01-01 | FEED | 3 | 0 | 0 | None | Would you recognize it without a logo? |
 | 2026-12-28 | REELS | 55 | 0 | 0 | 6402 | Why buy the larger popcorn? |
 | 2026-12-27 | FEED | 7 | 0 | 0 | None | What must your first hire deliver? |
 | 2026-12-26 | FEED | 7 | 0 | 0 | None | A resize needs a two-line brief. |
@@ -100,6 +100,7 @@ First available reads at 24–36h or 168–180h after actual publication. Missin
 | 24h | 25.29 | What must your first hire deliver? | slide-two payoff | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 28.87 | A resize needs a two-line brief. | slide-two payoff | 5 | 0 | 0 | — | 0 | 0 |
 | 24h | 25.1 | Could another site get that result? | slide-two payoff | 3 | 0 | 0 | — | 0 | 0 |
+| 7d | 171.23 | Could another site get that result? | slide-two payoff | 4 | 0 | 0 | — | 0 | 0 |
 | 24h | 24.28 | Define what makes a site visit qualified. | standard_explainer | 7 | 0 | 0 | 7.5s / 31s | — | — |
 | 7d | 175.14 | Define what makes a site visit qualified. | standard_explainer | 7 | 0 | 0 | 6.7s / 31s | — | — |
 | 24h | 29.09 | Mark the extra pickup slot unresolved. | standard_explainer | 8 | 0 | 0 | 0.7s / 32s | — | — |
