@@ -2,7 +2,7 @@
   "content_version": 4,
   "rm_monthly": true,
   "rm_id": 4,
-  "status": "approved",
+  "status": "published",
   "title": "Would you recognize it without a logo?",
   "pillar": "b2b_brand",
   "format": "carousel",
@@ -132,5 +132,7 @@
     "method": "owner_merged_review_pr",
     "reviewer": "funpal10-byte",
     "pr": "28"
-  }
+  },
+  "published_at": "2027-01-01T17:25:07.343975+05:30",
+  "media_id": "17925573555544675"
 }
