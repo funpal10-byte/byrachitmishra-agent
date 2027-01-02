@@ -36,6 +36,31 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Ensure audio QA tools for due music carousels
+        env:
+          FORCE_PUBLISH: ${{ inputs.force }}
+        run: |
+          if command -v ffmpeg >/dev/null && command -v ffprobe >/dev/null; then exit 0; fi
+          if python - <<'PY'
+          import datetime as dt, json, os
+          from pathlib import Path
+          now = dt.datetime.now(dt.timezone.utc)
+          forced = os.environ.get('FORCE_PUBLISH', '').lower() == 'true'
+          for path in Path('content/approved').rglob('post.json'):
+              try:
+                  p = json.loads(path.read_text())
+                  when = dt.datetime.fromisoformat(p['scheduled_for'])
+                  if p.get('status') == 'approved' and p.get('carousel_videos') and (forced or when <= now):
+                      raise SystemExit(0)
+              except (ValueError, KeyError, OSError, TypeError):
+                  continue
+          raise SystemExit(1)
+          PY
+          then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+
       - name: Publish due posts
         env:
           PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED }}

@@ -91,6 +91,21 @@ def archive(folder: Path, published: bool = True) -> None:
     shutil.move(str(folder), str(dest))
 
 
+def music_delivery_problems(post: dict, folder: Path) -> list[str]:
+    if post.get("format") == "still":
+        return ["Music delivery unavailable on the image-only publisher"]
+    if post.get("format") == "carousel":
+        from .carousel_music import validate_carousel
+        from .media_review import approval_valid
+        try:
+            validate_carousel(post, folder)
+            if not approval_valid(post, folder):
+                return ["Music carousel requires exact rendered media approval"]
+        except Exception as exc:
+            return [f"Music carousel held: {exc}"]
+    return []
+
+
 def main() -> int:
     brand = config.load_brand()
     now = dt.datetime.now(brand.timezone)
@@ -149,11 +164,6 @@ def main() -> int:
                     problems.append('Rendered media approval is missing or content changed after review')
             except (OSError, ValueError):
                 problems.append('Reviewed media cannot be verified')
-        # Owner audio mandate, 2027-01-02: current image-only API path
-        # has no music attachment. Hold before any live publishing call,
-        # including FORCE; retain reviewed assets and original schedule.
-        if post.get("format") in {"carousel", "still"}:
-            problems.append("Music delivery unavailable on the current image-only publisher; require an approved music-bearing delivery path")
         if not problems:
             quality_checked.append(f)
             continue
@@ -187,6 +197,12 @@ def main() -> int:
             imgs = [f.parent / Path(p).name for p in post.get("images", [])]
             ok = sum(1 for p in imgs if p.exists())
             note = f"{ok}/{len(imgs)} images"
+            audio_problems = music_delivery_problems(post, f.parent)
+            if audio_problems:
+                print(f"  · HOLD {f.parent.name}: " + "; ".join(audio_problems))
+                continue
+            if post.get("format") == "carousel":
+                note += f"; {len(post['carousel_videos'])} verified music video children"
             if post.get("format") == "reel":
                 vid = f.parent / "reel.mp4"
                 note = (
@@ -238,6 +254,16 @@ def main() -> int:
             f.write_text(json.dumps(post, indent=2, ensure_ascii=False), encoding="utf-8")
             archive(folder, published=bool(recover))
             continue
+        # Reconcile real already-live receipts first; audio rules block NEW
+        # sends, not recovery of an actual prior publication or duplicate.
+        fmt = post.get("format")
+        audio_problems = music_delivery_problems(post, folder)
+        if audio_problems:
+            post["status"] = "held"
+            post["quality_hold"] = audio_problems
+            f.write_text(json.dumps(post, indent=2, ensure_ascii=False), encoding="utf-8")
+            print(f"[hold] {folder.name}: " + "; ".join(audio_problems), file=sys.stderr)
+            continue
         # Images live beside post.json. Resolve by filename rather than by the
         # path recorded at generation time — the folder moves from queue/ to
         # approved/ to published/, and the recorded path goes stale.
@@ -250,7 +276,8 @@ def main() -> int:
 
         try:
             if fmt == "carousel" and len(images) >= 2:
-                media_id = publish.publish_carousel(post, images)
+                from .carousel_music import video_names
+                media_id = publish.publish_carousel(post, [folder / name for name in video_names(post)])
             elif fmt == "still" and images:
                 media_id = publish.publish_image(post, images[0])
             elif fmt == "reel":

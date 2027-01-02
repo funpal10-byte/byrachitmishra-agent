@@ -19,11 +19,18 @@ def media_paths(post, folder):
     names = [Path(p).name for p in post.get('images', [])]
     if post.get('format') == 'reel':
         names.append(Path(post.get('video') or 'reel.mp4').name)
+    if post.get('format') == 'carousel' and post.get('carousel_videos'):
+        from .carousel_music import video_names
+        names.extend(video_names(post))
     return [folder / n for n in dict.fromkeys(names)]
 
 
 def fingerprint(post, folder):
     h = hashlib.sha256(json.dumps({k:post.get(k) for k in CONTENT_KEYS},sort_keys=True,ensure_ascii=False).encode())
+    # Extend the fingerprint only for music carousels; legacy approvals stay valid.
+    if post.get('format') == 'carousel' and post.get('carousel_videos'):
+        h.update(json.dumps({k:post.get(k) for k in ('format','carousel_videos','music_review')},
+                            sort_keys=True,ensure_ascii=False).encode())
     paths = media_paths(post, folder)
     if not paths:
         raise ValueError('No rendered media to approve')
