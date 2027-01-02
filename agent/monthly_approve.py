@@ -21,6 +21,9 @@ def approve(changed,pr,reviewer,now=None):
         post=read(folder/'post.json');manifest=read(folder/'review_manifest.json')
         if not post.get('rm_monthly') or manifest.get('review_required') is not True:raise ValueError('Wrong source/manifest')
         needed={'post.json',*post['images'],*(['reel.mp4'] if post['format']=='reel' else [])}
+        if post['format']=='carousel':
+            from .carousel_music import validate_carousel
+            needed.update(validate_carousel(post,folder))
         if set(manifest['files'])!=needed or not all(x==Path(x).name for x in needed):raise ValueError('Invalid manifest')
         if any(sha(folder/x)!=manifest['files'][x] for x in needed):raise ValueError('Review bytes changed')
         if dt.datetime.fromisoformat(post['scheduled_for'])<=now:
