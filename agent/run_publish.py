@@ -142,18 +142,22 @@ def main() -> int:
         problems = validate(post, require_visuals=post.get("content_version", 1) >= 2) + check_voice(
             post, brand.voice.get("banned_phrases", [])
         )
-        if post.get('content_version', 0) >= 4:
+        if post.get('content_version', 0) >= 4 or post.get("format") == "carousel":
             from .media_review import approval_valid
             try:
                 if not approval_valid(post, f.parent):
                     problems.append('Rendered media approval is missing or content changed after review')
             except (OSError, ValueError):
                 problems.append('Reviewed media cannot be verified')
-        # Owner audio mandate, 2027-01-02: current image-only API path
-        # has no music attachment. Hold before any live publishing call,
-        # including FORCE; retain reviewed assets and original schedule.
-        if post.get("format") in {"carousel", "still"}:
-            problems.append("Music delivery unavailable on the current image-only publisher; require an approved music-bearing delivery path")
+        # Owner audio mandate: no silent image fallback, even in FORCE mode.
+        if post.get("format") == "carousel":
+            from .carousel_music import validate_carousel
+            try:
+                validate_carousel(post, f.parent)
+            except Exception as exc:
+                problems.append(f"Music carousel held: {exc}")
+        elif post.get("format") == "still":
+            problems.append("Music delivery unavailable on the image-only publisher")
         if not problems:
             quality_checked.append(f)
             continue
@@ -187,6 +191,8 @@ def main() -> int:
             imgs = [f.parent / Path(p).name for p in post.get("images", [])]
             ok = sum(1 for p in imgs if p.exists())
             note = f"{ok}/{len(imgs)} images"
+            if post.get("format") == "carousel":
+                note += f"; {len(post['carousel_videos'])} verified music video children"
             if post.get("format") == "reel":
                 vid = f.parent / "reel.mp4"
                 note = (
@@ -250,7 +256,8 @@ def main() -> int:
 
         try:
             if fmt == "carousel" and len(images) >= 2:
-                media_id = publish.publish_carousel(post, images)
+                from .carousel_music import video_names
+                media_id = publish.publish_carousel(post, [folder / name for name in video_names(post)])
             elif fmt == "still" and images:
                 media_id = publish.publish_image(post, images[0])
             elif fmt == "reel":
