@@ -132,7 +132,15 @@ def render(p,folder):
     validate_media(p,folder);write(folder/'post.json',p)
     names=['post.json']+p['images']+(['reel.mp4'] if p['format']=='reel' else [])
     (folder/'POST.md').write_text('# '+p['hook']+'\n\n'+p['caption']+'\n\n'+p['evidence']['detail']+'\n\n**Review actual assets and listen to narration before merging.**\n',encoding='utf-8')
-    write(folder/'review_manifest.json',{'files':{x:sha(folder/x) for x in names},'review_required':True,'voice':'espeak-ng synthetic preview' if p['format']=='reel' else None})
+    if p['format']=='carousel':
+        # No review manifest until the music-bearing assets and independent
+        # listening QA have been finalized by agent.carousel_music.
+        (folder/'POST.md').write_text(
+            (folder/'POST.md').read_text(encoding='utf-8')+
+            '\n**Music pending: run agent.carousel_music prepare/finalize before owner review.**\n',
+            encoding='utf-8')
+    else:
+        write(folder/'review_manifest.json',{'files':{x:sha(folder/x) for x in names},'review_required':True,'voice':'espeak-ng synthetic preview'})
 def existing_ids():
     ids=set()
     for root in [STAGING,config.QUEUE_DIR,config.APPROVED_DIR,config.PUBLISHED_DIR,config.SKIPPED_DIR]:
@@ -168,7 +176,7 @@ def main():
                 print(f"Render failed for {idea['id']}: {exc}",file=__import__('sys').stderr)
                 if folder.exists():shutil.rmtree(folder)
                 status.append({'id':idea['id'],'date':idea['date'],'state':'render failed','reason':'See workflow log; not queued'}); continue
-        status.append({'id':idea['id'],'date':idea['date'],'state':'ready for review' if not a.plan_only else 'validated'})
+        status.append({'id':idea['id'],'date':idea['date'],'state':('music preparation required' if p['format']=='carousel' else 'ready for review') if not a.plan_only else 'validated'})
     print(json.dumps(status,ensure_ascii=False,indent=2))
     if not a.plan_only and status:
         STAGING.mkdir(parents=True,exist_ok=True);write(STAGING/'status.json',status)
