@@ -91,6 +91,21 @@ def archive(folder: Path, published: bool = True) -> None:
     shutil.move(str(folder), str(dest))
 
 
+def music_delivery_problems(post: dict, folder: Path) -> list[str]:
+    if post.get("format") == "still":
+        return ["Music delivery unavailable on the image-only publisher"]
+    if post.get("format") == "carousel":
+        from .carousel_music import validate_carousel
+        from .media_review import approval_valid
+        try:
+            validate_carousel(post, folder)
+            if not approval_valid(post, folder):
+                return ["Music carousel requires exact rendered media approval"]
+        except Exception as exc:
+            return [f"Music carousel held: {exc}"]
+    return []
+
+
 def main() -> int:
     brand = config.load_brand()
     now = dt.datetime.now(brand.timezone)
@@ -142,22 +157,13 @@ def main() -> int:
         problems = validate(post, require_visuals=post.get("content_version", 1) >= 2) + check_voice(
             post, brand.voice.get("banned_phrases", [])
         )
-        if post.get('content_version', 0) >= 4 or post.get("format") == "carousel":
+        if post.get('content_version', 0) >= 4:
             from .media_review import approval_valid
             try:
                 if not approval_valid(post, f.parent):
                     problems.append('Rendered media approval is missing or content changed after review')
             except (OSError, ValueError):
                 problems.append('Reviewed media cannot be verified')
-        # Owner audio mandate: no silent image fallback, even in FORCE mode.
-        if post.get("format") == "carousel":
-            from .carousel_music import validate_carousel
-            try:
-                validate_carousel(post, f.parent)
-            except Exception as exc:
-                problems.append(f"Music carousel held: {exc}")
-        elif post.get("format") == "still":
-            problems.append("Music delivery unavailable on the image-only publisher")
         if not problems:
             quality_checked.append(f)
             continue
@@ -191,6 +197,10 @@ def main() -> int:
             imgs = [f.parent / Path(p).name for p in post.get("images", [])]
             ok = sum(1 for p in imgs if p.exists())
             note = f"{ok}/{len(imgs)} images"
+            audio_problems = music_delivery_problems(post, f.parent)
+            if audio_problems:
+                print(f"  · HOLD {f.parent.name}: " + "; ".join(audio_problems))
+                continue
             if post.get("format") == "carousel":
                 note += f"; {len(post['carousel_videos'])} verified music video children"
             if post.get("format") == "reel":
@@ -243,6 +253,16 @@ def main() -> int:
                 print(f'[dupe] {folder.name}: retained as skipped, not counted as a publication')
             f.write_text(json.dumps(post, indent=2, ensure_ascii=False), encoding="utf-8")
             archive(folder, published=bool(recover))
+            continue
+        # Reconcile real already-live receipts first; audio rules block NEW
+        # sends, not recovery of an actual prior publication or duplicate.
+        fmt = post.get("format")
+        audio_problems = music_delivery_problems(post, folder)
+        if audio_problems:
+            post["status"] = "held"
+            post["quality_hold"] = audio_problems
+            f.write_text(json.dumps(post, indent=2, ensure_ascii=False), encoding="utf-8")
+            print(f"[hold] {folder.name}: " + "; ".join(audio_problems), file=sys.stderr)
             continue
         # Images live beside post.json. Resolve by filename rather than by the
         # path recorded at generation time — the folder moves from queue/ to
