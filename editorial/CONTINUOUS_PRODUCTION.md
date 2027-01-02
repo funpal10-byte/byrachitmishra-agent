@@ -21,3 +21,9 @@ Report next 21-day calendar and earliest uncovered date; distinguish approved/pu
 `python -m unittest discover -s tests -p 'test_instagram_intelligence.py' -v`
 `python -m unittest discover -s tests -p 'test_monthly_production.py' -v`
 `python -m unittest discover -s tests -p 'test_rolling_coverage.py' -v`
+
+## Mandatory music delivery (owner direction, 2027-01-02)
+- Every future Instagram feed release must have audible, context-appropriate background music, including carousels. Reuse authorized tracks in `music/` first; verify social/commercial usage rights and required attribution, or use original/authorized royalty-free music at zero incremental cost. No silent fallback.
+- Explanatory Reels retain natural narration and timed captions. Listen to the exact approved rendered file to verify music, speech, timing, fades and balance; an audio stream alone is not evidence of music. Audit previously approved upcoming assets without modifying their bytes. Verify playback of the live post before marking delivery complete.
+- The current publisher uploads image-only carousels/stills without any music field. Its pre-publication gate therefore holds those formats, not just new drafts. Establish and test an authorized audio-bearing carousel workflow or submit a distinct music-bearing alternative for owner review before release. Keep prior assets, dates, review history and receipts intact; never silently convert, replace or repost. Record a material hold/approval decision in the existing Dot supervision project. No new schedule or publisher, no paid subscription.
+- Do not relax the gate until the supported delivery path has been proven; do not publish silently merely to hit a date.
