@@ -149,6 +149,11 @@ def main() -> int:
                     problems.append('Rendered media approval is missing or content changed after review')
             except (OSError, ValueError):
                 problems.append('Reviewed media cannot be verified')
+        # Owner audio mandate, 2027-01-02: current image-only API path
+        # has no music attachment. Hold before any live publishing call,
+        # including FORCE; retain reviewed assets and original schedule.
+        if post.get("format") in {"carousel", "still"}:
+            problems.append("Music delivery unavailable on the current image-only publisher; require an approved music-bearing delivery path")
         if not problems:
             quality_checked.append(f)
             continue
