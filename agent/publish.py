@@ -95,20 +95,22 @@ def _full_caption(post: dict) -> str:
     return f"{post['caption'].rstrip()}\n\n{tags}".strip()
 
 
-def publish_carousel(post: dict, image_paths: list[Path]) -> str:
-    if not 2 <= len(image_paths) <= 10:
-        raise PublishError(f"carousel needs 2-10 images, got {len(image_paths)}")
+def publish_carousel(post: dict, video_paths: list[Path]) -> str:
+    from .carousel_music import video_names
+    names = video_names(post)
+    if [p.name for p in video_paths] != names or not all(p.is_file() for p in video_paths):
+        raise PublishError("Music carousel requires exact reviewed video children in slide order")
 
     children = []
-    for p in image_paths:
+    for p in video_paths:
         res = _post(
             f"{config.IG_USER_ID}/media",
-            {"image_url": asset_url(p), "is_carousel_item": "true"},
+            {"media_type": "VIDEO", "video_url": asset_url(p), "is_carousel_item": "true"},
         )
         children.append(res["id"])
 
     for cid in children:
-        _wait_ready(cid)
+        _wait_ready(cid, tries=60)
 
     parent = _post(
         f"{config.IG_USER_ID}/media",
